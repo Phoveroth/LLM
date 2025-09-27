@@ -1,0 +1,1795 @@
+Validation Loss: 10.055789, Time Took: 4.8246
+Time took: 6.5240, Epoch:  0, Step:    1, Loss: 10.0522, Average Loss: 1.0052, Learning_Rate: 1e-06
+Time took: 28.0521, Epoch:  0, Step:   20, Loss: 8.9899, Average Loss: 9.1082, Learning_Rate: 1.9999999999999998e-05
+Time took: 29.4161, Epoch:  0, Step:   40, Loss: 8.4050, Average Loss: 8.6070, Learning_Rate: 3.9999999999999996e-05
+Time took: 29.4650, Epoch:  0, Step:   60, Loss: 7.8902, Average Loss: 7.9417, Learning_Rate: 5.9999999999999995e-05
+Time took: 29.4664, Epoch:  0, Step:   80, Loss: 7.2507, Average Loss: 7.3605, Learning_Rate: 7.999999999999999e-05
+Time took: 29.4881, Epoch:  0, Step:  100, Loss: 7.0411, Average Loss: 7.0035, Learning_Rate: 9.999999999999999e-05
+Validation Loss: 6.936320, Time Took: 4.8186
+Time took: 34.3852, Epoch:  0, Step:  120, Loss: 6.8128, Average Loss: 6.8427, Learning_Rate: 0.00011999999999999999
+Time took: 29.4876, Epoch:  0, Step:  140, Loss: 6.5514, Average Loss: 6.6052, Learning_Rate: 0.00014
+Time took: 29.4762, Epoch:  0, Step:  160, Loss: 6.4417, Average Loss: 6.4959, Learning_Rate: 0.00015999999999999999
+Time took: 29.6102, Epoch:  0, Step:  180, Loss: 6.3137, Average Loss: 6.2941, Learning_Rate: 0.00017999999999999998
+Time took: 29.4833, Epoch:  0, Step:  200, Loss: 6.2301, Average Loss: 6.2764, Learning_Rate: 0.00019999999999999998
+Validation Loss: 6.175323, Time Took: 4.8251
+Time took: 34.6397, Epoch:  0, Step:  220, Loss: 6.1752, Average Loss: 6.1475, Learning_Rate: 0.00021999999999999995
+Time took: 29.4304, Epoch:  0, Step:  240, Loss: 6.1254, Average Loss: 6.1030, Learning_Rate: 0.00023999999999999998
+Time took: 29.4923, Epoch:  0, Step:  260, Loss: 6.0364, Average Loss: 6.0383, Learning_Rate: 0.00026
+Time took: 29.4674, Epoch:  0, Step:  280, Loss: 5.9239, Average Loss: 5.9729, Learning_Rate: 0.00028
+Time took: 29.4835, Epoch:  0, Step:  300, Loss: 5.9409, Average Loss: 5.8624, Learning_Rate: 0.0003
+Validation Loss: 5.823792, Time Took: 4.8174
+Time took: 34.3989, Epoch:  0, Step:  320, Loss: 5.8801, Average Loss: 5.8085, Learning_Rate: 0.00031999999999999997
+Time took: 29.4471, Epoch:  0, Step:  340, Loss: 5.8729, Average Loss: 5.7857, Learning_Rate: 0.00033999999999999997
+Time took: 29.4937, Epoch:  0, Step:  360, Loss: 5.6727, Average Loss: 5.7160, Learning_Rate: 0.00035999999999999997
+Time took: 29.4972, Epoch:  0, Step:  380, Loss: 5.7219, Average Loss: 5.6902, Learning_Rate: 0.00037999999999999997
+Time took: 29.4536, Epoch:  0, Step:  400, Loss: 5.4835, Average Loss: 5.6431, Learning_Rate: 0.00039999999999999996
+Validation Loss: 5.561646, Time Took: 4.8272
+Time took: 34.5603, Epoch:  0, Step:  420, Loss: 5.5618, Average Loss: 5.5235, Learning_Rate: 0.00041999999999999996
+Time took: 29.4785, Epoch:  0, Step:  440, Loss: 5.4972, Average Loss: 5.4795, Learning_Rate: 0.0004399999999999999
+Time took: 29.4935, Epoch:  0, Step:  460, Loss: 5.6393, Average Loss: 5.4636, Learning_Rate: 0.00046
+Time took: 29.5133, Epoch:  0, Step:  480, Loss: 5.5749, Average Loss: 5.4823, Learning_Rate: 0.00047999999999999996
+Time took: 29.5021, Epoch:  0, Step:  500, Loss: 5.5661, Average Loss: 5.4510, Learning_Rate: 0.0005
+Validation Loss: 5.324526, Time Took: 4.8174
+Time took: 34.4015, Epoch:  0, Step:  520, Loss: 5.4321, Average Loss: 5.3762, Learning_Rate: 0.00052
+Time took: 29.4884, Epoch:  0, Step:  540, Loss: 5.3965, Average Loss: 5.3247, Learning_Rate: 0.00054
+Time took: 29.5192, Epoch:  0, Step:  560, Loss: 5.2990, Average Loss: 5.2199, Learning_Rate: 0.00056
+Time took: 29.5659, Epoch:  0, Step:  580, Loss: 5.2426, Average Loss: 5.2462, Learning_Rate: 0.00058
+Time took: 29.4997, Epoch:  0, Step:  600, Loss: 5.1783, Average Loss: 5.2259, Learning_Rate: 0.0006
+Validation Loss: 5.129000, Time Took: 4.8189
+Time took: 34.1788, Epoch:  0, Step:  620, Loss: 5.0382, Average Loss: 5.1367, Learning_Rate: 0.0005999993263149173
+Time took: 28.9894, Epoch:  0, Step:  640, Loss: 5.1944, Average Loss: 5.0592, Learning_Rate: 0.0005999973052627463
+Time took: 29.0643, Epoch:  0, Step:  660, Loss: 4.9434, Average Loss: 5.0506, Learning_Rate: 0.0005999939368527179
+Time took: 29.0137, Epoch:  0, Step:  680, Loss: 4.9833, Average Loss: 4.8931, Learning_Rate: 0.0005999892211002168
+Time took: 29.0174, Epoch:  0, Step:  700, Loss: 4.9715, Average Loss: 5.0481, Learning_Rate: 0.0005999831580267814
+Validation Loss: 4.958449, Time Took: 4.7512
+Time took: 33.8143, Epoch:  0, Step:  720, Loss: 4.9753, Average Loss: 4.9660, Learning_Rate: 0.0005999757476601042
+Time took: 28.9231, Epoch:  0, Step:  740, Loss: 4.9315, Average Loss: 4.8228, Learning_Rate: 0.0005999669900340306
+Time took: 28.9168, Epoch:  0, Step:  760, Loss: 4.7516, Average Loss: 4.8382, Learning_Rate: 0.00059995688518856
+Time took: 29.0024, Epoch:  0, Step:  780, Loss: 4.9109, Average Loss: 4.7827, Learning_Rate: 0.000599945433169845
+Time took: 28.9998, Epoch:  0, Step:  800, Loss: 4.8879, Average Loss: 4.8210, Learning_Rate: 0.0005999326340301908
+Validation Loss: 4.713003, Time Took: 4.7513
+Time took: 33.8854, Epoch:  0, Step:  820, Loss: 4.8093, Average Loss: 4.7680, Learning_Rate: 0.0005999184878280558
+Time took: 29.0192, Epoch:  0, Step:  840, Loss: 4.6606, Average Loss: 4.6956, Learning_Rate: 0.0005999029946280505
+Time took: 29.0100, Epoch:  0, Step:  860, Loss: 4.7535, Average Loss: 4.6681, Learning_Rate: 0.0005998861545009381
+Time took: 28.9831, Epoch:  0, Step:  880, Loss: 4.7414, Average Loss: 4.6424, Learning_Rate: 0.0005998679675236334
+Time took: 29.0455, Epoch:  0, Step:  900, Loss: 4.6861, Average Loss: 4.5498, Learning_Rate: 0.0005998484337792029
+Validation Loss: 4.521942, Time Took: 4.7528
+Time took: 33.8526, Epoch:  0, Step:  920, Loss: 4.1398, Average Loss: 4.4809, Learning_Rate: 0.000599827553356864
+Time took: 28.9722, Epoch:  0, Step:  940, Loss: 3.9782, Average Loss: 4.5406, Learning_Rate: 0.0005998053263519851
+Time took: 29.0041, Epoch:  0, Step:  960, Loss: 4.5249, Average Loss: 4.5423, Learning_Rate: 0.0005997817528660849
+Time took: 29.0031, Epoch:  0, Step:  980, Loss: 4.4599, Average Loss: 4.3249, Learning_Rate: 0.0005997568330068318
+Time took: 28.9836, Epoch:  0, Step: 1000, Loss: 4.3133, Average Loss: 4.4541, Learning_Rate: 0.0005997305668880439
+Validation Loss: 4.288590, Time Took: 4.7522
+Time took: 33.8146, Epoch:  0, Step: 1020, Loss: 4.3511, Average Loss: 4.3408, Learning_Rate: 0.0005997029546296877
+Time took: 28.9930, Epoch:  0, Step: 1040, Loss: 4.3434, Average Loss: 4.2909, Learning_Rate: 0.0005996739963578784
+Time took: 28.9672, Epoch:  0, Step: 1060, Loss: 4.2290, Average Loss: 4.2630, Learning_Rate: 0.0005996436922048787
+Time took: 28.9935, Epoch:  0, Step: 1080, Loss: 4.2816, Average Loss: 4.2433, Learning_Rate: 0.0005996120423090984
+Time took: 28.9817, Epoch:  0, Step: 1100, Loss: 4.2930, Average Loss: 4.1357, Learning_Rate: 0.0005995790468150938
+Validation Loss: 4.123174, Time Took: 4.7503
+Time took: 33.8336, Epoch:  0, Step: 1120, Loss: 4.1457, Average Loss: 4.1116, Learning_Rate: 0.0005995447058735672
+Time took: 28.9581, Epoch:  0, Step: 1140, Loss: 3.6242, Average Loss: 4.0870, Learning_Rate: 0.000599509019641366
+Time took: 28.9928, Epoch:  0, Step: 1160, Loss: 4.2365, Average Loss: 4.1281, Learning_Rate: 0.0005994719882814818
+Time took: 28.9936, Epoch:  0, Step: 1180, Loss: 4.1825, Average Loss: 4.0644, Learning_Rate: 0.0005994336119630501
+Time took: 28.9484, Epoch:  0, Step: 1200, Loss: 3.9960, Average Loss: 4.0898, Learning_Rate: 0.0005993938908613491
+Validation Loss: 4.015875, Time Took: 4.7472
+Time took: 33.8038, Epoch:  0, Step: 1220, Loss: 4.3038, Average Loss: 4.0769, Learning_Rate: 0.0005993528251577994
+Time took: 29.0344, Epoch:  0, Step: 1240, Loss: 3.3342, Average Loss: 3.9440, Learning_Rate: 0.0005993104150399627
+Time took: 29.0088, Epoch:  0, Step: 1260, Loss: 3.7136, Average Loss: 3.8779, Learning_Rate: 0.000599266660701541
+Time took: 28.9640, Epoch:  0, Step: 1280, Loss: 4.1814, Average Loss: 4.0885, Learning_Rate: 0.000599221562342376
+Time took: 28.9853, Epoch:  0, Step: 1300, Loss: 4.1772, Average Loss: 4.0129, Learning_Rate: 0.0005991751201684481
+Validation Loss: 3.891391, Time Took: 4.7494
+Time took: 33.8562, Epoch:  0, Step: 1320, Loss: 4.0477, Average Loss: 3.9941, Learning_Rate: 0.0005991273343918751
+Time took: 28.9818, Epoch:  0, Step: 1340, Loss: 3.6247, Average Loss: 3.8988, Learning_Rate: 0.0005990782052309118
+Time took: 29.0118, Epoch:  0, Step: 1360, Loss: 4.0538, Average Loss: 3.9229, Learning_Rate: 0.0005990277329099485
+Time took: 28.9664, Epoch:  0, Step: 1380, Loss: 3.7824, Average Loss: 3.8383, Learning_Rate: 0.0005989759176595103
+Time took: 28.9951, Epoch:  0, Step: 1400, Loss: 3.8168, Average Loss: 3.9642, Learning_Rate: 0.0005989227597162559
+Validation Loss: 3.811187, Time Took: 4.7561
+Time took: 33.8186, Epoch:  0, Step: 1420, Loss: 3.8691, Average Loss: 3.7248, Learning_Rate: 0.0005988682593229768
+Time took: 28.9858, Epoch:  0, Step: 1440, Loss: 3.9890, Average Loss: 3.9291, Learning_Rate: 0.0005988124167285955
+Time took: 28.9523, Epoch:  0, Step: 1460, Loss: 3.6184, Average Loss: 3.8797, Learning_Rate: 0.000598755232188165
+Time took: 29.0174, Epoch:  0, Step: 1480, Loss: 3.7914, Average Loss: 3.8471, Learning_Rate: 0.0005986967059628676
+Time took: 28.9712, Epoch:  0, Step: 1500, Loss: 3.8757, Average Loss: 3.8667, Learning_Rate: 0.0005986368383200134
+Validation Loss: 3.723894, Time Took: 4.7526
+Time took: 33.8698, Epoch:  0, Step: 1520, Loss: 3.9079, Average Loss: 3.7620, Learning_Rate: 0.0005985756295330393
+Time took: 28.9871, Epoch:  0, Step: 1540, Loss: 3.5542, Average Loss: 3.6896, Learning_Rate: 0.0005985130798815075
+Time took: 28.9855, Epoch:  0, Step: 1560, Loss: 3.8361, Average Loss: 3.6964, Learning_Rate: 0.0005984491896511049
+Time took: 29.0026, Epoch:  0, Step: 1580, Loss: 3.6112, Average Loss: 3.7404, Learning_Rate: 0.0005983839591336406
+Time took: 28.9661, Epoch:  0, Step: 1600, Loss: 3.8402, Average Loss: 3.8026, Learning_Rate: 0.0005983173886270458
+Validation Loss: 3.695960, Time Took: 4.7508
+Time took: 33.8344, Epoch:  0, Step: 1620, Loss: 3.7826, Average Loss: 3.7106, Learning_Rate: 0.0005982494784353716
+Time took: 28.9742, Epoch:  0, Step: 1640, Loss: 3.6537, Average Loss: 3.7739, Learning_Rate: 0.0005981802288687883
+Time took: 28.9461, Epoch:  0, Step: 1660, Loss: 3.8139, Average Loss: 3.7891, Learning_Rate: 0.0005981096402435831
+Time took: 28.9454, Epoch:  0, Step: 1680, Loss: 3.9197, Average Loss: 3.7743, Learning_Rate: 0.0005980377128821596
+Time took: 28.9434, Epoch:  0, Step: 1700, Loss: 3.7953, Average Loss: 3.5716, Learning_Rate: 0.0005979644471130356
+Validation Loss: 3.627175, Time Took: 4.7496
+Time took: 33.8355, Epoch:  0, Step: 1720, Loss: 3.7551, Average Loss: 3.6643, Learning_Rate: 0.000597889843270842
+Time took: 29.0171, Epoch:  0, Step: 1740, Loss: 3.7710, Average Loss: 3.6241, Learning_Rate: 0.0005978139016963211
+Time took: 28.9952, Epoch:  0, Step: 1760, Loss: 3.8971, Average Loss: 3.6549, Learning_Rate: 0.0005977366227363253
+Time took: 28.9777, Epoch:  0, Step: 1780, Loss: 3.8420, Average Loss: 3.5955, Learning_Rate: 0.000597658006743815
+Time took: 28.9800, Epoch:  0, Step: 1800, Loss: 3.9555, Average Loss: 3.7533, Learning_Rate: 0.0005975780540778575
+Validation Loss: 3.568812, Time Took: 4.7534
+Time took: 33.8664, Epoch:  0, Step: 1820, Loss: 3.7434, Average Loss: 3.6350, Learning_Rate: 0.0005974967651036253
+Time took: 28.9741, Epoch:  0, Step: 1840, Loss: 3.6247, Average Loss: 3.6799, Learning_Rate: 0.0005974141401923939
+Time took: 29.0010, Epoch:  0, Step: 1860, Loss: 3.6018, Average Loss: 3.7312, Learning_Rate: 0.0005973301797215407
+Time took: 29.0096, Epoch:  0, Step: 1880, Loss: 3.6312, Average Loss: 3.6104, Learning_Rate: 0.0005972448840745432
+Time took: 28.9381, Epoch:  0, Step: 1900, Loss: 3.2284, Average Loss: 3.4121, Learning_Rate: 0.0005971582536409772
+Validation Loss: 3.535102, Time Took: 4.7486
+Time took: 33.8514, Epoch:  0, Step: 1920, Loss: 3.5992, Average Loss: 3.6492, Learning_Rate: 0.0005970702888165145
+Time took: 28.9859, Epoch:  0, Step: 1940, Loss: 3.4564, Average Loss: 3.6269, Learning_Rate: 0.000596980990002922
+Time took: 28.9923, Epoch:  0, Step: 1960, Loss: 2.5396, Average Loss: 3.5546, Learning_Rate: 0.000596890357608059
+Time took: 29.0198, Epoch:  0, Step: 1980, Loss: 3.5782, Average Loss: 3.5143, Learning_Rate: 0.0005967983920458761
+Time took: 28.9675, Epoch:  0, Step: 2000, Loss: 2.8405, Average Loss: 3.4236, Learning_Rate: 0.0005967050937364128
+Validation Loss: 3.507926, Time Took: 4.7488
+Time took: 33.8962, Epoch:  0, Step: 2020, Loss: 3.5720, Average Loss: 3.5986, Learning_Rate: 0.0005966104631057958
+Time took: 29.0007, Epoch:  0, Step: 2040, Loss: 3.7568, Average Loss: 3.5636, Learning_Rate: 0.0005965145005862369
+Time took: 29.0172, Epoch:  0, Step: 2060, Loss: 3.6997, Average Loss: 3.5428, Learning_Rate: 0.000596417206616031
+Time took: 29.0062, Epoch:  0, Step: 2080, Loss: 3.5281, Average Loss: 3.5565, Learning_Rate: 0.0005963185816395544
+Time took: 29.0135, Epoch:  0, Step: 2100, Loss: 3.5639, Average Loss: 3.5899, Learning_Rate: 0.0005962186261072627
+Validation Loss: 3.468039, Time Took: 4.7467
+Time took: 33.8691, Epoch:  0, Step: 2120, Loss: 3.5932, Average Loss: 3.5605, Learning_Rate: 0.0005961173404756883
+Time took: 28.9864, Epoch:  0, Step: 2140, Loss: 3.5197, Average Loss: 3.4504, Learning_Rate: 0.0005960147252074388
+Time took: 29.0269, Epoch:  0, Step: 2160, Loss: 3.5526, Average Loss: 3.5099, Learning_Rate: 0.0005959107807711946
+Time took: 29.0224, Epoch:  0, Step: 2180, Loss: 3.7236, Average Loss: 3.4322, Learning_Rate: 0.0005958055076417073
+Time took: 29.0181, Epoch:  0, Step: 2200, Loss: 3.1185, Average Loss: 3.4831, Learning_Rate: 0.0005956989062997965
+Validation Loss: 3.468094, Time Took: 4.7555
+Time took: 33.7976, Epoch:  0, Step: 2220, Loss: 3.5248, Average Loss: 3.6103, Learning_Rate: 0.0005955909772323487
+Time took: 29.0023, Epoch:  0, Step: 2240, Loss: 3.5738, Average Loss: 3.5313, Learning_Rate: 0.0005954817209323144
+Time took: 28.9444, Epoch:  0, Step: 2260, Loss: 3.3073, Average Loss: 3.3761, Learning_Rate: 0.000595371137898706
+Time took: 28.9804, Epoch:  0, Step: 2280, Loss: 3.4960, Average Loss: 3.4223, Learning_Rate: 0.0005952592286365958
+Time took: 29.0337, Epoch:  0, Step: 2300, Loss: 3.3145, Average Loss: 3.4923, Learning_Rate: 0.000595145993657113
+Validation Loss: 3.408483, Time Took: 4.7488
+Time took: 33.7719, Epoch:  0, Step: 2320, Loss: 2.7327, Average Loss: 3.3586, Learning_Rate: 0.0005950314334774424
+Time took: 28.9586, Epoch:  0, Step: 2340, Loss: 3.7279, Average Loss: 3.3841, Learning_Rate: 0.0005949155486208211
+Time took: 29.0140, Epoch:  0, Step: 2360, Loss: 3.5538, Average Loss: 3.4356, Learning_Rate: 0.0005947983396165365
+Time took: 28.9544, Epoch:  0, Step: 2380, Loss: 3.4387, Average Loss: 3.5295, Learning_Rate: 0.0005946798069999239
+Time took: 28.9799, Epoch:  0, Step: 2400, Loss: 3.4493, Average Loss: 3.5372, Learning_Rate: 0.0005945599513123642
+Validation Loss: 3.388925, Time Took: 4.7472
+Time took: 33.8280, Epoch:  0, Step: 2420, Loss: 2.8535, Average Loss: 3.3607, Learning_Rate: 0.0005944387731012809
+Time took: 28.9523, Epoch:  0, Step: 2440, Loss: 3.6783, Average Loss: 3.4354, Learning_Rate: 0.000594316272920138
+Time took: 29.0000, Epoch:  0, Step: 2460, Loss: 3.4299, Average Loss: 3.4426, Learning_Rate: 0.0005941924513284377
+Time took: 28.9283, Epoch:  0, Step: 2480, Loss: 3.5019, Average Loss: 3.3586, Learning_Rate: 0.0005940673088917172
+Time took: 29.0358, Epoch:  0, Step: 2500, Loss: 3.1602, Average Loss: 3.3023, Learning_Rate: 0.0005939408461815466
+Validation Loss: 3.375301, Time Took: 4.7501
+Time took: 33.8382, Epoch:  0, Step: 2520, Loss: 3.5838, Average Loss: 3.5140, Learning_Rate: 0.0005938130637755264
+Time took: 29.0065, Epoch:  0, Step: 2540, Loss: 3.2313, Average Loss: 3.4740, Learning_Rate: 0.0005936839622572841
+Time took: 29.0009, Epoch:  0, Step: 2560, Loss: 3.4670, Average Loss: 3.4097, Learning_Rate: 0.0005935535422164726
+Time took: 28.9920, Epoch:  0, Step: 2580, Loss: 3.4521, Average Loss: 3.4176, Learning_Rate: 0.0005934218042487667
+Time took: 29.0362, Epoch:  0, Step: 2600, Loss: 3.5760, Average Loss: 3.3917, Learning_Rate: 0.0005932887489558604
+Validation Loss: 3.344359, Time Took: 4.7511
+Time took: 33.8774, Epoch:  0, Step: 2620, Loss: 3.5684, Average Loss: 3.3072, Learning_Rate: 0.000593154376945465
+Time took: 28.9506, Epoch:  0, Step: 2640, Loss: 3.2576, Average Loss: 3.2793, Learning_Rate: 0.0005930186888313052
+Time took: 28.9745, Epoch:  0, Step: 2660, Loss: 3.2972, Average Loss: 3.3641, Learning_Rate: 0.000592881685233117
+Time took: 29.0015, Epoch:  0, Step: 2680, Loss: 3.5303, Average Loss: 3.2927, Learning_Rate: 0.0005927433667766446
+Time took: 29.0189, Epoch:  0, Step: 2700, Loss: 3.4670, Average Loss: 3.3303, Learning_Rate: 0.0005926037340936379
+Validation Loss: 3.332988, Time Took: 4.7561
+Time took: 33.8433, Epoch:  0, Step: 2720, Loss: 3.5037, Average Loss: 3.4237, Learning_Rate: 0.000592462787821849
+Time took: 28.9995, Epoch:  0, Step: 2740, Loss: 3.3174, Average Loss: 3.3324, Learning_Rate: 0.0005923205286050298
+Time took: 28.9874, Epoch:  0, Step: 2760, Loss: 2.8774, Average Loss: 3.4107, Learning_Rate: 0.0005921769570929288
+Time took: 28.9888, Epoch:  0, Step: 2780, Loss: 3.3833, Average Loss: 3.4102, Learning_Rate: 0.0005920320739412884
+Time took: 29.0366, Epoch:  0, Step: 2800, Loss: 3.3504, Average Loss: 3.4554, Learning_Rate: 0.0005918858798118415
+Validation Loss: 3.305325, Time Took: 4.7497
+Time took: 33.8241, Epoch:  0, Step: 2820, Loss: 3.5625, Average Loss: 3.3453, Learning_Rate: 0.0005917383753723088
+Time took: 29.0095, Epoch:  0, Step: 2840, Loss: 3.5219, Average Loss: 3.3577, Learning_Rate: 0.0005915895612963959
+Time took: 28.9934, Epoch:  0, Step: 2860, Loss: 3.4084, Average Loss: 3.3339, Learning_Rate: 0.0005914394382637893
+Time took: 29.3018, Epoch:  0, Step: 2880, Loss: 3.5832, Average Loss: 3.4123, Learning_Rate: 0.0005912880069601548
+Time took: 29.5304, Epoch:  0, Step: 2900, Loss: 3.2499, Average Loss: 3.3170, Learning_Rate: 0.0005911352680771329
+Validation Loss: 3.278714, Time Took: 4.7702
+Time took: 34.2530, Epoch:  0, Step: 2920, Loss: 3.3849, Average Loss: 3.1942, Learning_Rate: 0.0005909812223123367
+Time took: 29.3964, Epoch:  0, Step: 2940, Loss: 2.9538, Average Loss: 3.2008, Learning_Rate: 0.000590825870369348
+Time took: 29.4006, Epoch:  0, Step: 2960, Loss: 3.3862, Average Loss: 3.3235, Learning_Rate: 0.0005906692129577146
+Time took: 29.3674, Epoch:  0, Step: 2980, Loss: 3.4234, Average Loss: 3.3823, Learning_Rate: 0.0005905112507929466
+Time took: 29.3790, Epoch:  0, Step: 3000, Loss: 2.9745, Average Loss: 3.3266, Learning_Rate: 0.0005903519845965136
+Validation Loss: 3.257883, Time Took: 4.7638
+Time took: 34.2705, Epoch:  0, Step: 3020, Loss: 3.3695, Average Loss: 3.3809, Learning_Rate: 0.0005901914150958412
+Time took: 29.4043, Epoch:  0, Step: 3040, Loss: 3.4106, Average Loss: 3.2523, Learning_Rate: 0.0005900295430243074
+Time took: 29.3745, Epoch:  0, Step: 3060, Loss: 3.1180, Average Loss: 3.1947, Learning_Rate: 0.0005898663691212398
+Time took: 29.3868, Epoch:  0, Step: 3080, Loss: 3.2145, Average Loss: 3.2099, Learning_Rate: 0.0005897018941319116
+Time took: 29.4620, Epoch:  0, Step: 3100, Loss: 3.2985, Average Loss: 3.3193, Learning_Rate: 0.000589536118807539
+Validation Loss: 3.254064, Time Took: 4.7610
+Time took: 34.3893, Epoch:  0, Step: 3120, Loss: 3.4663, Average Loss: 3.4195, Learning_Rate: 0.0005893690439052766
+Time took: 29.4495, Epoch:  0, Step: 3140, Loss: 3.3756, Average Loss: 3.3245, Learning_Rate: 0.0005892006701882155
+Time took: 29.3327, Epoch:  0, Step: 3160, Loss: 3.3100, Average Loss: 3.2036, Learning_Rate: 0.0005890309984253781
+Time took: 29.3926, Epoch:  0, Step: 3180, Loss: 2.2003, Average Loss: 3.1898, Learning_Rate: 0.0005888600293917159
+Time took: 29.4628, Epoch:  0, Step: 3200, Loss: 3.5175, Average Loss: 3.1466, Learning_Rate: 0.0005886877638681057
+Validation Loss: 3.249613, Time Took: 4.7692
+Time took: 34.2247, Epoch:  0, Step: 3220, Loss: 2.7810, Average Loss: 3.1246, Learning_Rate: 0.0005885142026413452
+Time took: 29.3674, Epoch:  0, Step: 3240, Loss: 2.9569, Average Loss: 3.3298, Learning_Rate: 0.0005883393465041507
+Time took: 29.4603, Epoch:  0, Step: 3260, Loss: 3.4286, Average Loss: 3.3420, Learning_Rate: 0.0005881631962551522
+Time took: 29.3873, Epoch:  0, Step: 3280, Loss: 3.2433, Average Loss: 3.3594, Learning_Rate: 0.0005879857526988909
+Time took: 29.4125, Epoch:  0, Step: 3300, Loss: 3.2369, Average Loss: 3.2242, Learning_Rate: 0.0005878070166458148
+Validation Loss: 3.214736, Time Took: 4.7616
+Time took: 34.2335, Epoch:  0, Step: 3320, Loss: 3.2810, Average Loss: 3.3074, Learning_Rate: 0.0005876269889122751
+Time took: 29.3626, Epoch:  0, Step: 3340, Loss: 3.4736, Average Loss: 3.3273, Learning_Rate: 0.0005874456703205226
+Time took: 29.4747, Epoch:  0, Step: 3360, Loss: 3.4406, Average Loss: 3.2951, Learning_Rate: 0.0005872630616987041
+Time took: 29.4099, Epoch:  0, Step: 3380, Loss: 3.4009, Average Loss: 3.3562, Learning_Rate: 0.000587079163880858
+Time took: 29.3979, Epoch:  0, Step: 3400, Loss: 3.2386, Average Loss: 3.1833, Learning_Rate: 0.0005868939777069115
+Validation Loss: 3.192206, Time Took: 4.7706
+Time took: 34.2751, Epoch:  0, Step: 3420, Loss: 3.1371, Average Loss: 3.2274, Learning_Rate: 0.0005867075040226757
+Time took: 29.3909, Epoch:  0, Step: 3440, Loss: 2.7061, Average Loss: 3.2141, Learning_Rate: 0.0005865197436798423
+Time took: 29.3877, Epoch:  0, Step: 3460, Loss: 3.3794, Average Loss: 3.1968, Learning_Rate: 0.00058633069753598
+Time took: 29.4057, Epoch:  0, Step: 3480, Loss: 3.0710, Average Loss: 3.2230, Learning_Rate: 0.0005861403664545297
+Time took: 29.4408, Epoch:  0, Step: 3500, Loss: 3.1470, Average Loss: 3.2203, Learning_Rate: 0.0005859487513048013
+Validation Loss: 3.200155, Time Took: 4.7620
+Time took: 34.2540, Epoch:  0, Step: 3520, Loss: 3.2718, Average Loss: 3.2498, Learning_Rate: 0.0005857558529619697
+Time took: 29.3914, Epoch:  0, Step: 3540, Loss: 3.0559, Average Loss: 3.1444, Learning_Rate: 0.0005855616723070703
+Time took: 29.4234, Epoch:  0, Step: 3560, Loss: 2.8643, Average Loss: 3.1626, Learning_Rate: 0.0005853662102269952
+Time took: 29.4112, Epoch:  0, Step: 3580, Loss: 3.4545, Average Loss: 3.3452, Learning_Rate: 0.0005851694676144896
+Time took: 29.5885, Epoch:  0, Step: 3600, Loss: 3.3549, Average Loss: 3.1459, Learning_Rate: 0.0005849714453681472
+Validation Loss: 3.198658, Time Took: 4.7637
+Time took: 34.2417, Epoch:  0, Step: 3620, Loss: 3.3513, Average Loss: 3.2802, Learning_Rate: 0.000584772144392406
+Time took: 29.4249, Epoch:  0, Step: 3640, Loss: 3.2941, Average Loss: 3.1956, Learning_Rate: 0.0005845715655975447
+Time took: 29.3873, Epoch:  0, Step: 3660, Loss: 3.1976, Average Loss: 3.2388, Learning_Rate: 0.0005843697098996783
+Time took: 29.3977, Epoch:  0, Step: 3680, Loss: 3.3668, Average Loss: 3.3334, Learning_Rate: 0.0005841665782207533
+Time took: 29.4180, Epoch:  0, Step: 3700, Loss: 3.2843, Average Loss: 3.2005, Learning_Rate: 0.000583962171488545
+Validation Loss: 3.153752, Time Took: 4.7604
+Time took: 34.2818, Epoch:  0, Step: 3720, Loss: 3.3396, Average Loss: 3.2145, Learning_Rate: 0.0005837564906366516
+Time took: 29.3783, Epoch:  0, Step: 3740, Loss: 2.7354, Average Loss: 3.0461, Learning_Rate: 0.0005835495366044908
+Time took: 29.3825, Epoch:  0, Step: 3760, Loss: 3.2660, Average Loss: 3.1462, Learning_Rate: 0.0005833413103372955
+Time took: 29.4188, Epoch:  0, Step: 3780, Loss: 3.2382, Average Loss: 3.2046, Learning_Rate: 0.0005831318127861093
+Time took: 29.3932, Epoch:  0, Step: 3800, Loss: 3.3650, Average Loss: 3.1191, Learning_Rate: 0.0005829210449077824
+Validation Loss: 3.143864, Time Took: 4.7165
+Time took: 33.7423, Epoch:  0, Step: 3820, Loss: 2.8031, Average Loss: 3.1879, Learning_Rate: 0.0005827090076649665
+Time took: 28.9764, Epoch:  0, Step: 3840, Loss: 3.2506, Average Loss: 3.2374, Learning_Rate: 0.0005824957020261113
+Time took: 29.0497, Epoch:  0, Step: 3860, Loss: 3.3352, Average Loss: 3.1730, Learning_Rate: 0.00058228112896546
+Time took: 28.9716, Epoch:  0, Step: 3880, Loss: 3.0925, Average Loss: 3.1985, Learning_Rate: 0.0005820652894630439
+Time took: 28.8933, Epoch:  0, Step: 3900, Loss: 2.9945, Average Loss: 2.9993, Learning_Rate: 0.0005818481845046793
+Validation Loss: 3.159412, Time Took: 4.7163
+Time took: 33.8140, Epoch:  0, Step: 3920, Loss: 3.3339, Average Loss: 3.0546, Learning_Rate: 0.0005816298150819617
+Time took: 28.9953, Epoch:  0, Step: 3940, Loss: 3.3892, Average Loss: 3.2278, Learning_Rate: 0.0005814101821922622
+Time took: 29.0030, Epoch:  0, Step: 3960, Loss: 3.4821, Average Loss: 3.2502, Learning_Rate: 0.0005811892868387224
+Time took: 28.9883, Epoch:  0, Step: 3980, Loss: 3.3108, Average Loss: 3.1723, Learning_Rate: 0.0005809671300302503
+Time took: 29.0002, Epoch:  0, Step: 4000, Loss: 2.0837, Average Loss: 3.0511, Learning_Rate: 0.0005807437127815151
+Validation Loss: 3.141967, Time Took: 4.7144
+Time took: 33.8147, Epoch:  0, Step: 4020, Loss: 3.2366, Average Loss: 3.1674, Learning_Rate: 0.0005805190361129431
+Time took: 28.9637, Epoch:  0, Step: 4040, Loss: 2.6524, Average Loss: 3.0487, Learning_Rate: 0.0005802931010507127
+Time took: 28.9822, Epoch:  0, Step: 4060, Loss: 3.2858, Average Loss: 3.2074, Learning_Rate: 0.0005800659086267498
+Time took: 28.9636, Epoch:  0, Step: 4080, Loss: 3.0276, Average Loss: 3.2002, Learning_Rate: 0.0005798374598787234
+Time took: 28.9859, Epoch:  0, Step: 4100, Loss: 3.1994, Average Loss: 3.0447, Learning_Rate: 0.0005796077558500402
+Validation Loss: 3.103751, Time Took: 4.7143
+Time took: 33.7645, Epoch:  0, Step: 4120, Loss: 3.4022, Average Loss: 3.2777, Learning_Rate: 0.0005793767975898405
+Time took: 28.9700, Epoch:  0, Step: 4140, Loss: 2.6987, Average Loss: 3.0632, Learning_Rate: 0.0005791445861529928
+Time took: 28.9385, Epoch:  0, Step: 4160, Loss: 3.3664, Average Loss: 3.1702, Learning_Rate: 0.0005789111226000897
+Time took: 29.0218, Epoch:  0, Step: 4180, Loss: 2.9315, Average Loss: 3.0747, Learning_Rate: 0.0005786764079974426
+Time took: 28.9970, Epoch:  0, Step: 4200, Loss: 3.5207, Average Loss: 3.2008, Learning_Rate: 0.0005784404434170763
+Validation Loss: 3.103196, Time Took: 4.7213
+Time took: 33.7712, Epoch:  0, Step: 4220, Loss: 3.1008, Average Loss: 3.1030, Learning_Rate: 0.0005782032299367257
+Time took: 28.9823, Epoch:  0, Step: 4240, Loss: 3.2402, Average Loss: 3.1665, Learning_Rate: 0.000577964768639829
+Time took: 28.9882, Epoch:  0, Step: 4260, Loss: 3.0844, Average Loss: 3.1905, Learning_Rate: 0.000577725060615524
+Time took: 28.9756, Epoch:  0, Step: 4280, Loss: 2.9284, Average Loss: 3.0519, Learning_Rate: 0.0005774841069586428
+Time took: 28.9965, Epoch:  0, Step: 4300, Loss: 3.2049, Average Loss: 3.1155, Learning_Rate: 0.0005772419087697066
+Validation Loss: 3.086684, Time Took: 4.7172
+Time took: 33.8152, Epoch:  0, Step: 4320, Loss: 3.1576, Average Loss: 3.1429, Learning_Rate: 0.0005769984671549208
+Time took: 28.9949, Epoch:  0, Step: 4340, Loss: 3.1869, Average Loss: 3.1850, Learning_Rate: 0.0005767537832261701
+Time took: 28.9649, Epoch:  0, Step: 4360, Loss: 3.2594, Average Loss: 3.2244, Learning_Rate: 0.0005765078581010132
+Time took: 28.9595, Epoch:  0, Step: 4380, Loss: 3.3538, Average Loss: 3.2058, Learning_Rate: 0.0005762606929026779
+Time took: 28.9563, Epoch:  0, Step: 4400, Loss: 2.9034, Average Loss: 3.1170, Learning_Rate: 0.0005760122887600557
+Validation Loss: 3.078557, Time Took: 4.7192
+Time took: 33.7793, Epoch:  0, Step: 4420, Loss: 3.1821, Average Loss: 3.1654, Learning_Rate: 0.0005757626468076969
+Time took: 28.9682, Epoch:  0, Step: 4440, Loss: 3.2732, Average Loss: 3.1555, Learning_Rate: 0.0005755117681858052
+Time took: 29.0320, Epoch:  0, Step: 4460, Loss: 3.2739, Average Loss: 3.2021, Learning_Rate: 0.0005752596540402329
+Time took: 28.9072, Epoch:  0, Step: 4480, Loss: 1.6011, Average Loss: 3.0753, Learning_Rate: 0.000575006305522475
+Time took: 28.9475, Epoch:  0, Step: 4500, Loss: 3.1372, Average Loss: 3.1643, Learning_Rate: 0.0005747517237896646
+Validation Loss: 3.100888, Time Took: 4.7161
+Time took: 33.7478, Epoch:  0, Step: 4520, Loss: 3.5338, Average Loss: 3.1048, Learning_Rate: 0.0005744959100045672
+Time took: 28.9852, Epoch:  0, Step: 4540, Loss: 2.7885, Average Loss: 3.1062, Learning_Rate: 0.0005742388653355756
+Time took: 28.9772, Epoch:  0, Step: 4560, Loss: 3.0662, Average Loss: 3.1174, Learning_Rate: 0.0005739805909567042
+Time took: 29.0153, Epoch:  0, Step: 4580, Loss: 3.0507, Average Loss: 3.1267, Learning_Rate: 0.0005737210880475845
+Time took: 28.9941, Epoch:  0, Step: 4600, Loss: 3.1599, Average Loss: 3.1123, Learning_Rate: 0.0005734603577934586
+Validation Loss: 3.074725, Time Took: 4.7177
+Time took: 33.7846, Epoch:  0, Step: 4620, Loss: 3.0489, Average Loss: 2.9332, Learning_Rate: 0.0005731984013851745
+Time took: 28.9582, Epoch:  0, Step: 4640, Loss: 3.2958, Average Loss: 3.1059, Learning_Rate: 0.0005729352200191806
+Time took: 29.0361, Epoch:  0, Step: 4660, Loss: 3.2152, Average Loss: 3.1592, Learning_Rate: 0.0005726708148975201
+Time took: 28.9821, Epoch:  0, Step: 4680, Loss: 3.2501, Average Loss: 3.0383, Learning_Rate: 0.0005724051872278252
+Time took: 28.9850, Epoch:  0, Step: 4700, Loss: 3.0896, Average Loss: 3.1256, Learning_Rate: 0.0005721383382233123
+Validation Loss: 3.092068, Time Took: 4.7211
+Time took: 33.7727, Epoch:  0, Step: 4720, Loss: 3.2293, Average Loss: 3.1301, Learning_Rate: 0.000571870269102776
+Time took: 28.9651, Epoch:  0, Step: 4740, Loss: 3.1534, Average Loss: 3.0273, Learning_Rate: 0.0005716009810905834
+Time took: 28.9673, Epoch:  0, Step: 4760, Loss: 2.1511, Average Loss: 2.9885, Learning_Rate: 0.0005713304754166689
+Time took: 29.0036, Epoch:  0, Step: 4780, Loss: 3.0887, Average Loss: 3.2169, Learning_Rate: 0.0005710587533165285
+Time took: 28.9394, Epoch:  0, Step: 4800, Loss: 2.7660, Average Loss: 3.0225, Learning_Rate: 0.0005707858160312135
+Validation Loss: 3.057422, Time Took: 4.7192
+Time took: 33.7600, Epoch:  0, Step: 4820, Loss: 3.2535, Average Loss: 3.1164, Learning_Rate: 0.0005705116648073264
+Time took: 28.9978, Epoch:  0, Step: 4840, Loss: 2.5967, Average Loss: 3.1132, Learning_Rate: 0.0005702363008970129
+Time took: 28.9875, Epoch:  0, Step: 4860, Loss: 2.4520, Average Loss: 3.0857, Learning_Rate: 0.0005699597255579585
+Time took: 28.9904, Epoch:  0, Step: 4880, Loss: 3.2718, Average Loss: 3.0381, Learning_Rate: 0.0005696819400533814
+Time took: 28.9995, Epoch:  0, Step: 4900, Loss: 2.7788, Average Loss: 3.1149, Learning_Rate: 0.0005694029456520271
+Validation Loss: 3.041218, Time Took: 4.7162
+Time took: 33.8111, Epoch:  0, Step: 4920, Loss: 3.2585, Average Loss: 3.1526, Learning_Rate: 0.0005691227436281621
+Time took: 28.9637, Epoch:  0, Step: 4940, Loss: 2.5707, Average Loss: 3.0216, Learning_Rate: 0.0005688413352615693
+Time took: 29.0185, Epoch:  0, Step: 4960, Loss: 3.1722, Average Loss: 3.0911, Learning_Rate: 0.000568558721837541
+Time took: 29.0030, Epoch:  0, Step: 4980, Loss: 3.3223, Average Loss: 3.0079, Learning_Rate: 0.0005682749046468733
+Time took: 28.9779, Epoch:  0, Step: 5000, Loss: 2.8434, Average Loss: 3.0567, Learning_Rate: 0.0005679898849858603
+Validation Loss: 3.009685, Time Took: 4.7154
+Time took: 33.7846, Epoch:  0, Step: 5020, Loss: 3.4210, Average Loss: 3.0546, Learning_Rate: 0.000567703664156289
+Time took: 28.9632, Epoch:  0, Step: 5040, Loss: 3.3213, Average Loss: 3.1308, Learning_Rate: 0.0005674162434654315
+Time took: 28.9618, Epoch:  0, Step: 5060, Loss: 3.4151, Average Loss: 3.1304, Learning_Rate: 0.0005671276242260407
+Time took: 29.0188, Epoch:  0, Step: 5080, Loss: 3.0918, Average Loss: 3.0854, Learning_Rate: 0.0005668378077563434
+Time took: 29.0043, Epoch:  0, Step: 5100, Loss: 3.1724, Average Loss: 3.1679, Learning_Rate: 0.0005665467953800351
+Validation Loss: 2.986379, Time Took: 4.7169
+Time took: 33.7407, Epoch:  0, Step: 5120, Loss: 3.1527, Average Loss: 3.0379, Learning_Rate: 0.0005662545884262726
+Time took: 29.0157, Epoch:  0, Step: 5140, Loss: 3.3317, Average Loss: 3.2036, Learning_Rate: 0.0005659611882296695
+Time took: 28.9468, Epoch:  0, Step: 5160, Loss: 3.1066, Average Loss: 3.1240, Learning_Rate: 0.0005656665961302892
+Time took: 29.0038, Epoch:  0, Step: 5180, Loss: 3.0619, Average Loss: 2.8799, Learning_Rate: 0.0005653708134736386
+Time took: 28.9802, Epoch:  0, Step: 5200, Loss: 3.3359, Average Loss: 3.0077, Learning_Rate: 0.0005650738416106626
+Validation Loss: 2.986815, Time Took: 4.7172
+Time took: 33.7545, Epoch:  0, Step: 5220, Loss: 2.8665, Average Loss: 3.0884, Learning_Rate: 0.0005647756818977377
+Time took: 28.9625, Epoch:  0, Step: 5240, Loss: 3.2034, Average Loss: 3.0243, Learning_Rate: 0.0005644763356966654
+Time took: 29.0027, Epoch:  0, Step: 5260, Loss: 3.0967, Average Loss: 3.1115, Learning_Rate: 0.0005641758043746667
+Time took: 29.0018, Epoch:  0, Step: 5280, Loss: 2.8429, Average Loss: 3.1053, Learning_Rate: 0.0005638740893043751
+Time took: 29.0025, Epoch:  0, Step: 5300, Loss: 3.1991, Average Loss: 2.9716, Learning_Rate: 0.000563571191863831
+Validation Loss: 2.993087, Time Took: 4.7187
+Time took: 33.7799, Epoch:  0, Step: 5320, Loss: 3.1757, Average Loss: 3.1050, Learning_Rate: 0.0005632671134364751
+Time took: 28.9669, Epoch:  0, Step: 5340, Loss: 3.0627, Average Loss: 2.9167, Learning_Rate: 0.0005629618554111417
+Time took: 28.9794, Epoch:  0, Step: 5360, Loss: 3.2120, Average Loss: 3.1551, Learning_Rate: 0.0005626554191820532
+Time took: 29.0090, Epoch:  0, Step: 5380, Loss: 3.2689, Average Loss: 3.1357, Learning_Rate: 0.0005623478061488132
+Time took: 28.9615, Epoch:  0, Step: 5400, Loss: 3.1055, Average Loss: 2.9778, Learning_Rate: 0.0005620390177163998
+Validation Loss: 2.966751, Time Took: 4.7178
+Time took: 33.8098, Epoch:  0, Step: 5420, Loss: 2.9212, Average Loss: 2.8765, Learning_Rate: 0.0005617290552951601
+Time took: 28.9060, Epoch:  0, Step: 5440, Loss: 1.7407, Average Loss: 2.8930, Learning_Rate: 0.0005614179203008028
+Time took: 29.0476, Epoch:  0, Step: 5460, Loss: 3.2078, Average Loss: 2.9552, Learning_Rate: 0.0005611056141543926
+Time took: 29.0411, Epoch:  0, Step: 5480, Loss: 3.2125, Average Loss: 3.1699, Learning_Rate: 0.0005607921382823428
+Time took: 28.9459, Epoch:  0, Step: 5500, Loss: 3.2695, Average Loss: 3.0808, Learning_Rate: 0.0005604774941164094
+Validation Loss: 2.961463, Time Took: 4.7209
+Time took: 33.7820, Epoch:  0, Step: 5520, Loss: 3.0849, Average Loss: 3.1717, Learning_Rate: 0.0005601616830936846
+Time took: 28.9804, Epoch:  0, Step: 5540, Loss: 3.1945, Average Loss: 3.0722, Learning_Rate: 0.0005598447066565899
+Time took: 28.9572, Epoch:  0, Step: 5560, Loss: 3.2016, Average Loss: 2.9720, Learning_Rate: 0.0005595265662528695
+Time took: 28.9341, Epoch:  0, Step: 5580, Loss: 2.5817, Average Loss: 2.9867, Learning_Rate: 0.0005592072633355845
+Time took: 29.0031, Epoch:  0, Step: 5600, Loss: 3.1466, Average Loss: 2.9772, Learning_Rate: 0.0005588867993631048
+Validation Loss: 2.943640, Time Took: 4.7170
+Time took: 33.7810, Epoch:  0, Step: 5620, Loss: 3.1964, Average Loss: 2.9822, Learning_Rate: 0.0005585651757991036
+Time took: 28.9558, Epoch:  0, Step: 5640, Loss: 3.0104, Average Loss: 3.0976, Learning_Rate: 0.0005582423941125505
+Time took: 28.9609, Epoch:  0, Step: 5660, Loss: 2.4056, Average Loss: 2.9346, Learning_Rate: 0.0005579184557777044
+Time took: 28.9290, Epoch:  0, Step: 5680, Loss: 3.0927, Average Loss: 2.8950, Learning_Rate: 0.0005575933622741073
+Time took: 28.9805, Epoch:  0, Step: 5700, Loss: 1.9853, Average Loss: 3.0043, Learning_Rate: 0.0005572671150865771
+Validation Loss: 2.962339, Time Took: 4.7205
+Time took: 33.7876, Epoch:  0, Step: 5720, Loss: 2.6684, Average Loss: 2.9561, Learning_Rate: 0.0005569397157052009
+Time took: 29.0189, Epoch:  0, Step: 5740, Loss: 3.1066, Average Loss: 3.1198, Learning_Rate: 0.0005566111656253285
+Time took: 28.9719, Epoch:  0, Step: 5760, Loss: 3.3360, Average Loss: 3.0403, Learning_Rate: 0.0005562814663475652
+Time took: 29.0094, Epoch:  0, Step: 5780, Loss: 2.8311, Average Loss: 2.9514, Learning_Rate: 0.0005559506193777652
+Time took: 29.0246, Epoch:  0, Step: 5800, Loss: 2.6349, Average Loss: 2.9524, Learning_Rate: 0.0005556186262270244
+Validation Loss: 2.934297, Time Took: 4.7164
+Time took: 33.8132, Epoch:  0, Step: 5820, Loss: 2.6399, Average Loss: 3.0047, Learning_Rate: 0.0005552854884116739
+Time took: 28.9443, Epoch:  0, Step: 5840, Loss: 3.2094, Average Loss: 2.9528, Learning_Rate: 0.0005549512074532731
+Time took: 29.0354, Epoch:  0, Step: 5860, Loss: 2.9312, Average Loss: 3.0542, Learning_Rate: 0.000554615784878602
+Time took: 28.9971, Epoch:  0, Step: 5880, Loss: 3.3691, Average Loss: 2.9983, Learning_Rate: 0.0005542792222196553
+Time took: 28.9318, Epoch:  0, Step: 5900, Loss: 3.2386, Average Loss: 2.7233, Learning_Rate: 0.0005539415210136345
+Validation Loss: 2.957993, Time Took: 4.7174
+Time took: 33.8389, Epoch:  0, Step: 5920, Loss: 3.1764, Average Loss: 3.0770, Learning_Rate: 0.0005536026828029415
+Time took: 28.9190, Epoch:  0, Step: 5940, Loss: 3.1277, Average Loss: 2.8125, Learning_Rate: 0.000553262709135171
+Time took: 28.9591, Epoch:  0, Step: 5960, Loss: 3.2314, Average Loss: 2.8179, Learning_Rate: 0.0005529216015631044
+Time took: 28.9901, Epoch:  0, Step: 5980, Loss: 2.9919, Average Loss: 2.9083, Learning_Rate: 0.000552579361644701
+Time took: 29.0205, Epoch:  0, Step: 6000, Loss: 3.0990, Average Loss: 3.0856, Learning_Rate: 0.0005522359909430929
+Validation Loss: 2.939197, Time Took: 4.7232
+Time took: 33.7569, Epoch:  0, Step: 6020, Loss: 2.9133, Average Loss: 2.9132, Learning_Rate: 0.0005518914910265764
+Time took: 29.0085, Epoch:  0, Step: 6040, Loss: 2.4040, Average Loss: 2.7953, Learning_Rate: 0.0005515458634686055
+Time took: 29.0336, Epoch:  0, Step: 6060, Loss: 2.6469, Average Loss: 2.9632, Learning_Rate: 0.0005511991098477842
+Time took: 28.9512, Epoch:  0, Step: 6080, Loss: 3.0939, Average Loss: 2.9767, Learning_Rate: 0.0005508512317478603
+Time took: 28.9485, Epoch:  0, Step: 6100, Loss: 3.0691, Average Loss: 2.9218, Learning_Rate: 0.0005505022307577168
+Validation Loss: 2.942223, Time Took: 4.7163
+Time took: 33.7996, Epoch:  0, Step: 6120, Loss: 2.9265, Average Loss: 2.9796, Learning_Rate: 0.0005501521084713656
+Time took: 29.0119, Epoch:  0, Step: 6140, Loss: 3.2327, Average Loss: 2.9030, Learning_Rate: 0.0005498008664879402
+Time took: 29.0103, Epoch:  0, Step: 6160, Loss: 2.0741, Average Loss: 2.8213, Learning_Rate: 0.000549448506411688
+Time took: 28.9457, Epoch:  0, Step: 6180, Loss: 3.1867, Average Loss: 3.0118, Learning_Rate: 0.0005490950298519629
+Time took: 29.0680, Epoch:  0, Step: 6200, Loss: 2.9628, Average Loss: 2.9530, Learning_Rate: 0.0005487404384232184
+Validation Loss: 2.924354, Time Took: 4.7157
+Time took: 33.7621, Epoch:  0, Step: 6220, Loss: 2.8486, Average Loss: 2.9270, Learning_Rate: 0.000548384733745
+Time took: 29.0312, Epoch:  0, Step: 6240, Loss: 2.8776, Average Loss: 2.9462, Learning_Rate: 0.0005480279174419379
+Time took: 28.9650, Epoch:  0, Step: 6260, Loss: 3.0590, Average Loss: 3.0278, Learning_Rate: 0.0005476699911437391
+Time took: 29.0784, Epoch:  0, Step: 6280, Loss: 3.1085, Average Loss: 2.9415, Learning_Rate: 0.0005473109564851806
+Time took: 28.9938, Epoch:  0, Step: 6300, Loss: 3.2439, Average Loss: 3.0644, Learning_Rate: 0.0005469508151061019
+Validation Loss: 2.922220, Time Took: 4.7162
+Time took: 33.8728, Epoch:  0, Step: 6320, Loss: 3.0374, Average Loss: 2.7759, Learning_Rate: 0.000546589568651397
+Time took: 29.0167, Epoch:  0, Step: 6340, Loss: 2.2193, Average Loss: 2.9518, Learning_Rate: 0.0005462272187710072
+Time took: 28.9700, Epoch:  0, Step: 6360, Loss: 2.9073, Average Loss: 2.8540, Learning_Rate: 0.0005458637671199135
+Time took: 29.0281, Epoch:  0, Step: 6380, Loss: 2.9829, Average Loss: 3.0639, Learning_Rate: 0.0005454992153581294
+Time took: 29.0202, Epoch:  0, Step: 6400, Loss: 2.7162, Average Loss: 3.0380, Learning_Rate: 0.0005451335651506925
+Validation Loss: 2.899107, Time Took: 4.7167
+Time took: 33.7783, Epoch:  0, Step: 6420, Loss: 3.1303, Average Loss: 3.0329, Learning_Rate: 0.0005447668181676578
+Time took: 29.0599, Epoch:  0, Step: 6440, Loss: 2.6600, Average Loss: 2.8023, Learning_Rate: 0.0005443989760840894
+Time took: 28.9579, Epoch:  0, Step: 6460, Loss: 3.1065, Average Loss: 2.9916, Learning_Rate: 0.0005440300405800532
+Time took: 29.0533, Epoch:  0, Step: 6480, Loss: 3.0512, Average Loss: 2.9717, Learning_Rate: 0.0005436600133406095
+Time took: 28.9680, Epoch:  0, Step: 6500, Loss: 2.6057, Average Loss: 2.9191, Learning_Rate: 0.0005432888960558042
+Validation Loss: 2.908490, Time Took: 4.7199
+Time took: 33.8323, Epoch:  0, Step: 6520, Loss: 3.1218, Average Loss: 2.7973, Learning_Rate: 0.0005429166904206624
+Time took: 29.0023, Epoch:  0, Step: 6540, Loss: 3.2085, Average Loss: 2.9203, Learning_Rate: 0.00054254339813518
+Time took: 29.0755, Epoch:  0, Step: 6560, Loss: 3.0458, Average Loss: 2.8890, Learning_Rate: 0.000542169020904316
+Time took: 28.9747, Epoch:  0, Step: 6580, Loss: 2.5390, Average Loss: 2.7678, Learning_Rate: 0.0005417935604379844
+Time took: 29.0228, Epoch:  0, Step: 6600, Loss: 2.9459, Average Loss: 2.9767, Learning_Rate: 0.0005414170184510471
+Validation Loss: 2.893691, Time Took: 4.7153
+Time took: 33.8184, Epoch:  0, Step: 6620, Loss: 2.5661, Average Loss: 3.0620, Learning_Rate: 0.0005410393966633058
+Time took: 29.0070, Epoch:  0, Step: 6640, Loss: 3.1732, Average Loss: 2.8295, Learning_Rate: 0.0005406606967994936
+Time took: 28.9848, Epoch:  0, Step: 6660, Loss: 3.2619, Average Loss: 2.9618, Learning_Rate: 0.0005402809205892679
+Time took: 29.0630, Epoch:  0, Step: 6680, Loss: 2.9940, Average Loss: 2.8492, Learning_Rate: 0.000539900069767202
+Time took: 29.0026, Epoch:  0, Step: 6700, Loss: 2.3475, Average Loss: 2.8845, Learning_Rate: 0.0005395181460727773
+Validation Loss: 2.872553, Time Took: 4.7164
+Time took: 33.8485, Epoch:  0, Step: 6720, Loss: 2.9188, Average Loss: 2.8614, Learning_Rate: 0.0005391351512503756
+Time took: 28.9958, Epoch:  0, Step: 6740, Loss: 3.0751, Average Loss: 2.9362, Learning_Rate: 0.0005387510870492706
+Time took: 29.0064, Epoch:  0, Step: 6760, Loss: 3.0204, Average Loss: 2.8364, Learning_Rate: 0.0005383659552236206
+Time took: 29.0078, Epoch:  0, Step: 6780, Loss: 3.0001, Average Loss: 2.8686, Learning_Rate: 0.0005379797575324599
+Time took: 28.9951, Epoch:  0, Step: 6800, Loss: 2.6579, Average Loss: 2.9397, Learning_Rate: 0.0005375924957396911
+Validation Loss: 2.861462, Time Took: 4.7147
+Time took: 33.8543, Epoch:  0, Step: 6820, Loss: 3.1228, Average Loss: 3.1411, Learning_Rate: 0.0005372041716140767
+Time took: 29.0156, Epoch:  0, Step: 6840, Loss: 3.2285, Average Loss: 2.8369, Learning_Rate: 0.0005368147869292315
+Time took: 28.9834, Epoch:  0, Step: 6860, Loss: 3.0553, Average Loss: 2.9774, Learning_Rate: 0.0005364243434636142
+Time took: 29.0653, Epoch:  0, Step: 6880, Loss: 3.1577, Average Loss: 2.8026, Learning_Rate: 0.0005360328430005192
+Time took: 29.0340, Epoch:  0, Step: 6900, Loss: 3.0978, Average Loss: 2.9808, Learning_Rate: 0.0005356402873280688
+Validation Loss: 2.869603, Time Took: 4.7211
+Time took: 33.8588, Epoch:  0, Step: 6920, Loss: 3.0749, Average Loss: 2.9657, Learning_Rate: 0.0005352466782392046
+Time took: 29.0220, Epoch:  0, Step: 6940, Loss: 3.0392, Average Loss: 2.9213, Learning_Rate: 0.0005348520175316797
+Time took: 29.0913, Epoch:  0, Step: 6960, Loss: 3.1130, Average Loss: 2.9976, Learning_Rate: 0.0005344563070080502
+Time took: 28.9737, Epoch:  0, Step: 6980, Loss: 2.9940, Average Loss: 2.9853, Learning_Rate: 0.0005340595484756672
+Time took: 29.0708, Epoch:  0, Step: 7000, Loss: 2.8708, Average Loss: 2.9224, Learning_Rate: 0.0005336617437466683
+Validation Loss: 2.849567, Time Took: 4.7146
+Time took: 33.7309, Epoch:  0, Step: 7020, Loss: 3.1178, Average Loss: 2.8509, Learning_Rate: 0.0005332628946379695
+Time took: 29.0386, Epoch:  0, Step: 7040, Loss: 2.2610, Average Loss: 2.7478, Learning_Rate: 0.0005328630029712568
+Time took: 28.9936, Epoch:  0, Step: 7060, Loss: 2.8874, Average Loss: 2.9747, Learning_Rate: 0.0005324620705729782
+Time took: 28.9817, Epoch:  0, Step: 7080, Loss: 2.9236, Average Loss: 2.8559, Learning_Rate: 0.0005320600992743347
+Time took: 29.0097, Epoch:  0, Step: 7100, Loss: 3.2194, Average Loss: 3.0202, Learning_Rate: 0.0005316570909112726
+Validation Loss: 2.869524, Time Took: 4.7159
+Time took: 33.8954, Epoch:  0, Step: 7120, Loss: 3.0390, Average Loss: 2.9803, Learning_Rate: 0.0005312530473244749
+Time took: 28.9444, Epoch:  0, Step: 7140, Loss: 2.8675, Average Loss: 2.7363, Learning_Rate: 0.0005308479703593523
+Time took: 28.9703, Epoch:  0, Step: 7160, Loss: 3.3264, Average Loss: 2.7953, Learning_Rate: 0.0005304418618660363
+Time took: 28.9901, Epoch:  0, Step: 7180, Loss: 1.9649, Average Loss: 2.8914, Learning_Rate: 0.0005300347236993685
+Time took: 28.9553, Epoch:  0, Step: 7200, Loss: 3.1318, Average Loss: 2.9687, Learning_Rate: 0.0005296265577188947
+Validation Loss: 2.844589, Time Took: 4.7165
+Time took: 33.8025, Epoch:  0, Step: 7220, Loss: 3.0271, Average Loss: 2.8923, Learning_Rate: 0.0005292173657888539
+Time took: 29.0298, Epoch:  0, Step: 7240, Loss: 2.6684, Average Loss: 2.8164, Learning_Rate: 0.0005288071497781718
+Time took: 28.9355, Epoch:  0, Step: 7260, Loss: 2.9290, Average Loss: 2.9276, Learning_Rate: 0.000528395911560451
+Time took: 29.0555, Epoch:  0, Step: 7280, Loss: 3.0752, Average Loss: 3.0311, Learning_Rate: 0.0005279836530139633
+Time took: 28.9650, Epoch:  0, Step: 7300, Loss: 3.0879, Average Loss: 3.0600, Learning_Rate: 0.0005275703760216402
+Validation Loss: 2.823011, Time Took: 4.7188
+Time took: 33.8574, Epoch:  0, Step: 7320, Loss: 2.9555, Average Loss: 2.9454, Learning_Rate: 0.0005271560824710652
+Time took: 28.9446, Epoch:  0, Step: 7340, Loss: 3.1378, Average Loss: 2.9859, Learning_Rate: 0.0005267407742544645
+Time took: 29.1068, Epoch:  0, Step: 7360, Loss: 2.8782, Average Loss: 2.9859, Learning_Rate: 0.0005263244532686989
+Time took: 28.9517, Epoch:  0, Step: 7380, Loss: 2.8806, Average Loss: 2.9555, Learning_Rate: 0.0005259071214152547
+Time took: 29.0402, Epoch:  0, Step: 7400, Loss: 2.8339, Average Loss: 2.8268, Learning_Rate: 0.0005254887806002354
+Validation Loss: 2.847668, Time Took: 4.7210
+Time took: 33.7610, Epoch:  0, Step: 7420, Loss: 1.4520, Average Loss: 2.6857, Learning_Rate: 0.0005250694327343524
+Time took: 28.9988, Epoch:  0, Step: 7440, Loss: 2.7002, Average Loss: 2.7655, Learning_Rate: 0.0005246490797329171
+Time took: 28.9724, Epoch:  0, Step: 7460, Loss: 2.2335, Average Loss: 2.7802, Learning_Rate: 0.0005242277235158313
+Time took: 28.9591, Epoch:  0, Step: 7480, Loss: 2.5672, Average Loss: 2.8975, Learning_Rate: 0.0005238053660075792
+Time took: 29.0239, Epoch:  0, Step: 7500, Loss: 2.7862, Average Loss: 2.7184, Learning_Rate: 0.0005233820091372181
+Validation Loss: 2.816561, Time Took: 4.7233
+Time took: 33.8862, Epoch:  0, Step: 7520, Loss: 2.4908, Average Loss: 2.9076, Learning_Rate: 0.0005229576548383697
+Time took: 29.0355, Epoch:  0, Step: 7540, Loss: 3.2481, Average Loss: 2.9740, Learning_Rate: 0.0005225323050492113
+Time took: 28.9652, Epoch:  0, Step: 7560, Loss: 2.9706, Average Loss: 2.9577, Learning_Rate: 0.0005221059617124673
+Time took: 28.9765, Epoch:  0, Step: 7580, Loss: 2.8183, Average Loss: 2.8937, Learning_Rate: 0.0005216786267753994
+Time took: 29.0967, Epoch:  0, Step: 7600, Loss: 2.9456, Average Loss: 2.9186, Learning_Rate: 0.0005212503021897987
+Validation Loss: 2.811044, Time Took: 4.7222
+Time took: 33.7843, Epoch:  0, Step: 7620, Loss: 2.1312, Average Loss: 2.6659, Learning_Rate: 0.0005208209899119764
+Time took: 29.0028, Epoch:  0, Step: 7640, Loss: 2.7010, Average Loss: 2.8736, Learning_Rate: 0.0005203906919027545
+Time took: 29.0352, Epoch:  0, Step: 7660, Loss: 3.0914, Average Loss: 2.8447, Learning_Rate: 0.0005199594101274577
+Time took: 29.0498, Epoch:  0, Step: 7680, Loss: 2.8616, Average Loss: 2.8356, Learning_Rate: 0.0005195271465559031
+Time took: 28.9461, Epoch:  0, Step: 7700, Loss: 3.0940, Average Loss: 2.8222, Learning_Rate: 0.0005190939031623932
+Validation Loss: 2.808215, Time Took: 4.7183
+Time took: 33.8676, Epoch:  0, Step: 7720, Loss: 2.7778, Average Loss: 2.8345, Learning_Rate: 0.0005186596819257046
+Time took: 28.9526, Epoch:  0, Step: 7740, Loss: 3.0067, Average Loss: 2.8692, Learning_Rate: 0.0005182244848290805
+Time took: 29.0400, Epoch:  0, Step: 7760, Loss: 3.2291, Average Loss: 2.9790, Learning_Rate: 0.0005177883138602213
+Time took: 29.0275, Epoch:  0, Step: 7780, Loss: 2.4183, Average Loss: 2.9435, Learning_Rate: 0.0005173511710112752
+Time took: 28.9915, Epoch:  0, Step: 7800, Loss: 3.1580, Average Loss: 2.9533, Learning_Rate: 0.0005169130582788296
+Validation Loss: 2.790309, Time Took: 4.7173
+Time took: 33.8025, Epoch:  0, Step: 7820, Loss: 3.0586, Average Loss: 2.5749, Learning_Rate: 0.0005164739776639014
+Time took: 29.0174, Epoch:  0, Step: 7840, Loss: 3.0852, Average Loss: 2.9930, Learning_Rate: 0.0005160339311719284
+Time took: 28.9762, Epoch:  0, Step: 7860, Loss: 2.5486, Average Loss: 2.7544, Learning_Rate: 0.0005155929208127595
+Time took: 29.0153, Epoch:  0, Step: 7880, Loss: 3.0496, Average Loss: 2.7872, Learning_Rate: 0.0005151509486006466
+Time took: 28.9517, Epoch:  0, Step: 7900, Loss: 2.5663, Average Loss: 2.8801, Learning_Rate: 0.0005147080165542343
+Validation Loss: 2.799342, Time Took: 4.7227
+Time took: 33.8386, Epoch:  0, Step: 7920, Loss: 2.9469, Average Loss: 2.9023, Learning_Rate: 0.000514264126696551
+Time took: 28.9010, Epoch:  0, Step: 7940, Loss: 2.6956, Average Loss: 2.8355, Learning_Rate: 0.000513819281055
+Time took: 29.0619, Epoch:  0, Step: 7960, Loss: 2.9421, Average Loss: 2.8572, Learning_Rate: 0.0005133734816613498
+Time took: 28.9639, Epoch:  0, Step: 7980, Loss: 3.0039, Average Loss: 2.9612, Learning_Rate: 0.0005129267305517255
+Time took: 29.0449, Epoch:  0, Step: 8000, Loss: 2.6869, Average Loss: 2.8239, Learning_Rate: 0.0005124790297665982
+Validation Loss: 2.783504, Time Took: 4.7189
+Time took: 33.7628, Epoch:  0, Step: 8020, Loss: 3.0683, Average Loss: 2.9977, Learning_Rate: 0.0005120303813507775
+Time took: 29.0219, Epoch:  0, Step: 8040, Loss: 2.9634, Average Loss: 2.9351, Learning_Rate: 0.0005115807873534002
+Time took: 28.9938, Epoch:  0, Step: 8060, Loss: 3.1975, Average Loss: 2.9048, Learning_Rate: 0.0005111302498279226
+Time took: 29.0368, Epoch:  0, Step: 8080, Loss: 3.1290, Average Loss: 3.0857, Learning_Rate: 0.0005106787708321101
+Time took: 28.9581, Epoch:  0, Step: 8100, Loss: 2.8736, Average Loss: 2.7868, Learning_Rate: 0.0005102263524280284
+Validation Loss: 2.790625, Time Took: 4.7169
+Time took: 33.7471, Epoch:  0, Step: 8120, Loss: 2.7911, Average Loss: 2.9007, Learning_Rate: 0.0005097729966820336
+Time took: 28.9748, Epoch:  0, Step: 8140, Loss: 3.1258, Average Loss: 2.9487, Learning_Rate: 0.0005093187056647627
+Time took: 28.9787, Epoch:  0, Step: 8160, Loss: 2.9093, Average Loss: 2.8851, Learning_Rate: 0.0005088634814511251
+Time took: 29.0052, Epoch:  0, Step: 8180, Loss: 2.2080, Average Loss: 2.7122, Learning_Rate: 0.0005084073261202918
+Time took: 28.9292, Epoch:  0, Step: 8200, Loss: 3.0781, Average Loss: 2.9739, Learning_Rate: 0.0005079502417556869
+Validation Loss: 2.794448, Time Took: 4.7234
+Time took: 33.7223, Epoch:  0, Step: 8220, Loss: 3.0032, Average Loss: 2.9547, Learning_Rate: 0.0005074922304449779
+Time took: 28.9660, Epoch:  0, Step: 8240, Loss: 2.9181, Average Loss: 2.7908, Learning_Rate: 0.0005070332942800653
+Time took: 28.9331, Epoch:  0, Step: 8260, Loss: 2.9728, Average Loss: 2.7274, Learning_Rate: 0.0005065734353570745
+Time took: 29.0180, Epoch:  0, Step: 8280, Loss: 3.1181, Average Loss: 2.6246, Learning_Rate: 0.0005061126557763448
+Time took: 28.9814, Epoch:  0, Step: 8300, Loss: 3.0575, Average Loss: 2.6585, Learning_Rate: 0.0005056509576424212
+Validation Loss: 2.784924, Time Took: 4.7191
+Time took: 33.8821, Epoch:  0, Step: 8320, Loss: 2.6810, Average Loss: 3.0228, Learning_Rate: 0.0005051883430640435
+Time took: 28.9426, Epoch:  0, Step: 8340, Loss: 2.7541, Average Loss: 2.8746, Learning_Rate: 0.0005047248141541372
+Time took: 29.0026, Epoch:  0, Step: 8360, Loss: 3.1178, Average Loss: 2.9974, Learning_Rate: 0.0005042603730298044
+Time took: 28.9568, Epoch:  0, Step: 8380, Loss: 2.6289, Average Loss: 2.6344, Learning_Rate: 0.0005037950218123132
+Time took: 28.9233, Epoch:  0, Step: 8400, Loss: 3.0077, Average Loss: 2.9135, Learning_Rate: 0.0005033287626270884
+Validation Loss: 2.773152, Time Took: 4.7155
+Time took: 33.7723, Epoch:  0, Step: 8420, Loss: 2.7614, Average Loss: 2.7983, Learning_Rate: 0.000502861597603702
+Time took: 28.9484, Epoch:  0, Step: 8440, Loss: 2.9913, Average Loss: 2.6488, Learning_Rate: 0.0005023935288758632
+Time took: 28.9568, Epoch:  0, Step: 8460, Loss: 2.7260, Average Loss: 2.7309, Learning_Rate: 0.0005019245585814086
+Time took: 29.0324, Epoch:  0, Step: 8480, Loss: 2.9991, Average Loss: 2.8753, Learning_Rate: 0.000501454688862293
+Time took: 28.9985, Epoch:  0, Step: 8500, Loss: 3.0911, Average Loss: 2.8335, Learning_Rate: 0.0005009839218645786
+Validation Loss: 2.776155, Time Took: 4.7205
+Time took: 33.8054, Epoch:  0, Step: 8520, Loss: 3.1449, Average Loss: 2.8782, Learning_Rate: 0.0005005122597384262
+Time took: 29.0031, Epoch:  0, Step: 8540, Loss: 2.9123, Average Loss: 2.6963, Learning_Rate: 0.0005000397046380852
+Time took: 28.9842, Epoch:  0, Step: 8560, Loss: 3.0820, Average Loss: 2.9198, Learning_Rate: 0.0004995662587218827
+Time took: 29.0059, Epoch:  0, Step: 8580, Loss: 2.8968, Average Loss: 2.9518, Learning_Rate: 0.0004990919241522153
+Time took: 29.0283, Epoch:  0, Step: 8600, Loss: 3.1303, Average Loss: 2.8457, Learning_Rate: 0.0004986167030955379
+Validation Loss: 2.767841, Time Took: 4.7155
+Time took: 33.7966, Epoch:  0, Step: 8620, Loss: 2.7166, Average Loss: 2.9065, Learning_Rate: 0.0004981405977223546
+Time took: 29.0080, Epoch:  0, Step: 8640, Loss: 2.8191, Average Loss: 2.6962, Learning_Rate: 0.0004976636102072083
+Time took: 28.9751, Epoch:  0, Step: 8660, Loss: 2.5475, Average Loss: 2.4580, Learning_Rate: 0.0004971857427286711
+Time took: 29.0141, Epoch:  0, Step: 8680, Loss: 2.3859, Average Loss: 2.7242, Learning_Rate: 0.0004967069974693341
+Time took: 29.0168, Epoch:  0, Step: 8700, Loss: 1.9423, Average Loss: 2.7863, Learning_Rate: 0.0004962273766157976
+Validation Loss: 2.761074, Time Took: 4.7185
+Time took: 33.8231, Epoch:  0, Step: 8720, Loss: 3.0000, Average Loss: 2.9378, Learning_Rate: 0.0004957468823586608
+Time took: 28.9657, Epoch:  0, Step: 8740, Loss: 2.0307, Average Loss: 2.8155, Learning_Rate: 0.0004952655168925126
+Time took: 29.0334, Epoch:  0, Step: 8760, Loss: 2.9585, Average Loss: 2.8502, Learning_Rate: 0.0004947832824159206
+Time took: 28.9492, Epoch:  0, Step: 8780, Loss: 3.0037, Average Loss: 2.8824, Learning_Rate: 0.0004943001811314213
+Time took: 29.0107, Epoch:  0, Step: 8800, Loss: 3.1349, Average Loss: 2.9844, Learning_Rate: 0.0004938162152455108
+Validation Loss: 2.760681, Time Took: 4.7186
+Time took: 33.8240, Epoch:  0, Step: 8820, Loss: 2.1893, Average Loss: 2.8344, Learning_Rate: 0.0004933313869686336
+Time took: 28.9898, Epoch:  0, Step: 8840, Loss: 2.3731, Average Loss: 2.6616, Learning_Rate: 0.0004928456985151735
+Time took: 28.9875, Epoch:  0, Step: 8860, Loss: 2.6703, Average Loss: 2.6885, Learning_Rate: 0.0004923591521034427
+Time took: 29.0486, Epoch:  0, Step: 8880, Loss: 3.0514, Average Loss: 2.7904, Learning_Rate: 0.0004918717499556721
+Time took: 28.9788, Epoch:  0, Step: 8900, Loss: 3.1392, Average Loss: 2.7206, Learning_Rate: 0.000491383494298001
+Validation Loss: 2.771813, Time Took: 4.7234
+Time took: 33.7999, Epoch:  0, Step: 8920, Loss: 3.1156, Average Loss: 2.9224, Learning_Rate: 0.0004908943873604672
+Time took: 29.0064, Epoch:  0, Step: 8940, Loss: 3.2265, Average Loss: 2.5193, Learning_Rate: 0.0004904044313769964
+Time took: 29.0189, Epoch:  0, Step: 8960, Loss: 2.8427, Average Loss: 2.7242, Learning_Rate: 0.0004899136285853922
+Time took: 29.0211, Epoch:  0, Step: 8980, Loss: 2.8655, Average Loss: 2.8663, Learning_Rate: 0.0004894219812273259
+Time took: 29.0246, Epoch:  0, Step: 9000, Loss: 2.6797, Average Loss: 2.6560, Learning_Rate: 0.0004889294915483264
+Validation Loss: 2.764478, Time Took: 4.7191
+Time took: 33.8202, Epoch:  0, Step: 9020, Loss: 2.6136, Average Loss: 2.8669, Learning_Rate: 0.0004884361617977695
+Time took: 29.0054, Epoch:  0, Step: 9040, Loss: 3.1092, Average Loss: 2.7456, Learning_Rate: 0.0004879419942288679
+Time took: 29.0322, Epoch:  0, Step: 9060, Loss: 2.0173, Average Loss: 2.5694, Learning_Rate: 0.00048744699109866125
+Time took: 29.0268, Epoch:  0, Step: 9080, Loss: 2.9003, Average Loss: 2.8306, Learning_Rate: 0.00048695115466800535
+Time took: 29.0313, Epoch:  0, Step: 9100, Loss: 2.8429, Average Loss: 2.9079, Learning_Rate: 0.00048645448720156185
+Validation Loss: 2.752601, Time Took: 4.7171
+Time took: 33.7916, Epoch:  0, Step: 9120, Loss: 3.2053, Average Loss: 2.7075, Learning_Rate: 0.00048595699096778814
+Time took: 28.9357, Epoch:  0, Step: 9140, Loss: 3.0057, Average Loss: 2.7982, Learning_Rate: 0.00048545866823892684
+Time took: 28.9549, Epoch:  0, Step: 9160, Loss: 3.0973, Average Loss: 2.7516, Learning_Rate: 0.0004849595212909956
+Time took: 28.9292, Epoch:  0, Step: 9180, Loss: 2.7680, Average Loss: 2.4248, Learning_Rate: 0.00048445955240377633
+Time took: 29.0880, Epoch:  0, Step: 9200, Loss: 2.4544, Average Loss: 2.9128, Learning_Rate: 0.0004839587638608053
+Validation Loss: 2.731071, Time Took: 4.7185
+Time took: 33.7951, Epoch:  0, Step: 9220, Loss: 2.7311, Average Loss: 2.9322, Learning_Rate: 0.0004834571579493623
+Time took: 29.0010, Epoch:  0, Step: 9240, Loss: 2.6349, Average Loss: 2.7788, Learning_Rate: 0.0004829547369604602
+Time took: 29.0329, Epoch:  0, Step: 9260, Loss: 3.0253, Average Loss: 2.7747, Learning_Rate: 0.0004824515031888349
+Time took: 29.0134, Epoch:  0, Step: 9280, Loss: 2.4983, Average Loss: 2.8139, Learning_Rate: 0.00048194745893293445
+Time took: 29.0153, Epoch:  0, Step: 9300, Loss: 3.0562, Average Loss: 2.7448, Learning_Rate: 0.00048144260649490866
+Validation Loss: 2.737710, Time Took: 4.7166
+Time took: 33.8594, Epoch:  0, Step: 9320, Loss: 2.5246, Average Loss: 2.7620, Learning_Rate: 0.0004809369481805985
+Time took: 29.0148, Epoch:  0, Step: 9340, Loss: 2.9944, Average Loss: 2.8252, Learning_Rate: 0.00048043048629952583
+Time took: 28.9755, Epoch:  0, Step: 9360, Loss: 3.0495, Average Loss: 2.7657, Learning_Rate: 0.00047992322316488256
+Time took: 28.9997, Epoch:  0, Step: 9380, Loss: 3.1527, Average Loss: 2.9835, Learning_Rate: 0.00047941516109352027
+Time took: 29.0238, Epoch:  0, Step: 9400, Loss: 3.0568, Average Loss: 2.9202, Learning_Rate: 0.0004789063024059396
+Validation Loss: 2.730028, Time Took: 4.7179
+Time took: 33.8099, Epoch:  0, Step: 9420, Loss: 2.8285, Average Loss: 2.9667, Learning_Rate: 0.00047839664942627954
+Time took: 29.0531, Epoch:  0, Step: 9440, Loss: 2.9050, Average Loss: 2.7024, Learning_Rate: 0.00047788620448230697
+Time took: 28.9797, Epoch:  0, Step: 9460, Loss: 2.8577, Average Loss: 2.8241, Learning_Rate: 0.0004773749699054059
+Time took: 29.0313, Epoch:  0, Step: 9480, Loss: 2.8531, Average Loss: 2.7645, Learning_Rate: 0.0004768629480305668
+Time took: 29.0297, Epoch:  0, Step: 9500, Loss: 3.0824, Average Loss: 2.8260, Learning_Rate: 0.00047635014119637626
+Validation Loss: 2.698048, Time Took: 4.7182
+Time took: 33.8071, Epoch:  0, Step: 9520, Loss: 2.7065, Average Loss: 2.7674, Learning_Rate: 0.0004758365517450059
+Time took: 28.9587, Epoch:  0, Step: 9540, Loss: 2.9419, Average Loss: 2.7273, Learning_Rate: 0.00047532218202220175
+Time took: 29.0431, Epoch:  0, Step: 9560, Loss: 2.5462, Average Loss: 2.8243, Learning_Rate: 0.0004748070343772737
+Time took: 28.9420, Epoch:  0, Step: 9580, Loss: 2.7363, Average Loss: 2.8217, Learning_Rate: 0.0004742911111630847
+Time took: 29.0212, Epoch:  0, Step: 9600, Loss: 2.7846, Average Loss: 2.8812, Learning_Rate: 0.00047377441473604
+Validation Loss: 2.692892, Time Took: 4.7205
+Time took: 33.7802, Epoch:  0, Step: 9620, Loss: 2.8602, Average Loss: 2.9537, Learning_Rate: 0.00047325694745607645
+Time took: 29.0021, Epoch:  0, Step: 9640, Loss: 1.7047, Average Loss: 2.6594, Learning_Rate: 0.0004727387116866515
+Time took: 29.0436, Epoch:  0, Step: 9660, Loss: 3.0282, Average Loss: 2.8969, Learning_Rate: 0.0004722197097947327
+Time took: 28.9672, Epoch:  0, Step: 9680, Loss: 2.9881, Average Loss: 2.7687, Learning_Rate: 0.0004716999441507867
+Time took: 28.9655, Epoch:  0, Step: 9700, Loss: 2.9786, Average Loss: 2.9594, Learning_Rate: 0.0004711794171287684
+Validation Loss: 2.712462, Time Took: 4.7229
+Time took: 33.8195, Epoch:  0, Step: 9720, Loss: 3.0352, Average Loss: 2.6688, Learning_Rate: 0.0004706581311061105
+Time took: 28.9943, Epoch:  0, Step: 9740, Loss: 3.1340, Average Loss: 2.7502, Learning_Rate: 0.00047013608846371185
+Time took: 28.9935, Epoch:  0, Step: 9760, Loss: 2.6999, Average Loss: 2.9056, Learning_Rate: 0.00046961329158592757
+Time took: 29.0020, Epoch:  0, Step: 9780, Loss: 2.4056, Average Loss: 2.8631, Learning_Rate: 0.0004690897428605571
+Time took: 29.0268, Epoch:  0, Step: 9800, Loss: 1.7215, Average Loss: 2.6525, Learning_Rate: 0.0004685654446788342
+Validation Loss: 2.693619, Time Took: 4.7164
+Time took: 33.8162, Epoch:  0, Step: 9820, Loss: 2.9910, Average Loss: 2.8731, Learning_Rate: 0.0004680403994354157
+Time took: 29.0183, Epoch:  0, Step: 9840, Loss: 2.7312, Average Loss: 2.6933, Learning_Rate: 0.00046751460952837025
+Time took: 29.0250, Epoch:  0, Step: 9860, Loss: 3.0336, Average Loss: 2.8147, Learning_Rate: 0.0004669880773591678
+Time took: 29.0193, Epoch:  0, Step: 9880, Loss: 1.9852, Average Loss: 2.7437, Learning_Rate: 0.0004664608053326686
+Time took: 29.0097, Epoch:  0, Step: 9900, Loss: 2.5666, Average Loss: 2.8167, Learning_Rate: 0.00046593279585711183
+Validation Loss: 2.688311, Time Took: 4.7265
+Time took: 33.7676, Epoch:  0, Step: 9920, Loss: 2.6368, Average Loss: 2.6263, Learning_Rate: 0.00046540405134410507
+Time took: 28.9373, Epoch:  0, Step: 9940, Loss: 2.6595, Average Loss: 2.6423, Learning_Rate: 0.000464874574208613
+Time took: 29.0306, Epoch:  0, Step: 9960, Loss: 3.0584, Average Loss: 2.8431, Learning_Rate: 0.0004643443668689464
+Time took: 28.9842, Epoch:  0, Step: 9980, Loss: 2.3872, Average Loss: 2.6164, Learning_Rate: 0.0004638134317467513
+Time took: 29.0024, Epoch:  0, Step: 10000, Loss: 3.0389, Average Loss: 2.7615, Learning_Rate: 0.0004632817712669975
+Validation Loss: 2.678773, Time Took: 4.7157
+Time took: 33.7720, Epoch:  0, Step: 10020, Loss: 3.0392, Average Loss: 2.9764, Learning_Rate: 0.0004627493878579682
+Time took: 29.0188, Epoch:  0, Step: 10040, Loss: 2.9983, Average Loss: 2.8301, Learning_Rate: 0.00046221628395124803
+Time took: 28.9502, Epoch:  0, Step: 10060, Loss: 2.7662, Average Loss: 2.7352, Learning_Rate: 0.0004616824619817126
+Time took: 28.9827, Epoch:  0, Step: 10080, Loss: 1.9008, Average Loss: 2.7345, Learning_Rate: 0.00046114792438751724
+Time took: 28.9883, Epoch:  0, Step: 10100, Loss: 3.0093, Average Loss: 2.9380, Learning_Rate: 0.00046061267361008557
+Validation Loss: 2.690015, Time Took: 4.7193
+Time took: 33.8380, Epoch:  0, Step: 10120, Loss: 2.6192, Average Loss: 2.6083, Learning_Rate: 0.0004600767120940988
+Time took: 29.0293, Epoch:  0, Step: 10140, Loss: 2.6987, Average Loss: 2.9282, Learning_Rate: 0.0004595400422874842
+Time took: 29.0129, Epoch:  0, Step: 10160, Loss: 2.4969, Average Loss: 2.6819, Learning_Rate: 0.00045900266664140426
+Time took: 29.0410, Epoch:  0, Step: 10180, Loss: 2.9773, Average Loss: 2.9486, Learning_Rate: 0.0004584645876102449
+Time took: 28.9980, Epoch:  0, Step: 10200, Loss: 2.7250, Average Loss: 2.6973, Learning_Rate: 0.0004579258076516049
+Validation Loss: 2.672432, Time Took: 4.7179
+Time took: 33.7634, Epoch:  0, Step: 10220, Loss: 2.4799, Average Loss: 2.9502, Learning_Rate: 0.0004573863292262844
+Time took: 28.9485, Epoch:  0, Step: 10240, Loss: 2.8210, Average Loss: 2.7206, Learning_Rate: 0.0004568461547982738
+Time took: 28.9891, Epoch:  0, Step: 10260, Loss: 2.8138, Average Loss: 2.6333, Learning_Rate: 0.0004563052868347423
+Time took: 28.9514, Epoch:  0, Step: 10280, Loss: 2.8890, Average Loss: 2.4547, Learning_Rate: 0.0004557637278060266
+Time took: 29.0353, Epoch:  0, Step: 10300, Loss: 2.7943, Average Loss: 2.8189, Learning_Rate: 0.00045522148018561985
+Validation Loss: 2.645933, Time Took: 4.7179
+Time took: 33.7888, Epoch:  0, Step: 10320, Loss: 2.8994, Average Loss: 2.8359, Learning_Rate: 0.0004546785464501602
+Time took: 28.9549, Epoch:  0, Step: 10340, Loss: 3.0248, Average Loss: 2.8023, Learning_Rate: 0.0004541349290794197
+Time took: 28.9937, Epoch:  0, Step: 10360, Loss: 2.9071, Average Loss: 2.7914, Learning_Rate: 0.0004535906305562926
+Time took: 28.9719, Epoch:  0, Step: 10380, Loss: 2.8276, Average Loss: 2.8939, Learning_Rate: 0.0004530456533667844
+Time took: 28.9794, Epoch:  0, Step: 10400, Loss: 2.9801, Average Loss: 2.8402, Learning_Rate: 0.00045249999999999994
+Validation Loss: 2.655286, Time Took: 4.7179
+Time took: 33.7688, Epoch:  0, Step: 10420, Loss: 2.1440, Average Loss: 2.7852, Learning_Rate: 0.00045195367294813293
+Time took: 28.9764, Epoch:  0, Step: 10440, Loss: 2.2712, Average Loss: 2.6789, Learning_Rate: 0.00045140667470645375
+Time took: 28.9620, Epoch:  0, Step: 10460, Loss: 2.7665, Average Loss: 2.6646, Learning_Rate: 0.0004508590077732982
+Time took: 28.9879, Epoch:  0, Step: 10480, Loss: 2.6272, Average Loss: 2.8113, Learning_Rate: 0.00045031067465005657
+Time took: 28.9918, Epoch:  0, Step: 10500, Loss: 2.3148, Average Loss: 2.7935, Learning_Rate: 0.00044976167784116164
+Validation Loss: 2.637157, Time Took: 4.7163
+Time took: 33.7978, Epoch:  0, Step: 10520, Loss: 2.8933, Average Loss: 2.7387, Learning_Rate: 0.00044921201985407763
+Time took: 28.9643, Epoch:  0, Step: 10540, Loss: 1.8010, Average Loss: 2.4139, Learning_Rate: 0.0004486617031992883
+Time took: 28.9797, Epoch:  0, Step: 10560, Loss: 2.9279, Average Loss: 2.5731, Learning_Rate: 0.0004481107303902862
+Time took: 29.0029, Epoch:  0, Step: 10580, Loss: 2.7108, Average Loss: 2.6697, Learning_Rate: 0.00044755910394356056
+Time took: 28.9502, Epoch:  0, Step: 10600, Loss: 2.4893, Average Loss: 2.6703, Learning_Rate: 0.00044700682637858596
+Validation Loss: 2.643917, Time Took: 4.7159
+Time took: 33.8039, Epoch:  0, Step: 10620, Loss: 2.9050, Average Loss: 2.7035, Learning_Rate: 0.0004464539002178109
+Time took: 28.9608, Epoch:  0, Step: 10640, Loss: 0.7849, Average Loss: 2.5421, Learning_Rate: 0.0004459003279866462
+Time took: 29.0443, Epoch:  0, Step: 10660, Loss: 2.7252, Average Loss: 2.8745, Learning_Rate: 0.00044534611221345386
+Time took: 29.0155, Epoch:  0, Step: 10680, Loss: 2.7930, Average Loss: 2.7678, Learning_Rate: 0.0004447912554295346
+Time took: 29.0022, Epoch:  0, Step: 10700, Loss: 3.1794, Average Loss: 2.6367, Learning_Rate: 0.00044423576016911723
+Validation Loss: 2.640022, Time Took: 4.7169
+Time took: 33.7456, Epoch:  0, Step: 10720, Loss: 2.8431, Average Loss: 2.5744, Learning_Rate: 0.0004436796289693467
+Time took: 28.9536, Epoch:  0, Step: 10740, Loss: 2.9450, Average Loss: 2.8801, Learning_Rate: 0.00044312286437027246
+Time took: 29.0091, Epoch:  0, Step: 10760, Loss: 3.0933, Average Loss: 2.6817, Learning_Rate: 0.00044256546891483693
+Time took: 28.9055, Epoch:  0, Step: 10780, Loss: 3.0213, Average Loss: 2.7500, Learning_Rate: 0.00044200744514886364
+Time took: 29.0247, Epoch:  0, Step: 10800, Loss: 2.2854, Average Loss: 2.6783, Learning_Rate: 0.0004414487956210464
+Validation Loss: 2.632514, Time Took: 4.7138
+Time took: 33.7582, Epoch:  0, Step: 10820, Loss: 2.1996, Average Loss: 2.7734, Learning_Rate: 0.0004408895228829365
+Time took: 29.0087, Epoch:  0, Step: 10840, Loss: 2.5268, Average Loss: 2.7445, Learning_Rate: 0.00044032962948893205
+Time took: 28.9731, Epoch:  0, Step: 10860, Loss: 2.7600, Average Loss: 2.9861, Learning_Rate: 0.0004397691179962657
+Time took: 28.9875, Epoch:  0, Step: 10880, Loss: 2.5330, Average Loss: 2.7144, Learning_Rate: 0.00043920799096499333
+Time took: 28.9836, Epoch:  0, Step: 10900, Loss: 3.0288, Average Loss: 2.8328, Learning_Rate: 0.000438646250957982
+Validation Loss: 2.633314, Time Took: 4.7219
+Time took: 33.8361, Epoch:  0, Step: 10920, Loss: 2.9324, Average Loss: 2.7838, Learning_Rate: 0.00043808390054089866
+Time took: 28.9298, Epoch:  0, Step: 10940, Loss: 3.0072, Average Loss: 2.6676, Learning_Rate: 0.0004375209422821983
+Time took: 29.0034, Epoch:  0, Step: 10960, Loss: 2.6148, Average Loss: 2.8418, Learning_Rate: 0.0004369573787531116
+Time took: 28.9424, Epoch:  0, Step: 10980, Loss: 2.9783, Average Loss: 2.8236, Learning_Rate: 0.00043639321252763436
+Time took: 29.0141, Epoch:  0, Step: 11000, Loss: 2.6702, Average Loss: 2.6111, Learning_Rate: 0.0004358284461825149
+Validation Loss: 2.642967, Time Took: 4.7162
+Time took: 33.7764, Epoch:  0, Step: 11020, Loss: 2.8844, Average Loss: 2.8009, Learning_Rate: 0.00043526308229724245
+Time took: 28.9749, Epoch:  0, Step: 11040, Loss: 2.6525, Average Loss: 2.3301, Learning_Rate: 0.00043469712345403525
+Time took: 29.0020, Epoch:  0, Step: 11060, Loss: 3.0044, Average Loss: 2.6385, Learning_Rate: 0.0004341305722378292
+Time took: 28.9954, Epoch:  0, Step: 11080, Loss: 2.6580, Average Loss: 2.8034, Learning_Rate: 0.00043356343123626554
+Time took: 28.9453, Epoch:  0, Step: 11100, Loss: 2.9005, Average Loss: 2.5746, Learning_Rate: 0.0004329957030396796
+Validation Loss: 2.637496, Time Took: 4.7148
+Time took: 33.7666, Epoch:  0, Step: 11120, Loss: 2.9009, Average Loss: 2.8902, Learning_Rate: 0.00043242739024108845
+Time took: 28.9620, Epoch:  0, Step: 11140, Loss: 2.6923, Average Loss: 2.8389, Learning_Rate: 0.0004318584954361791
+Time took: 28.9512, Epoch:  0, Step: 11160, Loss: 2.4860, Average Loss: 2.7577, Learning_Rate: 0.00043128902122329706
+Time took: 29.0489, Epoch:  0, Step: 11180, Loss: 2.9775, Average Loss: 2.7918, Learning_Rate: 0.0004307189702034339
+Time took: 28.9927, Epoch:  0, Step: 11200, Loss: 2.8444, Average Loss: 2.8134, Learning_Rate: 0.00043014834498021593
+Validation Loss: 2.620833, Time Took: 4.7241
+Time took: 33.7263, Epoch:  0, Step: 11220, Loss: 2.9622, Average Loss: 2.6268, Learning_Rate: 0.0004295771481598922
+Time took: 28.9050, Epoch:  0, Step: 11240, Loss: 2.2485, Average Loss: 2.6670, Learning_Rate: 0.00042900538235132187
+Time took: 28.9862, Epoch:  0, Step: 11260, Loss: 2.8131, Average Loss: 2.8220, Learning_Rate: 0.0004284330501659633
+Time took: 28.9559, Epoch:  0, Step: 11280, Loss: 2.3626, Average Loss: 2.6475, Learning_Rate: 0.0004278601542178617
+Time took: 28.9330, Epoch:  0, Step: 11300, Loss: 3.0607, Average Loss: 2.8742, Learning_Rate: 0.0004272866971236371
+Validation Loss: 2.624722, Time Took: 4.7220
+Time took: 33.8282, Epoch:  0, Step: 11320, Loss: 3.0434, Average Loss: 2.9190, Learning_Rate: 0.00042671268150247245
+Time took: 29.0022, Epoch:  0, Step: 11340, Loss: 3.0335, Average Loss: 2.6648, Learning_Rate: 0.00042613810997610174
+Time took: 28.9821, Epoch:  0, Step: 11360, Loss: 2.7612, Average Loss: 2.7454, Learning_Rate: 0.0004255629851687979
+Time took: 28.9177, Epoch:  0, Step: 11380, Loss: 2.7004, Average Loss: 2.5746, Learning_Rate: 0.00042498730970736104
+Time took: 28.9387, Epoch:  0, Step: 11400, Loss: 1.7696, Average Loss: 2.6372, Learning_Rate: 0.00042441108622110613
+Validation Loss: 2.610585, Time Took: 4.7143
+Time took: 33.7546, Epoch:  0, Step: 11420, Loss: 2.9346, Average Loss: 2.6222, Learning_Rate: 0.00042383431734185136
+Time took: 28.9570, Epoch:  0, Step: 11440, Loss: 2.1526, Average Loss: 2.5118, Learning_Rate: 0.0004232570057039058
+Time took: 28.9866, Epoch:  0, Step: 11460, Loss: 3.0944, Average Loss: 2.5777, Learning_Rate: 0.0004226791539440573
+Time took: 28.8989, Epoch:  0, Step: 11480, Loss: 1.9850, Average Loss: 2.4881, Learning_Rate: 0.00042210076470156104
+Time took: 29.0073, Epoch:  0, Step: 11500, Loss: 2.9086, Average Loss: 2.8404, Learning_Rate: 0.00042152184061812687
+Validation Loss: 2.597814, Time Took: 4.7151
+Time took: 33.7655, Epoch:  0, Step: 11520, Loss: 2.8991, Average Loss: 2.6048, Learning_Rate: 0.00042094238433790747
+Time took: 28.9655, Epoch:  0, Step: 11540, Loss: 2.4121, Average Loss: 2.7532, Learning_Rate: 0.0004203623985074862
+Time took: 28.9815, Epoch:  0, Step: 11560, Loss: 2.8232, Average Loss: 2.7732, Learning_Rate: 0.0004197818857758651
+Time took: 28.9372, Epoch:  0, Step: 11580, Loss: 1.5125, Average Loss: 2.6909, Learning_Rate: 0.0004192008487944528
+Time took: 28.9703, Epoch:  0, Step: 11600, Loss: 3.0900, Average Loss: 2.7355, Learning_Rate: 0.0004186192902170522
+Validation Loss: 2.609746, Time Took: 4.7150
+Time took: 33.7372, Epoch:  0, Step: 11620, Loss: 3.1602, Average Loss: 2.8227, Learning_Rate: 0.00041803721269984895
+Time took: 29.0044, Epoch:  0, Step: 11640, Loss: 1.9529, Average Loss: 2.7620, Learning_Rate: 0.00041745461890139833
+Time took: 28.9136, Epoch:  0, Step: 11660, Loss: 3.0210, Average Loss: 2.6346, Learning_Rate: 0.0004168715114826139
+Time took: 28.9638, Epoch:  0, Step: 11680, Loss: 2.9328, Average Loss: 2.7501, Learning_Rate: 0.0004162878931067552
+Time took: 28.9755, Epoch:  0, Step: 11700, Loss: 3.1026, Average Loss: 2.2691, Learning_Rate: 0.00041570376643941537
+Validation Loss: 2.615087, Time Took: 4.7206
+Time took: 33.7627, Epoch:  0, Step: 11720, Loss: 3.0263, Average Loss: 2.2674, Learning_Rate: 0.0004151191341485092
+Time took: 28.9648, Epoch:  0, Step: 11740, Loss: 2.9657, Average Loss: 2.8944, Learning_Rate: 0.0004145339989042606
+Time took: 28.9489, Epoch:  0, Step: 11760, Loss: 2.5134, Average Loss: 2.7306, Learning_Rate: 0.00041394836337919113
+Time took: 28.9891, Epoch:  0, Step: 11780, Loss: 2.7647, Average Loss: 2.4381, Learning_Rate: 0.00041336223024810673
+Time took: 29.0277, Epoch:  0, Step: 11800, Loss: 2.9997, Average Loss: 2.8438, Learning_Rate: 0.00041277560218808655
+Validation Loss: 2.612466, Time Took: 4.7238
+Time took: 33.7685, Epoch:  0, Step: 11820, Loss: 2.2987, Average Loss: 2.8268, Learning_Rate: 0.00041218848187846987
+Time took: 29.0259, Epoch:  0, Step: 11840, Loss: 2.9837, Average Loss: 2.8541, Learning_Rate: 0.0004116008720008446
+Time took: 28.9570, Epoch:  0, Step: 11860, Loss: 2.9555, Average Loss: 2.7310, Learning_Rate: 0.00041101277523903463
+Time took: 28.9648, Epoch:  0, Step: 11880, Loss: 2.7352, Average Loss: 2.5310, Learning_Rate: 0.0004104241942790873
+Time took: 28.9756, Epoch:  0, Step: 11900, Loss: 2.8909, Average Loss: 2.7311, Learning_Rate: 0.0004098351318092617
+Validation Loss: 2.591353, Time Took: 4.7174
+Time took: 33.7954, Epoch:  0, Step: 11920, Loss: 2.8915, Average Loss: 2.7386, Learning_Rate: 0.0004092455905200162
+Time took: 29.0041, Epoch:  0, Step: 11940, Loss: 2.9729, Average Loss: 2.9064, Learning_Rate: 0.0004086555731039961
+Time took: 28.9667, Epoch:  0, Step: 11960, Loss: 1.9155, Average Loss: 2.6347, Learning_Rate: 0.0004080650822560211
+Time took: 28.9982, Epoch:  0, Step: 11980, Loss: 2.6767, Average Loss: 2.6666, Learning_Rate: 0.0004074741206730736
+Time took: 28.9053, Epoch:  0, Step: 12000, Loss: 1.1916, Average Loss: 2.4675, Learning_Rate: 0.00040688269105428575
+Validation Loss: 2.601504, Time Took: 4.7184
+Time took: 33.8325, Epoch:  0, Step: 12020, Loss: 2.9987, Average Loss: 2.6530, Learning_Rate: 0.00040629079610092744
+Time took: 28.9557, Epoch:  0, Step: 12040, Loss: 2.4676, Average Loss: 2.5947, Learning_Rate: 0.00040569843851639384
+Time took: 28.9161, Epoch:  0, Step: 12060, Loss: 1.2563, Average Loss: 2.3953, Learning_Rate: 0.00040510562100619336
+Time took: 28.9510, Epoch:  0, Step: 12080, Loss: 2.6732, Average Loss: 2.6608, Learning_Rate: 0.00040451234627793487
+Time took: 28.9932, Epoch:  0, Step: 12100, Loss: 2.9985, Average Loss: 2.6699, Learning_Rate: 0.0004039186170413155
+Validation Loss: 2.596997, Time Took: 4.7138
+Time took: 33.7621, Epoch:  0, Step: 12120, Loss: 2.8105, Average Loss: 2.7424, Learning_Rate: 0.0004033244360081083
+Time took: 28.9551, Epoch:  0, Step: 12140, Loss: 0.6550, Average Loss: 2.5297, Learning_Rate: 0.00040272980589215
+Time took: 28.9973, Epoch:  0, Step: 12160, Loss: 2.7256, Average Loss: 2.7177, Learning_Rate: 0.0004021347294093282
+Time took: 28.9270, Epoch:  0, Step: 12180, Loss: 3.0876, Average Loss: 2.8011, Learning_Rate: 0.0004015392092775694
+Time took: 28.9385, Epoch:  0, Step: 12200, Loss: 2.0693, Average Loss: 2.5625, Learning_Rate: 0.0004009432482168264
+Validation Loss: 2.589891, Time Took: 4.7258
+Time took: 33.8172, Epoch:  0, Step: 12220, Loss: 1.9791, Average Loss: 2.7717, Learning_Rate: 0.0004003468489490657
+Time took: 29.0321, Epoch:  0, Step: 12240, Loss: 3.0084, Average Loss: 2.6265, Learning_Rate: 0.00039975001419825546
+Time took: 28.9480, Epoch:  0, Step: 12260, Loss: 2.8767, Average Loss: 2.7522, Learning_Rate: 0.0003991527466903526
+Time took: 29.0241, Epoch:  0, Step: 12280, Loss: 2.6252, Average Loss: 2.5801, Learning_Rate: 0.0003985550491532909
+Time took: 28.9594, Epoch:  0, Step: 12300, Loss: 2.8192, Average Loss: 2.6122, Learning_Rate: 0.0003979569243169681
+Validation Loss: 2.593080, Time Took: 4.7247
+Time took: 33.8513, Epoch:  0, Step: 12320, Loss: 2.8666, Average Loss: 2.4746, Learning_Rate: 0.0003973583749132335
+Time took: 28.9475, Epoch:  0, Step: 12340, Loss: 2.9050, Average Loss: 2.7330, Learning_Rate: 0.00039675940367587555
+Time took: 28.9881, Epoch:  0, Step: 12360, Loss: 2.8133, Average Loss: 2.5878, Learning_Rate: 0.00039616001334060943
+Time took: 28.9299, Epoch:  0, Step: 12380, Loss: 3.0092, Average Loss: 2.6454, Learning_Rate: 0.0003955602066450646
+Time took: 28.9342, Epoch:  0, Step: 12400, Loss: 3.1060, Average Loss: 2.7458, Learning_Rate: 0.00039495998632877203
+Validation Loss: 2.596762, Time Took: 4.7147
+Time took: 33.8200, Epoch:  0, Step: 12420, Loss: 2.6911, Average Loss: 2.4694, Learning_Rate: 0.0003943593551331518
+Time took: 28.9610, Epoch:  0, Step: 12440, Loss: 2.5169, Average Loss: 2.7385, Learning_Rate: 0.00039375831580150075
+Time took: 28.9832, Epoch:  0, Step: 12460, Loss: 2.9090, Average Loss: 2.7986, Learning_Rate: 0.0003931568710789797
+Time took: 28.9758, Epoch:  0, Step: 12480, Loss: 2.3324, Average Loss: 2.7699, Learning_Rate: 0.00039255502371260116
+Time took: 29.0007, Epoch:  0, Step: 12500, Loss: 2.8761, Average Loss: 2.7352, Learning_Rate: 0.0003919527764512168
+Validation Loss: 2.597242, Time Took: 4.7158
+Time took: 33.7806, Epoch:  0, Step: 12520, Loss: 2.8556, Average Loss: 2.7321, Learning_Rate: 0.00039135013204550414
+Time took: 28.9350, Epoch:  0, Step: 12540, Loss: 2.6534, Average Loss: 2.7131, Learning_Rate: 0.0003907470932479554
+Time took: 28.9557, Epoch:  0, Step: 12560, Loss: 2.6089, Average Loss: 2.6845, Learning_Rate: 0.0003901436628128636
+Time took: 28.9551, Epoch:  0, Step: 12580, Loss: 2.8848, Average Loss: 2.6772, Learning_Rate: 0.00038953984349631056
+Time took: 28.9660, Epoch:  0, Step: 12600, Loss: 2.8235, Average Loss: 2.8375, Learning_Rate: 0.0003889356380561545
+Validation Loss: 2.587155, Time Took: 4.7156
+Time took: 33.7876, Epoch:  0, Step: 12620, Loss: 2.5980, Average Loss: 2.5934, Learning_Rate: 0.0003883310492520171
+Time took: 28.9434, Epoch:  0, Step: 12640, Loss: 2.8241, Average Loss: 2.4592, Learning_Rate: 0.0003877260798452708
+Time took: 28.9460, Epoch:  0, Step: 12660, Loss: 2.6087, Average Loss: 2.7339, Learning_Rate: 0.00038712073259902666
+Time took: 28.9792, Epoch:  0, Step: 12680, Loss: 2.8814, Average Loss: 2.6963, Learning_Rate: 0.0003865150102781212
+Time took: 28.9825, Epoch:  0, Step: 12700, Loss: 2.5356, Average Loss: 2.7658, Learning_Rate: 0.0003859089156491044
+Validation Loss: 2.584564, Time Took: 4.7151
+Time took: 33.7910, Epoch:  0, Step: 12720, Loss: 2.7935, Average Loss: 2.7045, Learning_Rate: 0.00038530245148022643
+Time took: 28.9411, Epoch:  0, Step: 12740, Loss: 2.9099, Average Loss: 2.7571, Learning_Rate: 0.0003846956205414254
+Time took: 28.9326, Epoch:  0, Step: 12760, Loss: 2.6829, Average Loss: 2.2514, Learning_Rate: 0.00038408842560431436
+Time took: 28.9533, Epoch:  0, Step: 12780, Loss: 2.8354, Average Loss: 2.6394, Learning_Rate: 0.0003834808694421691
+Time took: 29.0127, Epoch:  0, Step: 12800, Loss: 2.5446, Average Loss: 2.6902, Learning_Rate: 0.00038287295482991536
+Validation Loss: 2.570457, Time Took: 4.7157
+Time took: 33.7278, Epoch:  0, Step: 12820, Loss: 3.0417, Average Loss: 2.6639, Learning_Rate: 0.0003822646845441158
+Time took: 28.9449, Epoch:  0, Step: 12840, Loss: 2.0592, Average Loss: 2.4507, Learning_Rate: 0.0003816560613629576
+Time took: 28.9838, Epoch:  0, Step: 12860, Loss: 2.9657, Average Loss: 2.6468, Learning_Rate: 0.00038104708806623993
+Time took: 28.9344, Epoch:  0, Step: 12880, Loss: 2.4200, Average Loss: 2.6263, Learning_Rate: 0.0003804377674353607
+Time took: 28.9963, Epoch:  0, Step: 12900, Loss: 2.5986, Average Loss: 2.7474, Learning_Rate: 0.00037982810225330464
+Validation Loss: 2.568447, Time Took: 4.7189
+Time took: 33.8346, Epoch:  0, Step: 12920, Loss: 2.9396, Average Loss: 2.7575, Learning_Rate: 0.00037921809530463003
+Time took: 28.9032, Epoch:  0, Step: 12940, Loss: 2.9584, Average Loss: 2.5566, Learning_Rate: 0.0003786077493754559
+Time took: 28.9109, Epoch:  0, Step: 12960, Loss: 2.9527, Average Loss: 2.6860, Learning_Rate: 0.0003779970672534497
+Time took: 28.9701, Epoch:  0, Step: 12980, Loss: 2.7473, Average Loss: 2.5065, Learning_Rate: 0.0003773860517278146
+Time took: 28.9795, Epoch:  0, Step: 13000, Loss: 2.6240, Average Loss: 2.5648, Learning_Rate: 0.00037677470558927605
+Validation Loss: 2.550230, Time Took: 4.7172
+Time took: 33.8049, Epoch:  0, Step: 13020, Loss: 2.4859, Average Loss: 2.7696, Learning_Rate: 0.00037616303163007
+Time took: 28.9293, Epoch:  0, Step: 13040, Loss: 3.1280, Average Loss: 2.3042, Learning_Rate: 0.00037555103264392934
+Time took: 28.9545, Epoch:  0, Step: 13060, Loss: 2.7924, Average Loss: 2.7935, Learning_Rate: 0.00037493871142607176
+Time took: 28.9242, Epoch:  0, Step: 13080, Loss: 2.7281, Average Loss: 2.6173, Learning_Rate: 0.0003743260707731865
+Time took: 28.9743, Epoch:  0, Step: 13100, Loss: 2.8308, Average Loss: 2.6759, Learning_Rate: 0.00037371311348342173
+Validation Loss: 2.565086, Time Took: 4.7147
+Time took: 33.7862, Epoch:  0, Step: 13120, Loss: 2.5461, Average Loss: 2.7525, Learning_Rate: 0.00037309984235637183
+Time took: 28.9540, Epoch:  0, Step: 13140, Loss: 2.7689, Average Loss: 2.7180, Learning_Rate: 0.0003724862601930651
+Time took: 28.9688, Epoch:  0, Step: 13160, Loss: 2.7759, Average Loss: 2.7106, Learning_Rate: 0.0003718723697959496
+Time took: 28.9785, Epoch:  0, Step: 13180, Loss: 2.3733, Average Loss: 2.3762, Learning_Rate: 0.0003712581739688817
+Time took: 28.9724, Epoch:  0, Step: 13200, Loss: 2.9881, Average Loss: 2.7328, Learning_Rate: 0.0003706436755171127
+Validation Loss: 2.559443, Time Took: 4.7204
+Time took: 33.7363, Epoch:  0, Step: 13220, Loss: 2.7119, Average Loss: 2.6213, Learning_Rate: 0.0003700288772472762
+Time took: 28.9665, Epoch:  0, Step: 13240, Loss: 2.8841, Average Loss: 2.7326, Learning_Rate: 0.00036941378196737504
+Time took: 28.9829, Epoch:  0, Step: 13260, Loss: 2.4480, Average Loss: 2.6918, Learning_Rate: 0.0003687983924867686
+Time took: 28.9796, Epoch:  0, Step: 13280, Loss: 2.6416, Average Loss: 2.5891, Learning_Rate: 0.0003681827116161601
+Time took: 28.9697, Epoch:  0, Step: 13300, Loss: 2.5548, Average Loss: 2.5794, Learning_Rate: 0.00036756674216758335
+Validation Loss: 2.557055, Time Took: 4.7151
+Time took: 33.7649, Epoch:  0, Step: 13320, Loss: 2.7572, Average Loss: 2.6158, Learning_Rate: 0.00036695048695439055
+Time took: 28.9525, Epoch:  0, Step: 13340, Loss: 2.7931, Average Loss: 2.6916, Learning_Rate: 0.0003663339487912389
+Time took: 28.9521, Epoch:  0, Step: 13360, Loss: 2.9732, Average Loss: 2.6183, Learning_Rate: 0.00036571713049407827
+Time took: 28.9873, Epoch:  0, Step: 13380, Loss: 3.0806, Average Loss: 2.7612, Learning_Rate: 0.0003651000348801373
+Time took: 28.9511, Epoch:  0, Step: 13400, Loss: 2.7093, Average Loss: 2.7357, Learning_Rate: 0.0003644826647679118
+Validation Loss: 2.554113, Time Took: 4.7267
+Time took: 33.8153, Epoch:  0, Step: 13420, Loss: 2.4493, Average Loss: 2.5866, Learning_Rate: 0.00036386502297715127
+Time took: 28.9199, Epoch:  0, Step: 13440, Loss: 2.7631, Average Loss: 2.4627, Learning_Rate: 0.00036324711232884574
+Time took: 28.9422, Epoch:  0, Step: 13460, Loss: 2.9622, Average Loss: 2.5542, Learning_Rate: 0.00036262893564521364
+Time took: 28.8810, Epoch:  0, Step: 13480, Loss: 2.9044, Average Loss: 2.6526, Learning_Rate: 0.0003620104957496882
+Time took: 29.0176, Epoch:  0, Step: 13500, Loss: 2.7188, Average Loss: 2.6673, Learning_Rate: 0.0003613917954669049
+Validation Loss: 2.550683, Time Took: 4.7161
+Time took: 33.7723, Epoch:  0, Step: 13520, Loss: 2.2916, Average Loss: 2.4789, Learning_Rate: 0.00036077283762268837
+Time took: 28.9991, Epoch:  0, Step: 13540, Loss: 2.9094, Average Loss: 2.7320, Learning_Rate: 0.0003601536250440397
+Time took: 28.9582, Epoch:  0, Step: 13560, Loss: 2.6761, Average Loss: 2.6433, Learning_Rate: 0.0003595341605591238
+Time took: 28.9545, Epoch:  0, Step: 13580, Loss: 3.1791, Average Loss: 2.6924, Learning_Rate: 0.0003589144469972555
+Time took: 28.9399, Epoch:  0, Step: 13600, Loss: 2.3200, Average Loss: 2.6355, Learning_Rate: 0.00035829448718888764
+Validation Loss: 2.538095, Time Took: 4.7153
+Time took: 33.7596, Epoch:  0, Step: 13620, Loss: 2.6922, Average Loss: 2.8059, Learning_Rate: 0.0003576742839655978
+Time took: 28.9262, Epoch:  0, Step: 13640, Loss: 2.8896, Average Loss: 2.8658, Learning_Rate: 0.00035705384016007505
+Time took: 28.9813, Epoch:  0, Step: 13660, Loss: 2.8686, Average Loss: 2.6665, Learning_Rate: 0.00035643315860610754
+Time took: 28.9418, Epoch:  0, Step: 13680, Loss: 2.4140, Average Loss: 2.4359, Learning_Rate: 0.00035581224213856907
+Time took: 28.9367, Epoch:  0, Step: 13700, Loss: 2.4359, Average Loss: 2.5305, Learning_Rate: 0.00035519109359340666
+Validation Loss: 2.544005, Time Took: 4.7174
+Time took: 33.8054, Epoch:  0, Step: 13720, Loss: 2.9956, Average Loss: 2.7417, Learning_Rate: 0.000354569715807627
+Time took: 28.9138, Epoch:  0, Step: 13740, Loss: 2.6910, Average Loss: 2.9261, Learning_Rate: 0.000353948111619284
+Time took: 28.9106, Epoch:  0, Step: 13760, Loss: 2.6056, Average Loss: 2.6603, Learning_Rate: 0.0003533262838674656
+Time took: 28.9922, Epoch:  0, Step: 13780, Loss: 2.9079, Average Loss: 2.5956, Learning_Rate: 0.0003527042353922809
+Time took: 28.9562, Epoch:  0, Step: 13800, Loss: 2.3988, Average Loss: 2.5659, Learning_Rate: 0.00035208196903484685
+Validation Loss: 2.540161, Time Took: 4.7143
+Time took: 33.7930, Epoch:  0, Step: 13820, Loss: 2.8023, Average Loss: 2.4483, Learning_Rate: 0.0003514594876372759
+Time took: 28.9348, Epoch:  0, Step: 13840, Loss: 2.7087, Average Loss: 2.7094, Learning_Rate: 0.0003508367940426625
+Time took: 28.9521, Epoch:  0, Step: 13860, Loss: 3.1395, Average Loss: 2.5431, Learning_Rate: 0.0003502138910950701
+Time took: 28.9807, Epoch:  0, Step: 13880, Loss: 2.7718, Average Loss: 2.4133, Learning_Rate: 0.00034959078163951884
+Time took: 28.9679, Epoch:  0, Step: 13900, Loss: 2.9528, Average Loss: 2.8147, Learning_Rate: 0.00034896746852197143
+Validation Loss: 2.522092, Time Took: 4.7149
+Time took: 33.7789, Epoch:  0, Step: 13920, Loss: 3.0637, Average Loss: 2.5677, Learning_Rate: 0.0003483439545893213
+Time took: 28.9687, Epoch:  0, Step: 13940, Loss: 2.9099, Average Loss: 2.7215, Learning_Rate: 0.0003477202426893787
+Time took: 28.9110, Epoch:  0, Step: 13960, Loss: 2.4868, Average Loss: 2.4388, Learning_Rate: 0.00034709633567085827
+Time took: 28.9778, Epoch:  0, Step: 13980, Loss: 2.9362, Average Loss: 2.6717, Learning_Rate: 0.0003464722363833658
+Time took: 28.9764, Epoch:  0, Step: 14000, Loss: 2.7669, Average Loss: 2.7291, Learning_Rate: 0.00034584794767738533
+Validation Loss: 2.525759, Time Took: 4.7156
+Time took: 33.7606, Epoch:  0, Step: 14020, Loss: 2.5989, Average Loss: 2.4871, Learning_Rate: 0.0003452234724042658
+Time took: 28.8870, Epoch:  0, Step: 14040, Loss: 2.5919, Average Loss: 2.5725, Learning_Rate: 0.00034459881341620836
+Time took: 28.9733, Epoch:  0, Step: 14060, Loss: 2.4876, Average Loss: 2.6189, Learning_Rate: 0.0003439739735662534
+Time took: 28.9268, Epoch:  0, Step: 14080, Loss: 2.2175, Average Loss: 2.3895, Learning_Rate: 0.00034334895570826724
+Time took: 28.9235, Epoch:  0, Step: 14100, Loss: 1.7634, Average Loss: 2.4937, Learning_Rate: 0.0003427237626969293
+Validation Loss: 2.516867, Time Took: 4.7222
+Time took: 33.7657, Epoch:  0, Step: 14120, Loss: 2.6528, Average Loss: 2.7547, Learning_Rate: 0.0003420983973877188
+Time took: 28.9397, Epoch:  0, Step: 14140, Loss: 1.9134, Average Loss: 2.4966, Learning_Rate: 0.0003414728626369022
+Time took: 28.9484, Epoch:  0, Step: 14160, Loss: 2.8390, Average Loss: 2.7572, Learning_Rate: 0.0003408471613015196
+Time took: 28.9746, Epoch:  0, Step: 14180, Loss: 2.3484, Average Loss: 2.5291, Learning_Rate: 0.00034022129623937204
+Time took: 28.9580, Epoch:  0, Step: 14200, Loss: 3.1197, Average Loss: 2.7134, Learning_Rate: 0.00033959527030900857
+Validation Loss: 2.523971, Time Took: 4.7177
+Time took: 33.7448, Epoch:  0, Step: 14220, Loss: 2.3126, Average Loss: 2.5361, Learning_Rate: 0.00033896908636971254
+Time took: 28.9328, Epoch:  0, Step: 14240, Loss: 2.6185, Average Loss: 2.2893, Learning_Rate: 0.0003383427472814894
+Time took: 28.8284, Epoch:  1, Step: 14260, Loss: 2.8939, Average Loss: 2.7825, Learning_Rate: 0.00033771625590505285
+Time took: 28.8155, Epoch:  1, Step: 14280, Loss: 1.1351, Average Loss: 2.5628, Learning_Rate: 0.00033708961510181264
+Time took: 28.8251, Epoch:  1, Step: 14300, Loss: 2.6423, Average Loss: 2.8375, Learning_Rate: 0.0003364628277338604
+Validation Loss: 2.520559, Time Took: 4.7172
+Time took: 33.6167, Epoch:  1, Step: 14320, Loss: 2.7803, Average Loss: 2.3591, Learning_Rate: 0.0003358358966639578
+Time took: 28.7849, Epoch:  1, Step: 14340, Loss: 1.6080, Average Loss: 2.4384, Learning_Rate: 0.0003352088247555222
+Time took: 28.8058, Epoch:  1, Step: 14360, Loss: 2.4622, Average Loss: 2.3450, Learning_Rate: 0.00033458161487261493
+Time took: 28.8270, Epoch:  1, Step: 14380, Loss: 2.7291, Average Loss: 2.6631, Learning_Rate: 0.0003339542698799268
+Time took: 28.7685, Epoch:  1, Step: 14400, Loss: 0.6325, Average Loss: 2.4547, Learning_Rate: 0.0003333267926427661
+Validation Loss: 2.509748, Time Took: 4.7159
+Time took: 33.6420, Epoch:  1, Step: 14420, Loss: 2.4758, Average Loss: 2.5602, Learning_Rate: 0.0003326991860270452
+Time took: 28.8275, Epoch:  1, Step: 14440, Loss: 2.6642, Average Loss: 2.5464, Learning_Rate: 0.0003320714528992671
+Time took: 28.8016, Epoch:  1, Step: 14460, Loss: 2.1219, Average Loss: 2.4625, Learning_Rate: 0.0003314435961265129
+Time took: 28.7994, Epoch:  1, Step: 14480, Loss: 2.0281, Average Loss: 2.7844, Learning_Rate: 0.0003308156185764282
+Time took: 28.7817, Epoch:  1, Step: 14500, Loss: 2.0718, Average Loss: 2.4445, Learning_Rate: 0.00033018752311721037
+Validation Loss: 2.517992, Time Took: 4.7156
+Time took: 33.6349, Epoch:  1, Step: 14520, Loss: 2.2755, Average Loss: 2.6431, Learning_Rate: 0.0003295593126175953
+Time took: 28.8120, Epoch:  1, Step: 14540, Loss: 2.2136, Average Loss: 2.5653, Learning_Rate: 0.00032893098994684434
+Time took: 28.7895, Epoch:  1, Step: 14560, Loss: 2.9191, Average Loss: 2.7156, Learning_Rate: 0.00032830255797473113
+Time took: 28.8320, Epoch:  1, Step: 14580, Loss: 2.7490, Average Loss: 2.8084, Learning_Rate: 0.0003276740195715284
+Time took: 28.7844, Epoch:  1, Step: 14600, Loss: 2.2202, Average Loss: 2.6967, Learning_Rate: 0.00032704537760799515
+Validation Loss: 2.503035, Time Took: 4.7178
+Time took: 33.6102, Epoch:  1, Step: 14620, Loss: 2.9308, Average Loss: 2.7895, Learning_Rate: 0.0003264166349553633
+Time took: 28.8165, Epoch:  1, Step: 14640, Loss: 2.0571, Average Loss: 2.3034, Learning_Rate: 0.00032578779448532493
+Time took: 28.8288, Epoch:  1, Step: 14660, Loss: 2.7912, Average Loss: 2.5933, Learning_Rate: 0.0003251588590700183
+Time took: 28.7791, Epoch:  1, Step: 14680, Loss: 2.1663, Average Loss: 2.5240, Learning_Rate: 0.00032452983158201586
+Time took: 28.8137, Epoch:  1, Step: 14700, Loss: 2.6049, Average Loss: 2.6605, Learning_Rate: 0.0003239007148943104
+Validation Loss: 2.503554, Time Took: 4.7148
+Time took: 33.5789, Epoch:  1, Step: 14720, Loss: 2.7006, Average Loss: 2.5746, Learning_Rate: 0.0003232715118803019
+Time took: 28.8006, Epoch:  1, Step: 14740, Loss: 2.3933, Average Loss: 2.4248, Learning_Rate: 0.00032264222541378507
+Time took: 28.7742, Epoch:  1, Step: 14760, Loss: 3.0392, Average Loss: 2.7839, Learning_Rate: 0.0003220128583689355
+Time took: 28.8268, Epoch:  1, Step: 14780, Loss: 2.7028, Average Loss: 2.6930, Learning_Rate: 0.00032138341362029677
+Time took: 28.7590, Epoch:  1, Step: 14800, Loss: 2.6584, Average Loss: 2.6713, Learning_Rate: 0.00032075389404276745
+Validation Loss: 2.507804, Time Took: 4.7226
+Time took: 33.6592, Epoch:  1, Step: 14820, Loss: 2.1004, Average Loss: 2.2748, Learning_Rate: 0.0003201243025115878
+Time took: 28.7918, Epoch:  1, Step: 14840, Loss: 2.6806, Average Loss: 2.3162, Learning_Rate: 0.00031949464190232706
+Time took: 28.8259, Epoch:  1, Step: 14860, Loss: 2.9094, Average Loss: 2.3233, Learning_Rate: 0.00031886491509086954
+Time took: 28.7922, Epoch:  1, Step: 14880, Loss: 2.7664, Average Loss: 2.6268, Learning_Rate: 0.0003182351249534019
+Time took: 28.8161, Epoch:  1, Step: 14900, Loss: 2.9527, Average Loss: 2.6782, Learning_Rate: 0.00031760527436640047
+Validation Loss: 2.517102, Time Took: 4.7150
+Time took: 33.6217, Epoch:  1, Step: 14920, Loss: 2.0416, Average Loss: 2.7178, Learning_Rate: 0.0003169753662066174
+Time took: 28.8276, Epoch:  1, Step: 14940, Loss: 2.8852, Average Loss: 2.4526, Learning_Rate: 0.0003163454033510675
+Time took: 28.8161, Epoch:  1, Step: 14960, Loss: 2.8910, Average Loss: 2.7520, Learning_Rate: 0.000315715388677016
+Time took: 28.7834, Epoch:  1, Step: 14980, Loss: 2.4472, Average Loss: 2.1282, Learning_Rate: 0.00031508532506196465
+Time took: 28.7911, Epoch:  1, Step: 15000, Loss: 2.5756, Average Loss: 2.6655, Learning_Rate: 0.00031445521538363833
+Validation Loss: 2.498611, Time Took: 4.7188
+Time took: 33.6282, Epoch:  1, Step: 15020, Loss: 2.6808, Average Loss: 2.5075, Learning_Rate: 0.00031382506251997254
+Time took: 28.7789, Epoch:  1, Step: 15040, Loss: 2.7667, Average Loss: 2.6389, Learning_Rate: 0.0003131948693491001
+Time took: 28.8618, Epoch:  1, Step: 15060, Loss: 2.5037, Average Loss: 2.6703, Learning_Rate: 0.0003125646387493382
+Time took: 28.7970, Epoch:  1, Step: 15080, Loss: 2.5392, Average Loss: 2.6304, Learning_Rate: 0.0003119343735991742
+Time took: 28.8034, Epoch:  1, Step: 15100, Loss: 2.2049, Average Loss: 2.3862, Learning_Rate: 0.0003113040767772539
+Validation Loss: 2.505670, Time Took: 4.7180
+Time took: 33.6121, Epoch:  1, Step: 15120, Loss: 2.5575, Average Loss: 2.5728, Learning_Rate: 0.00031067375116236763
+Time took: 28.8039, Epoch:  1, Step: 15140, Loss: 2.4710, Average Loss: 2.3812, Learning_Rate: 0.0003100433996334373
+Time took: 28.8284, Epoch:  1, Step: 15160, Loss: 3.0136, Average Loss: 2.6196, Learning_Rate: 0.00030941302506950276
+Time took: 28.7798, Epoch:  1, Step: 15180, Loss: 2.8736, Average Loss: 2.7752, Learning_Rate: 0.0003087826303497095
+Time took: 28.8594, Epoch:  1, Step: 15200, Loss: 2.7599, Average Loss: 2.3634, Learning_Rate: 0.00030815221835329515
+Validation Loss: 2.504437, Time Took: 4.7191
+Time took: 33.6140, Epoch:  1, Step: 15220, Loss: 1.5332, Average Loss: 2.6412, Learning_Rate: 0.0003075217919595756
+Time took: 28.7706, Epoch:  1, Step: 15240, Loss: 2.8935, Average Loss: 2.6487, Learning_Rate: 0.0003068913540479333
+Time took: 28.8562, Epoch:  1, Step: 15260, Loss: 2.5537, Average Loss: 2.6457, Learning_Rate: 0.00030626090749780275
+Time took: 28.7811, Epoch:  1, Step: 15280, Loss: 2.7706, Average Loss: 2.3996, Learning_Rate: 0.00030563045518865813
+Time took: 28.8063, Epoch:  1, Step: 15300, Loss: 2.6904, Average Loss: 2.5824, Learning_Rate: 0.00030499999999999993
+Validation Loss: 2.509768, Time Took: 4.7197
+Time took: 33.5725, Epoch:  1, Step: 15320, Loss: 2.7050, Average Loss: 2.5519, Learning_Rate: 0.0003043695448113418
+Time took: 28.8335, Epoch:  1, Step: 15340, Loss: 2.7080, Average Loss: 2.6330, Learning_Rate: 0.00030373909250219717
+Time took: 28.7771, Epoch:  1, Step: 15360, Loss: 2.9702, Average Loss: 2.5194, Learning_Rate: 0.0003031086459520667
+Time took: 28.8594, Epoch:  1, Step: 15380, Loss: 2.5126, Average Loss: 2.6020, Learning_Rate: 0.0003024782080404244
+Time took: 28.8083, Epoch:  1, Step: 15400, Loss: 2.5193, Average Loss: 2.7274, Learning_Rate: 0.00030184778164670493
+Validation Loss: 2.502719, Time Took: 4.7182
+Time took: 33.6588, Epoch:  1, Step: 15420, Loss: 1.5864, Average Loss: 2.3856, Learning_Rate: 0.0003012173696502904
+Time took: 28.7762, Epoch:  1, Step: 15440, Loss: 2.7644, Average Loss: 2.4465, Learning_Rate: 0.00030058697493049727
+Time took: 28.7964, Epoch:  1, Step: 15460, Loss: 2.8359, Average Loss: 2.6255, Learning_Rate: 0.00029995660036656266
+Time took: 28.7669, Epoch:  1, Step: 15480, Loss: 2.9227, Average Loss: 2.3873, Learning_Rate: 0.00029932624883763224
+Time took: 28.8177, Epoch:  1, Step: 15500, Loss: 1.6356, Average Loss: 2.3898, Learning_Rate: 0.000298695923222746
+Validation Loss: 2.511512, Time Took: 4.7165
+Time took: 33.5807, Epoch:  1, Step: 15520, Loss: 2.9440, Average Loss: 2.4173, Learning_Rate: 0.0002980656264008257
+Time took: 28.8002, Epoch:  1, Step: 15540, Loss: 2.3015, Average Loss: 2.3946, Learning_Rate: 0.0002974353612506618
+Time took: 28.7760, Epoch:  1, Step: 15560, Loss: 2.3045, Average Loss: 2.5246, Learning_Rate: 0.00029680513065089974
+Time took: 28.8061, Epoch:  1, Step: 15580, Loss: 2.7016, Average Loss: 2.5701, Learning_Rate: 0.0002961749374800275
+Time took: 28.8010, Epoch:  1, Step: 15600, Loss: 2.1521, Average Loss: 2.6274, Learning_Rate: 0.0002955447846163617
+Validation Loss: 2.498498, Time Took: 4.7151
+Time took: 33.6025, Epoch:  1, Step: 15620, Loss: 2.1561, Average Loss: 2.5224, Learning_Rate: 0.0002949146749380354
+Time took: 28.7960, Epoch:  1, Step: 15640, Loss: 2.8420, Average Loss: 2.7395, Learning_Rate: 0.0002942846113229839
+Time took: 28.8114, Epoch:  1, Step: 15660, Loss: 1.9121, Average Loss: 2.6441, Learning_Rate: 0.0002936545966489324
+Time took: 28.7778, Epoch:  1, Step: 15680, Loss: 2.4250, Average Loss: 2.3722, Learning_Rate: 0.0002930246337933827
+Time took: 28.7980, Epoch:  1, Step: 15700, Loss: 2.8185, Average Loss: 2.4418, Learning_Rate: 0.00029239472563359956
+Validation Loss: 2.480876, Time Took: 4.7155
+Time took: 33.6165, Epoch:  1, Step: 15720, Loss: 3.0340, Average Loss: 2.6329, Learning_Rate: 0.00029176487504659814
+Time took: 28.8435, Epoch:  1, Step: 15740, Loss: 2.5742, Average Loss: 2.5682, Learning_Rate: 0.0002911350849091305
+Time took: 28.8034, Epoch:  1, Step: 15760, Loss: 2.8638, Average Loss: 2.5798, Learning_Rate: 0.0002905053580976729
+Time took: 28.8218, Epoch:  1, Step: 15780, Loss: 2.8487, Average Loss: 2.4957, Learning_Rate: 0.0002898756974884121
+Time took: 28.7931, Epoch:  1, Step: 15800, Loss: 2.1717, Average Loss: 2.6044, Learning_Rate: 0.0002892461059572325
+Validation Loss: 2.481555, Time Took: 4.7192
+Time took: 33.6069, Epoch:  1, Step: 15820, Loss: 2.1166, Average Loss: 2.4804, Learning_Rate: 0.0002886165863797033
+Time took: 28.7811, Epoch:  1, Step: 15840, Loss: 2.7313, Average Loss: 2.5869, Learning_Rate: 0.00028798714163106453
+Time took: 28.8684, Epoch:  1, Step: 15860, Loss: 1.9464, Average Loss: 2.4063, Learning_Rate: 0.00028735777458621485
+Time took: 28.7993, Epoch:  1, Step: 15880, Loss: 2.6220, Average Loss: 2.6233, Learning_Rate: 0.00028672848811969807
+Time took: 28.7819, Epoch:  1, Step: 15900, Loss: 2.2037, Average Loss: 2.7349, Learning_Rate: 0.00028609928510568965
+Validation Loss: 2.488020, Time Took: 4.7203
+Time took: 33.6009, Epoch:  1, Step: 15920, Loss: 2.8941, Average Loss: 2.5930, Learning_Rate: 0.0002854701684179842
+Time took: 28.7982, Epoch:  1, Step: 15940, Loss: 2.9435, Average Loss: 2.4205, Learning_Rate: 0.0002848411409299817
+Time took: 28.8237, Epoch:  1, Step: 15960, Loss: 3.0557, Average Loss: 2.4682, Learning_Rate: 0.000284212205514675
+Time took: 28.8025, Epoch:  1, Step: 15980, Loss: 2.8496, Average Loss: 2.5291, Learning_Rate: 0.0002835833650446367
+Time took: 28.8133, Epoch:  1, Step: 16000, Loss: 2.8181, Average Loss: 2.6341, Learning_Rate: 0.0002829546223920048
+Validation Loss: 2.466471, Time Took: 4.7178
+Time took: 33.5847, Epoch:  1, Step: 16020, Loss: 2.6497, Average Loss: 2.3495, Learning_Rate: 0.0002823259804284716
+Time took: 28.7797, Epoch:  1, Step: 16040, Loss: 2.9415, Average Loss: 2.7071, Learning_Rate: 0.00028169744202526884
+Time took: 28.8375, Epoch:  1, Step: 16060, Loss: 2.7472, Average Loss: 2.5601, Learning_Rate: 0.0002810690100531555
+Time took: 28.8062, Epoch:  1, Step: 16080, Loss: 2.6960, Average Loss: 2.6038, Learning_Rate: 0.00028044068738240465
+Time took: 28.8013, Epoch:  1, Step: 16100, Loss: 2.5199, Average Loss: 2.4129, Learning_Rate: 0.0002798124768827895
+Validation Loss: 2.465167, Time Took: 4.7192
+Time took: 33.6135, Epoch:  1, Step: 16120, Loss: 2.3986, Average Loss: 2.7038, Learning_Rate: 0.0002791843814235718
+Time took: 28.7910, Epoch:  1, Step: 16140, Loss: 2.7288, Average Loss: 2.6202, Learning_Rate: 0.0002785564038734871
+Time took: 28.7878, Epoch:  1, Step: 16160, Loss: 2.7351, Average Loss: 2.5108, Learning_Rate: 0.0002779285471007328
+Time took: 28.8184, Epoch:  1, Step: 16180, Loss: 2.3660, Average Loss: 2.6026, Learning_Rate: 0.00027730081397295476
+Time took: 28.7632, Epoch:  1, Step: 16200, Loss: 2.9139, Average Loss: 2.4884, Learning_Rate: 0.0002766732073572338
+Validation Loss: 2.462810, Time Took: 4.7186
+Time took: 33.6303, Epoch:  1, Step: 16220, Loss: 2.7403, Average Loss: 2.7550, Learning_Rate: 0.0002760457301200732
+Time took: 28.7798, Epoch:  1, Step: 16240, Loss: 2.7078, Average Loss: 2.2409, Learning_Rate: 0.00027541838512738505
+Time took: 28.8408, Epoch:  1, Step: 16260, Loss: 1.6638, Average Loss: 2.5025, Learning_Rate: 0.0002747911752444777
+Time took: 28.7869, Epoch:  1, Step: 16280, Loss: 2.5626, Average Loss: 2.7033, Learning_Rate: 0.0002741641033360422
+Time took: 28.7791, Epoch:  1, Step: 16300, Loss: 2.9214, Average Loss: 2.4609, Learning_Rate: 0.00027353717226613947
+Validation Loss: 2.470776, Time Took: 4.7197
+Time took: 33.6256, Epoch:  1, Step: 16320, Loss: 2.5393, Average Loss: 2.6487, Learning_Rate: 0.0002729103848981874
+Time took: 28.8484, Epoch:  1, Step: 16340, Loss: 2.4884, Average Loss: 2.4765, Learning_Rate: 0.0002722837440949471
+Time took: 28.7761, Epoch:  1, Step: 16360, Loss: 2.5246, Average Loss: 2.6252, Learning_Rate: 0.00027165725271851074
+Time took: 28.7833, Epoch:  1, Step: 16380, Loss: 2.2625, Average Loss: 2.2293, Learning_Rate: 0.0002710309136302875
+Time took: 28.7849, Epoch:  1, Step: 16400, Loss: 1.8337, Average Loss: 2.4266, Learning_Rate: 0.00027040472969099146
+Validation Loss: 2.466914, Time Took: 4.7184
+Time took: 33.6041, Epoch:  1, Step: 16420, Loss: 2.4082, Average Loss: 2.7720, Learning_Rate: 0.00026977870376062793
+Time took: 28.7767, Epoch:  1, Step: 16440, Loss: 2.7949, Average Loss: 2.4779, Learning_Rate: 0.00026915283869848034
+Time took: 28.8159, Epoch:  1, Step: 16460, Loss: 2.3686, Average Loss: 2.6313, Learning_Rate: 0.0002685271373630978
+Time took: 28.7983, Epoch:  1, Step: 16480, Loss: 2.6537, Average Loss: 2.6895, Learning_Rate: 0.00026790160261228117
+Time took: 28.8553, Epoch:  1, Step: 16500, Loss: 2.8369, Average Loss: 2.6913, Learning_Rate: 0.00026727623730307063
+Validation Loss: 2.474198, Time Took: 4.7214
+Time took: 33.6042, Epoch:  1, Step: 16520, Loss: 2.2058, Average Loss: 2.3247, Learning_Rate: 0.0002666510442917327
+Time took: 28.8300, Epoch:  1, Step: 16540, Loss: 2.8808, Average Loss: 2.4799, Learning_Rate: 0.00026602602643374657
+Time took: 28.8232, Epoch:  1, Step: 16560, Loss: 2.5302, Average Loss: 2.7768, Learning_Rate: 0.00026540118658379167
+Time took: 28.8269, Epoch:  1, Step: 16580, Loss: 2.1575, Average Loss: 2.5021, Learning_Rate: 0.0002647765275957342
+Time took: 28.7929, Epoch:  1, Step: 16600, Loss: 2.3887, Average Loss: 2.4127, Learning_Rate: 0.0002641520523226146
+Validation Loss: 2.475007, Time Took: 4.7197
+Time took: 33.6129, Epoch:  1, Step: 16620, Loss: 1.8994, Average Loss: 2.4701, Learning_Rate: 0.00026352776361663417
+Time took: 28.7878, Epoch:  1, Step: 16640, Loss: 2.5257, Average Loss: 2.6546, Learning_Rate: 0.00026290366432914165
+Time took: 28.8318, Epoch:  1, Step: 16660, Loss: 2.8316, Average Loss: 2.6775, Learning_Rate: 0.00026227975731062136
+Time took: 28.7523, Epoch:  1, Step: 16680, Loss: 2.6928, Average Loss: 2.4526, Learning_Rate: 0.00026165604541067867
+Time took: 28.7930, Epoch:  1, Step: 16700, Loss: 1.8035, Average Loss: 2.4821, Learning_Rate: 0.0002610325314780285
+Validation Loss: 2.471362, Time Took: 4.7153
+Time took: 33.6121, Epoch:  1, Step: 16720, Loss: 2.1947, Average Loss: 2.5467, Learning_Rate: 0.00026040921836048114
+Time took: 28.8121, Epoch:  1, Step: 16740, Loss: 2.3321, Average Loss: 2.4704, Learning_Rate: 0.00025978610890492975
+Time took: 28.7724, Epoch:  1, Step: 16760, Loss: 2.7440, Average Loss: 2.4949, Learning_Rate: 0.00025916320595733753
+Time took: 28.8023, Epoch:  1, Step: 16780, Loss: 2.8811, Average Loss: 2.5925, Learning_Rate: 0.00025854051236272405
+Time took: 28.8038, Epoch:  1, Step: 16800, Loss: 3.0372, Average Loss: 2.7109, Learning_Rate: 0.0002579180309651531
+Validation Loss: 2.472126, Time Took: 4.7153
+Time took: 33.6317, Epoch:  1, Step: 16820, Loss: 2.4068, Average Loss: 2.5971, Learning_Rate: 0.0002572957646077191
+Time took: 28.8024, Epoch:  1, Step: 16840, Loss: 1.9359, Average Loss: 2.4818, Learning_Rate: 0.00025667371613253436
+Time took: 28.7908, Epoch:  1, Step: 16860, Loss: 2.8748, Average Loss: 2.7368, Learning_Rate: 0.00025605188838071603
+Time took: 28.7717, Epoch:  1, Step: 16880, Loss: 2.3856, Average Loss: 2.4387, Learning_Rate: 0.00025543028419237293
+Time took: 28.8011, Epoch:  1, Step: 16900, Loss: 3.0321, Average Loss: 2.5145, Learning_Rate: 0.00025480890640659337
+Validation Loss: 2.468242, Time Took: 4.7169
+Time took: 33.6272, Epoch:  1, Step: 16920, Loss: 2.3171, Average Loss: 2.6703, Learning_Rate: 0.0002541877578614309
+Time took: 28.7738, Epoch:  1, Step: 16940, Loss: 2.8215, Average Loss: 2.1905, Learning_Rate: 0.00025356684139389243
+Time took: 28.7933, Epoch:  1, Step: 16960, Loss: 2.7675, Average Loss: 2.8019, Learning_Rate: 0.0002529461598399249
+Time took: 28.7814, Epoch:  1, Step: 16980, Loss: 2.7978, Average Loss: 2.7580, Learning_Rate: 0.00025232571603440215
+Time took: 28.8689, Epoch:  1, Step: 17000, Loss: 2.2254, Average Loss: 2.4047, Learning_Rate: 0.00025170551281111233
+Validation Loss: 2.459966, Time Took: 4.7152
+Time took: 33.6059, Epoch:  1, Step: 17020, Loss: 2.8163, Average Loss: 2.5456, Learning_Rate: 0.00025108555300274447
+Time took: 28.7872, Epoch:  1, Step: 17040, Loss: 2.4982, Average Loss: 2.6025, Learning_Rate: 0.0002504658394408762
+Time took: 28.7908, Epoch:  1, Step: 17060, Loss: 2.7096, Average Loss: 2.4628, Learning_Rate: 0.00024984637495596023
+Time took: 28.7874, Epoch:  1, Step: 17080, Loss: 2.1647, Average Loss: 2.4877, Learning_Rate: 0.00024922716237731166
+Time took: 28.8174, Epoch:  1, Step: 17100, Loss: 2.5095, Average Loss: 2.7290, Learning_Rate: 0.0002486082045330952
+Validation Loss: 2.463382, Time Took: 4.7248
+Time took: 33.6559, Epoch:  1, Step: 17120, Loss: 2.3909, Average Loss: 2.4126, Learning_Rate: 0.0002479895042503118
+Time took: 28.7949, Epoch:  1, Step: 17140, Loss: 2.1838, Average Loss: 2.3273, Learning_Rate: 0.00024737106435478623
+Time took: 28.8218, Epoch:  1, Step: 17160, Loss: 2.6407, Average Loss: 2.4362, Learning_Rate: 0.0002467528876711542
+Time took: 28.8158, Epoch:  1, Step: 17180, Loss: 2.5181, Average Loss: 2.3526, Learning_Rate: 0.00024613497702284876
+Time took: 28.8572, Epoch:  1, Step: 17200, Loss: 2.7890, Average Loss: 2.5034, Learning_Rate: 0.00024551733523208824
+Validation Loss: 2.462595, Time Took: 4.7148
+Time took: 33.6329, Epoch:  1, Step: 17220, Loss: 3.0872, Average Loss: 2.7011, Learning_Rate: 0.0002448999651198627
+Time took: 28.8175, Epoch:  1, Step: 17240, Loss: 2.8081, Average Loss: 2.7175, Learning_Rate: 0.00024428286950592176
+Time took: 28.7764, Epoch:  1, Step: 17260, Loss: 2.8267, Average Loss: 2.7736, Learning_Rate: 0.000243666051208761
+Time took: 28.8008, Epoch:  1, Step: 17280, Loss: 2.3564, Average Loss: 2.3829, Learning_Rate: 0.00024304951304560942
+Time took: 28.7895, Epoch:  1, Step: 17300, Loss: 2.6244, Average Loss: 2.5867, Learning_Rate: 0.0002424332578324167
+Validation Loss: 2.449058, Time Took: 4.7213
+Time took: 33.5945, Epoch:  1, Step: 17320, Loss: 3.0538, Average Loss: 2.6275, Learning_Rate: 0.0002418172883838399
+Time took: 28.8025, Epoch:  1, Step: 17340, Loss: 2.8876, Average Loss: 2.4695, Learning_Rate: 0.00024120160751323134
+Time took: 28.7843, Epoch:  1, Step: 17360, Loss: 2.5165, Average Loss: 2.3665, Learning_Rate: 0.00024058621803262493
+Time took: 28.7885, Epoch:  1, Step: 17380, Loss: 2.6264, Average Loss: 2.6173, Learning_Rate: 0.00023997112275272366
+Time took: 28.8290, Epoch:  1, Step: 17400, Loss: 2.8574, Average Loss: 2.4943, Learning_Rate: 0.00023935632448288723
+Validation Loss: 2.451433, Time Took: 4.7123
+Time took: 33.6153, Epoch:  1, Step: 17420, Loss: 2.9160, Average Loss: 2.5136, Learning_Rate: 0.0002387418260311183
+Time took: 28.7929, Epoch:  1, Step: 17440, Loss: 2.7012, Average Loss: 2.5261, Learning_Rate: 0.00023812763020405052
+Time took: 28.7800, Epoch:  1, Step: 17460, Loss: 2.6921, Average Loss: 2.5448, Learning_Rate: 0.00023751373980693494
+Time took: 28.8177, Epoch:  1, Step: 17480, Loss: 2.8762, Average Loss: 2.6694, Learning_Rate: 0.000236900157643628
+Time took: 28.7922, Epoch:  1, Step: 17500, Loss: 2.7110, Average Loss: 2.6339, Learning_Rate: 0.00023628688651657832
+Validation Loss: 2.450148, Time Took: 4.7152
+Time took: 33.5784, Epoch:  1, Step: 17520, Loss: 2.4094, Average Loss: 2.5746, Learning_Rate: 0.0002356739292268135
+Time took: 28.8032, Epoch:  1, Step: 17540, Loss: 2.7043, Average Loss: 2.5364, Learning_Rate: 0.00023506128857392824
+Time took: 28.8138, Epoch:  1, Step: 17560, Loss: 2.4761, Average Loss: 2.5745, Learning_Rate: 0.00023444896735607063
+Time took: 28.8154, Epoch:  1, Step: 17580, Loss: 1.9920, Average Loss: 2.4452, Learning_Rate: 0.00023383696836992997
+Time took: 28.8355, Epoch:  1, Step: 17600, Loss: 2.8052, Average Loss: 2.4905, Learning_Rate: 0.00023322529441072393
+Validation Loss: 2.451841, Time Took: 4.7186
+Time took: 33.6150, Epoch:  1, Step: 17620, Loss: 2.8656, Average Loss: 2.7556, Learning_Rate: 0.00023261394827218542
+Time took: 28.8435, Epoch:  1, Step: 17640, Loss: 2.6770, Average Loss: 2.5640, Learning_Rate: 0.00023200293274655028
+Time took: 28.7991, Epoch:  1, Step: 17660, Loss: 2.3273, Average Loss: 2.5324, Learning_Rate: 0.00023139225062454406
+Time took: 28.7810, Epoch:  1, Step: 17680, Loss: 1.3230, Average Loss: 2.4211, Learning_Rate: 0.00023078190469536997
+Time took: 28.7770, Epoch:  1, Step: 17700, Loss: 2.7290, Average Loss: 2.4781, Learning_Rate: 0.00023017189774669533
+Validation Loss: 2.450646, Time Took: 4.7184
+Time took: 33.6459, Epoch:  1, Step: 17720, Loss: 2.7618, Average Loss: 2.4925, Learning_Rate: 0.00022956223256463923
+Time took: 28.7898, Epoch:  1, Step: 17740, Loss: 2.4683, Average Loss: 2.3805, Learning_Rate: 0.00022895291193376015
+Time took: 28.8104, Epoch:  1, Step: 17760, Loss: 1.8833, Average Loss: 2.5287, Learning_Rate: 0.00022834393863704238
+Time took: 28.8186, Epoch:  1, Step: 17780, Loss: 2.8779, Average Loss: 2.5297, Learning_Rate: 0.00022773531545588414
+Time took: 28.8642, Epoch:  1, Step: 17800, Loss: 2.9863, Average Loss: 2.6841, Learning_Rate: 0.0002271270451700846
+Validation Loss: 2.452244, Time Took: 4.7200
+Time took: 33.6456, Epoch:  1, Step: 17820, Loss: 2.9829, Average Loss: 2.5579, Learning_Rate: 0.00022651913055783083
+Time took: 28.7852, Epoch:  1, Step: 17840, Loss: 2.4997, Average Loss: 2.4520, Learning_Rate: 0.0002259115743956857
+Time took: 28.8245, Epoch:  1, Step: 17860, Loss: 2.7386, Average Loss: 2.6452, Learning_Rate: 0.00022530437945857463
+Time took: 28.8074, Epoch:  1, Step: 17880, Loss: 2.9185, Average Loss: 2.5502, Learning_Rate: 0.0002246975485197735
+Time took: 28.7857, Epoch:  1, Step: 17900, Loss: 2.6204, Average Loss: 2.4627, Learning_Rate: 0.00022409108435089556
+Validation Loss: 2.446585, Time Took: 4.7156
+Time took: 33.7705, Epoch:  1, Step: 17920, Loss: 0.1612, Average Loss: 2.3805, Learning_Rate: 0.0002234849897218787
+Time took: 28.8044, Epoch:  1, Step: 17940, Loss: 1.8532, Average Loss: 2.5260, Learning_Rate: 0.00022287926740097337
+Time took: 28.8347, Epoch:  1, Step: 17960, Loss: 2.9118, Average Loss: 2.6747, Learning_Rate: 0.00022227392015472918
+Time took: 28.8017, Epoch:  1, Step: 17980, Loss: 2.7714, Average Loss: 2.6099, Learning_Rate: 0.00022166895074798298
+Time took: 28.8528, Epoch:  1, Step: 18000, Loss: 1.9317, Average Loss: 2.3278, Learning_Rate: 0.0002210643619438454
+Validation Loss: 2.451557, Time Took: 4.7158
+Time took: 33.6181, Epoch:  1, Step: 18020, Loss: 2.6404, Average Loss: 2.2375, Learning_Rate: 0.00022046015650368928
+Time took: 28.8243, Epoch:  1, Step: 18040, Loss: 2.9189, Average Loss: 2.4984, Learning_Rate: 0.0002198563371871364
+Time took: 28.7667, Epoch:  1, Step: 18060, Loss: 1.5008, Average Loss: 2.4677, Learning_Rate: 0.00021925290675204456
+Time took: 28.7883, Epoch:  1, Step: 18080, Loss: 2.9584, Average Loss: 2.2139, Learning_Rate: 0.0002186498679544958
+Time took: 28.8036, Epoch:  1, Step: 18100, Loss: 2.1005, Average Loss: 2.5435, Learning_Rate: 0.0002180472235487832
+Validation Loss: 2.442076, Time Took: 4.7145
+Time took: 33.6150, Epoch:  1, Step: 18120, Loss: 1.5454, Average Loss: 2.3854, Learning_Rate: 0.00021744497628739873
+Time took: 28.7742, Epoch:  1, Step: 18140, Loss: 2.9152, Average Loss: 2.2411, Learning_Rate: 0.0002168431289210203
+Time took: 28.8154, Epoch:  1, Step: 18160, Loss: 1.5246, Average Loss: 2.3333, Learning_Rate: 0.00021624168419849925
+Time took: 28.7779, Epoch:  1, Step: 18180, Loss: 1.7338, Average Loss: 2.4938, Learning_Rate: 0.0002156406448668482
+Time took: 28.7900, Epoch:  1, Step: 18200, Loss: 1.9564, Average Loss: 2.0549, Learning_Rate: 0.00021504001367122797
+Validation Loss: 2.447924, Time Took: 4.7127
+Time took: 33.5959, Epoch:  1, Step: 18220, Loss: 2.8864, Average Loss: 2.6827, Learning_Rate: 0.00021443979335493524
+Time took: 28.7744, Epoch:  1, Step: 18240, Loss: 2.3629, Average Loss: 2.4753, Learning_Rate: 0.00021383998665939048
+Time took: 28.7746, Epoch:  1, Step: 18260, Loss: 2.3747, Average Loss: 2.5887, Learning_Rate: 0.00021324059632412442
+Time took: 28.8346, Epoch:  1, Step: 18280, Loss: 2.3592, Average Loss: 2.5854, Learning_Rate: 0.00021264162508676657
+Time took: 28.7860, Epoch:  1, Step: 18300, Loss: 2.7013, Average Loss: 2.4435, Learning_Rate: 0.00021204307568303187
+Validation Loss: 2.443048, Time Took: 4.7173
+Time took: 33.6591, Epoch:  1, Step: 18320, Loss: 2.7199, Average Loss: 2.6953, Learning_Rate: 0.00021144495084670904
+Time took: 28.7744, Epoch:  1, Step: 18340, Loss: 2.6628, Average Loss: 2.5108, Learning_Rate: 0.0002108472533096474
+Time took: 28.7965, Epoch:  1, Step: 18360, Loss: 2.2762, Average Loss: 2.4733, Learning_Rate: 0.00021024998580174457
+Time took: 28.7998, Epoch:  1, Step: 18380, Loss: 2.8846, Average Loss: 2.5924, Learning_Rate: 0.0002096531510509343
+Time took: 28.7918, Epoch:  1, Step: 18400, Loss: 2.9595, Average Loss: 2.3798, Learning_Rate: 0.00020905675178317358
+Validation Loss: 2.443294, Time Took: 4.7148
+Time took: 33.5787, Epoch:  1, Step: 18420, Loss: 2.7853, Average Loss: 2.3191, Learning_Rate: 0.00020846079072243048
+Time took: 28.7920, Epoch:  1, Step: 18440, Loss: 2.6744, Average Loss: 2.5310, Learning_Rate: 0.00020786527059067175
+Time took: 28.8223, Epoch:  1, Step: 18460, Loss: 2.3080, Average Loss: 2.6395, Learning_Rate: 0.00020727019410785
+Time took: 28.8185, Epoch:  1, Step: 18480, Loss: 2.3177, Average Loss: 2.4438, Learning_Rate: 0.00020667556399189168
+Time took: 28.7788, Epoch:  1, Step: 18500, Loss: 2.7402, Average Loss: 2.5354, Learning_Rate: 0.0002060813829586845
+Validation Loss: 2.435657, Time Took: 4.7157
+Time took: 33.6121, Epoch:  1, Step: 18520, Loss: 1.6199, Average Loss: 2.3508, Learning_Rate: 0.00020548765372206513
+Time took: 28.7659, Epoch:  1, Step: 18540, Loss: 2.7472, Average Loss: 2.5739, Learning_Rate: 0.00020489437899380667
+Time took: 28.8124, Epoch:  1, Step: 18560, Loss: 2.5795, Average Loss: 2.4104, Learning_Rate: 0.0002043015614836061
+Time took: 28.7984, Epoch:  1, Step: 18580, Loss: 2.3282, Average Loss: 2.3930, Learning_Rate: 0.00020370920389907265
+Time took: 28.7957, Epoch:  1, Step: 18600, Loss: 2.8774, Average Loss: 2.6460, Learning_Rate: 0.00020311730894571425
+Validation Loss: 2.434713, Time Took: 4.7144
+Time took: 33.6027, Epoch:  1, Step: 18620, Loss: 2.9916, Average Loss: 2.5485, Learning_Rate: 0.00020252587932692643
+Time took: 28.8385, Epoch:  1, Step: 18640, Loss: 2.2551, Average Loss: 2.5014, Learning_Rate: 0.00020193491774397884
+Time took: 28.7744, Epoch:  1, Step: 18660, Loss: 2.8752, Average Loss: 2.3559, Learning_Rate: 0.00020134442689600382
+Time took: 28.8346, Epoch:  1, Step: 18680, Loss: 2.8110, Average Loss: 2.4264, Learning_Rate: 0.00020075440947998376
+Time took: 28.7855, Epoch:  1, Step: 18700, Loss: 2.7808, Average Loss: 2.5419, Learning_Rate: 0.00020016486819073829
+Validation Loss: 2.434220, Time Took: 4.7134
+Time took: 33.6099, Epoch:  1, Step: 18720, Loss: 2.9134, Average Loss: 2.7124, Learning_Rate: 0.00019957580572091277
+Time took: 28.8018, Epoch:  1, Step: 18740, Loss: 2.3870, Average Loss: 2.4063, Learning_Rate: 0.00019898722476096537
+Time took: 28.8155, Epoch:  1, Step: 18760, Loss: 2.8319, Average Loss: 2.7531, Learning_Rate: 0.00019839912799915528
+Time took: 28.7995, Epoch:  1, Step: 18780, Loss: 2.5159, Average Loss: 2.4475, Learning_Rate: 0.0001978115181215301
+Time took: 28.7895, Epoch:  1, Step: 18800, Loss: 2.6034, Average Loss: 2.5793, Learning_Rate: 0.00019722439781191345
+Validation Loss: 2.422039, Time Took: 4.7213
+Time took: 33.6220, Epoch:  1, Step: 18820, Loss: 1.8529, Average Loss: 2.5860, Learning_Rate: 0.00019663776975189324
+Time took: 28.7834, Epoch:  1, Step: 18840, Loss: 2.6419, Average Loss: 2.2182, Learning_Rate: 0.0001960516366208089
+Time took: 28.7647, Epoch:  1, Step: 18860, Loss: 2.4383, Average Loss: 2.5665, Learning_Rate: 0.00019546600109573926
+Time took: 28.8255, Epoch:  1, Step: 18880, Loss: 1.4957, Average Loss: 2.4532, Learning_Rate: 0.0001948808658514908
+Time took: 28.7954, Epoch:  1, Step: 18900, Loss: 2.7310, Average Loss: 2.5491, Learning_Rate: 0.00019429623356058463
+Validation Loss: 2.421072, Time Took: 4.7142
+Time took: 33.6278, Epoch:  1, Step: 18920, Loss: 2.3748, Average Loss: 2.6133, Learning_Rate: 0.00019371210689324487
+Time took: 28.7786, Epoch:  1, Step: 18940, Loss: 2.8542, Average Loss: 2.5194, Learning_Rate: 0.00019312848851738611
+Time took: 28.8033, Epoch:  1, Step: 18960, Loss: 2.7834, Average Loss: 2.5823, Learning_Rate: 0.00019254538109860167
+Time took: 28.7682, Epoch:  1, Step: 18980, Loss: 3.0795, Average Loss: 2.4954, Learning_Rate: 0.00019196278730015107
+Time took: 28.8028, Epoch:  1, Step: 19000, Loss: 2.4310, Average Loss: 2.5638, Learning_Rate: 0.00019138070978294767
+Validation Loss: 2.422796, Time Took: 4.7132
+Time took: 33.6257, Epoch:  1, Step: 19020, Loss: 2.7255, Average Loss: 2.5861, Learning_Rate: 0.00019079915120554723
+Time took: 28.7855, Epoch:  1, Step: 19040, Loss: 1.9944, Average Loss: 2.3854, Learning_Rate: 0.00019021811422413493
+Time took: 28.8282, Epoch:  1, Step: 19060, Loss: 3.0502, Average Loss: 2.4455, Learning_Rate: 0.00018963760149251377
+Time took: 28.7873, Epoch:  1, Step: 19080, Loss: 2.4864, Average Loss: 2.4212, Learning_Rate: 0.00018905761566209253
+Time took: 28.8194, Epoch:  1, Step: 19100, Loss: 2.1422, Average Loss: 2.3910, Learning_Rate: 0.0001884781593818731
+Validation Loss: 2.410584, Time Took: 4.7123
+Time took: 33.5997, Epoch:  1, Step: 19120, Loss: 2.7483, Average Loss: 2.6716, Learning_Rate: 0.00018789923529843896
+Time took: 28.7990, Epoch:  1, Step: 19140, Loss: 2.8370, Average Loss: 2.5962, Learning_Rate: 0.0001873208460559427
+Time took: 28.8222, Epoch:  1, Step: 19160, Loss: 2.3277, Average Loss: 2.5818, Learning_Rate: 0.0001867429942960943
+Time took: 28.8094, Epoch:  1, Step: 19180, Loss: 2.0853, Average Loss: 2.2881, Learning_Rate: 0.00018616568265814867
+Time took: 28.7949, Epoch:  1, Step: 19200, Loss: 2.1943, Average Loss: 2.4093, Learning_Rate: 0.0001855889137788938
+Validation Loss: 2.411849, Time Took: 4.7229
+Time took: 33.6310, Epoch:  1, Step: 19220, Loss: 2.3778, Average Loss: 2.4540, Learning_Rate: 0.0001850126902926389
+Time took: 28.8029, Epoch:  1, Step: 19240, Loss: 2.5612, Average Loss: 2.4904, Learning_Rate: 0.00018443701483120204
+Time took: 28.8117, Epoch:  1, Step: 19260, Loss: 2.4449, Average Loss: 2.5927, Learning_Rate: 0.0001838618900238983
+Time took: 28.7901, Epoch:  1, Step: 19280, Loss: 2.6884, Average Loss: 2.5718, Learning_Rate: 0.0001832873184975275
+Time took: 28.7882, Epoch:  1, Step: 19300, Loss: 2.7560, Average Loss: 2.3906, Learning_Rate: 0.00018271330287636278
+Validation Loss: 2.403311, Time Took: 4.7169
+Time took: 33.6074, Epoch:  1, Step: 19320, Loss: 2.2710, Average Loss: 2.3888, Learning_Rate: 0.00018213984578213833
+Time took: 28.7756, Epoch:  1, Step: 19340, Loss: 2.4456, Average Loss: 2.5139, Learning_Rate: 0.0001815669498340366
+Time took: 28.7930, Epoch:  1, Step: 19360, Loss: 2.0727, Average Loss: 2.4909, Learning_Rate: 0.0001809946176486782
+Time took: 28.8161, Epoch:  1, Step: 19380, Loss: 2.0852, Average Loss: 2.4636, Learning_Rate: 0.0001804228518401079
+Time took: 28.7741, Epoch:  1, Step: 19400, Loss: 2.2607, Average Loss: 2.3458, Learning_Rate: 0.00017985165501978388
+Validation Loss: 2.405680, Time Took: 4.7146
+Time took: 33.5941, Epoch:  1, Step: 19420, Loss: 2.6107, Average Loss: 2.5457, Learning_Rate: 0.00017928102979656611
+Time took: 28.7801, Epoch:  1, Step: 19440, Loss: 2.4601, Average Loss: 2.5326, Learning_Rate: 0.000178710978776703
+Time took: 28.7639, Epoch:  1, Step: 19460, Loss: 2.5486, Average Loss: 2.3042, Learning_Rate: 0.00017814150456382091
+Time took: 28.7748, Epoch:  1, Step: 19480, Loss: 2.1318, Average Loss: 2.4876, Learning_Rate: 0.00017757260975891155
+Time took: 28.8396, Epoch:  1, Step: 19500, Loss: 2.8187, Average Loss: 2.4179, Learning_Rate: 0.00017700429696032032
+Validation Loss: 2.406008, Time Took: 4.7168
+Time took: 33.6393, Epoch:  1, Step: 19520, Loss: 2.6821, Average Loss: 2.3769, Learning_Rate: 0.00017643656876373446
+Time took: 28.7798, Epoch:  1, Step: 19540, Loss: 2.8423, Average Loss: 2.7044, Learning_Rate: 0.00017586942776217087
+Time took: 28.8331, Epoch:  1, Step: 19560, Loss: 2.5781, Average Loss: 2.4267, Learning_Rate: 0.00017530287654596478
+Time took: 28.8051, Epoch:  1, Step: 19580, Loss: 2.2553, Average Loss: 2.3842, Learning_Rate: 0.00017473691770275755
+Time took: 28.8400, Epoch:  1, Step: 19600, Loss: 2.2748, Average Loss: 2.4887, Learning_Rate: 0.000174171553817485
+Validation Loss: 2.393251, Time Took: 4.7167
+Time took: 33.6454, Epoch:  1, Step: 19620, Loss: 2.6653, Average Loss: 2.5766, Learning_Rate: 0.0001736067874723655
+Time took: 28.8198, Epoch:  1, Step: 19640, Loss: 2.3728, Average Loss: 2.3017, Learning_Rate: 0.0001730426212468883
+Time took: 28.7879, Epoch:  1, Step: 19660, Loss: 2.3726, Average Loss: 2.6061, Learning_Rate: 0.00017247905771780185
+Time took: 28.8319, Epoch:  1, Step: 19680, Loss: 2.1518, Average Loss: 2.5247, Learning_Rate: 0.00017191609945910123
+Time took: 28.8059, Epoch:  1, Step: 19700, Loss: 2.9690, Average Loss: 2.2656, Learning_Rate: 0.00017135374904201793
+Validation Loss: 2.402606, Time Took: 4.7155
+Time took: 33.6082, Epoch:  1, Step: 19720, Loss: 2.2068, Average Loss: 2.0477, Learning_Rate: 0.00017079200903500678
+Time took: 28.8069, Epoch:  1, Step: 19740, Loss: 2.5080, Average Loss: 2.6204, Learning_Rate: 0.0001702308820037342
+Time took: 28.7976, Epoch:  1, Step: 19760, Loss: 2.6628, Average Loss: 2.5820, Learning_Rate: 0.000169670370511068
+Time took: 28.8384, Epoch:  1, Step: 19780, Loss: 1.5554, Average Loss: 2.2121, Learning_Rate: 0.0001691104771170635
+Time took: 28.7564, Epoch:  1, Step: 19800, Loss: 2.1047, Average Loss: 2.4070, Learning_Rate: 0.00016855120437895364
+Validation Loss: 2.406041, Time Took: 4.7164
+Time took: 33.6178, Epoch:  1, Step: 19820, Loss: 2.9095, Average Loss: 2.4737, Learning_Rate: 0.0001679925548511363
+Time took: 28.7998, Epoch:  1, Step: 19840, Loss: 2.7940, Average Loss: 2.5626, Learning_Rate: 0.00016743453108516315
+Time took: 28.8199, Epoch:  1, Step: 19860, Loss: 1.6337, Average Loss: 2.4002, Learning_Rate: 0.0001668771356297275
+Time took: 28.7786, Epoch:  1, Step: 19880, Loss: 2.8495, Average Loss: 2.3557, Learning_Rate: 0.00016632037103065324
+Time took: 28.8030, Epoch:  1, Step: 19900, Loss: 2.4010, Average Loss: 2.5531, Learning_Rate: 0.00016576423983088269
+Validation Loss: 2.401595, Time Took: 4.7153
+Time took: 33.6461, Epoch:  1, Step: 19920, Loss: 2.3512, Average Loss: 2.5336, Learning_Rate: 0.0001652087445704654
+Time took: 28.7758, Epoch:  1, Step: 19940, Loss: 2.9023, Average Loss: 2.6940, Learning_Rate: 0.00016465388778654617
+Time took: 28.8347, Epoch:  1, Step: 19960, Loss: 2.4213, Average Loss: 2.5817, Learning_Rate: 0.00016409967201335373
+Time took: 28.8127, Epoch:  1, Step: 19980, Loss: 2.1562, Average Loss: 2.3486, Learning_Rate: 0.0001635460997821891
+Time took: 28.8407, Epoch:  1, Step: 20000, Loss: 2.8234, Average Loss: 2.7389, Learning_Rate: 0.00016299317362141412
+Validation Loss: 2.405058, Time Took: 4.7169
+Time took: 33.6242, Epoch:  1, Step: 20020, Loss: 2.6960, Average Loss: 2.6667, Learning_Rate: 0.00016244089605643939
+Time took: 28.8341, Epoch:  1, Step: 20040, Loss: 2.5210, Average Loss: 2.5588, Learning_Rate: 0.0001618892696097137
+Time took: 28.8346, Epoch:  1, Step: 20060, Loss: 2.4636, Average Loss: 2.4658, Learning_Rate: 0.00016133829680071163
+Time took: 28.7850, Epoch:  1, Step: 20080, Loss: 2.1528, Average Loss: 2.3984, Learning_Rate: 0.00016078798014592237
+Time took: 28.7924, Epoch:  1, Step: 20100, Loss: 2.7801, Average Loss: 2.3119, Learning_Rate: 0.00016023832215883842
+Validation Loss: 2.397820, Time Took: 4.7156
+Time took: 33.5718, Epoch:  1, Step: 20120, Loss: 2.7615, Average Loss: 2.2762, Learning_Rate: 0.00015968932534994332
+Time took: 28.8103, Epoch:  1, Step: 20140, Loss: 2.4032, Average Loss: 2.2122, Learning_Rate: 0.0001591409922267017
+Time took: 28.8056, Epoch:  1, Step: 20160, Loss: 2.5630, Average Loss: 2.5676, Learning_Rate: 0.00015859332529354628
+Time took: 28.8413, Epoch:  1, Step: 20180, Loss: 2.8916, Average Loss: 2.5690, Learning_Rate: 0.00015804632705186694
+Time took: 28.7978, Epoch:  1, Step: 20200, Loss: 2.6902, Average Loss: 2.6646, Learning_Rate: 0.00015750000000000006
+Validation Loss: 2.406122, Time Took: 4.7143
+Time took: 33.6950, Epoch:  1, Step: 20220, Loss: 2.1228, Average Loss: 2.5025, Learning_Rate: 0.00015695434663321568
+Time took: 28.7681, Epoch:  1, Step: 20240, Loss: 2.6968, Average Loss: 2.4270, Learning_Rate: 0.00015640936944370727
+Time took: 28.8348, Epoch:  1, Step: 20260, Loss: 2.4735, Average Loss: 2.4956, Learning_Rate: 0.0001558650709205803
+Time took: 28.8419, Epoch:  1, Step: 20280, Loss: 2.6314, Average Loss: 2.6250, Learning_Rate: 0.0001553214535498398
+Time took: 28.8293, Epoch:  1, Step: 20300, Loss: 2.2394, Average Loss: 2.5883, Learning_Rate: 0.00015477851981438018
+Validation Loss: 2.402046, Time Took: 4.7158
+Time took: 33.6038, Epoch:  1, Step: 20320, Loss: 2.6385, Average Loss: 2.4559, Learning_Rate: 0.00015423627219397345
+Time took: 28.8417, Epoch:  1, Step: 20340, Loss: 2.7597, Average Loss: 2.5895, Learning_Rate: 0.00015369471316525773
+Time took: 28.7993, Epoch:  1, Step: 20360, Loss: 2.4926, Average Loss: 2.2543, Learning_Rate: 0.00015315384520172613
+Time took: 28.7792, Epoch:  1, Step: 20380, Loss: 2.6112, Average Loss: 2.4536, Learning_Rate: 0.00015261367077371555
+Time took: 28.8132, Epoch:  1, Step: 20400, Loss: 2.0968, Average Loss: 2.4819, Learning_Rate: 0.00015207419234839509
+Validation Loss: 2.391183, Time Took: 4.7154
+Time took: 33.6184, Epoch:  1, Step: 20420, Loss: 2.2013, Average Loss: 2.5389, Learning_Rate: 0.0001515354123897551
+Time took: 28.7764, Epoch:  1, Step: 20440, Loss: 2.7954, Average Loss: 2.4377, Learning_Rate: 0.00015099733335859585
+Time took: 28.8488, Epoch:  1, Step: 20460, Loss: 1.9616, Average Loss: 2.3597, Learning_Rate: 0.00015045995771251566
+Time took: 28.7698, Epoch:  1, Step: 20480, Loss: 1.4579, Average Loss: 2.3082, Learning_Rate: 0.00014992328790590107
+Time took: 28.8238, Epoch:  1, Step: 20500, Loss: 2.7153, Average Loss: 2.2893, Learning_Rate: 0.00014938732638991443
+Validation Loss: 2.374209, Time Took: 4.7153
+Time took: 33.5885, Epoch:  1, Step: 20520, Loss: 2.6150, Average Loss: 2.3576, Learning_Rate: 0.00014885207561248268
+Time took: 28.8276, Epoch:  1, Step: 20540, Loss: 2.9181, Average Loss: 2.5717, Learning_Rate: 0.00014831753801828742
+Time took: 28.7771, Epoch:  1, Step: 20560, Loss: 2.9076, Average Loss: 2.5955, Learning_Rate: 0.000147783716048752
+Time took: 28.8372, Epoch:  1, Step: 20580, Loss: 2.6782, Average Loss: 2.3996, Learning_Rate: 0.0001472506121420317
+Time took: 28.8210, Epoch:  1, Step: 20600, Loss: 2.7119, Average Loss: 2.6585, Learning_Rate: 0.00014671822873300248
+Validation Loss: 2.375923, Time Took: 4.7184
+Time took: 33.6909, Epoch:  1, Step: 20620, Loss: 2.2302, Average Loss: 2.5243, Learning_Rate: 0.00014618656825324876
+Time took: 28.7856, Epoch:  1, Step: 20640, Loss: 2.0038, Average Loss: 2.1089, Learning_Rate: 0.00014565563313105362
+Time took: 28.8367, Epoch:  1, Step: 20660, Loss: 2.3378, Average Loss: 2.2598, Learning_Rate: 0.00014512542579138703
+Time took: 28.7879, Epoch:  1, Step: 20680, Loss: 3.0187, Average Loss: 2.4770, Learning_Rate: 0.00014459594865589483
+Time took: 28.8446, Epoch:  1, Step: 20700, Loss: 2.8808, Average Loss: 2.4747, Learning_Rate: 0.00014406720414288817
+Validation Loss: 2.378612, Time Took: 4.7193
+Time took: 33.6088, Epoch:  1, Step: 20720, Loss: 2.2263, Average Loss: 2.3317, Learning_Rate: 0.0001435391946673314
+Time took: 28.8524, Epoch:  1, Step: 20740, Loss: 2.8884, Average Loss: 2.2825, Learning_Rate: 0.00014301192264083216
+Time took: 28.8061, Epoch:  1, Step: 20760, Loss: 2.4964, Average Loss: 2.4517, Learning_Rate: 0.00014248539047162975
+Time took: 28.7945, Epoch:  1, Step: 20780, Loss: 2.0863, Average Loss: 2.4562, Learning_Rate: 0.0001419596005645843
+Time took: 28.8225, Epoch:  1, Step: 20800, Loss: 2.5982, Average Loss: 2.3174, Learning_Rate: 0.00014143455532116572
+Validation Loss: 2.375328, Time Took: 4.7225
+Time took: 33.6417, Epoch:  1, Step: 20820, Loss: 2.5241, Average Loss: 2.3380, Learning_Rate: 0.0001409102571394429
+Time took: 28.7996, Epoch:  1, Step: 20840, Loss: 1.9182, Average Loss: 2.2510, Learning_Rate: 0.00014038670841407243
+Time took: 28.7742, Epoch:  1, Step: 20860, Loss: 2.1434, Average Loss: 2.4552, Learning_Rate: 0.00013986391153628802
+Time took: 28.8557, Epoch:  1, Step: 20880, Loss: 2.5657, Average Loss: 2.5283, Learning_Rate: 0.0001393418688938894
+Time took: 29.4852, Epoch:  1, Step: 20900, Loss: 1.2092, Average Loss: 2.3303, Learning_Rate: 0.00013882058287123148
+Validation Loss: 2.374516, Time Took: 4.7834
+Time took: 34.0967, Epoch:  1, Step: 20920, Loss: 2.4478, Average Loss: 2.5833, Learning_Rate: 0.00013830005584921325
+Time took: 29.2146, Epoch:  1, Step: 20940, Loss: 1.8046, Average Loss: 2.4117, Learning_Rate: 0.00013778029020526734
+Time took: 29.1951, Epoch:  1, Step: 20960, Loss: 1.9877, Average Loss: 2.4081, Learning_Rate: 0.00013726128831334841
+Time took: 29.2098, Epoch:  1, Step: 20980, Loss: 1.6513, Average Loss: 2.4172, Learning_Rate: 0.0001367430525439236
+Time took: 29.1937, Epoch:  1, Step: 21000, Loss: 1.5742, Average Loss: 2.4203, Learning_Rate: 0.00013622558526396
+Validation Loss: 2.380369, Time Took: 4.7655
+Time took: 34.0611, Epoch:  1, Step: 21020, Loss: 1.8506, Average Loss: 2.5572, Learning_Rate: 0.0001357088888369152
+Time took: 29.2192, Epoch:  1, Step: 21040, Loss: 2.0509, Average Loss: 2.2883, Learning_Rate: 0.00013519296562272633
+Time took: 29.2127, Epoch:  1, Step: 21060, Loss: 2.8998, Average Loss: 2.4308, Learning_Rate: 0.0001346778179777983
+Time took: 29.2164, Epoch:  1, Step: 21080, Loss: 2.3807, Average Loss: 2.5732, Learning_Rate: 0.0001341634482549941
+Time took: 29.2352, Epoch:  1, Step: 21100, Loss: 2.1908, Average Loss: 2.5582, Learning_Rate: 0.0001336498588036237
+Validation Loss: 2.374026, Time Took: 4.7628
+Time took: 34.2264, Epoch:  1, Step: 21120, Loss: 1.6782, Average Loss: 2.6375, Learning_Rate: 0.00013313705196943315
+Time took: 29.1961, Epoch:  1, Step: 21140, Loss: 2.4881, Average Loss: 2.2964, Learning_Rate: 0.00013262503009459412
+Time took: 29.1920, Epoch:  1, Step: 21160, Loss: 2.5748, Average Loss: 2.4177, Learning_Rate: 0.00013211379551769303
+Time took: 29.2166, Epoch:  1, Step: 21180, Loss: 1.8298, Average Loss: 2.3402, Learning_Rate: 0.00013160335057372044
+Time took: 29.1855, Epoch:  1, Step: 21200, Loss: 2.5384, Average Loss: 2.1932, Learning_Rate: 0.00013109369759406038
+Validation Loss: 2.371503, Time Took: 4.7675
+Time took: 34.1009, Epoch:  1, Step: 21220, Loss: 2.6264, Average Loss: 2.5416, Learning_Rate: 0.00013058483890647968
+Time took: 29.1907, Epoch:  1, Step: 21240, Loss: 1.4664, Average Loss: 2.5243, Learning_Rate: 0.00013007677683511738
+Time took: 29.2286, Epoch:  1, Step: 21260, Loss: 2.7089, Average Loss: 2.2816, Learning_Rate: 0.00012956951370047412
+Time took: 29.2111, Epoch:  1, Step: 21280, Loss: 1.8265, Average Loss: 2.1303, Learning_Rate: 0.0001290630518194015
+Time took: 29.2853, Epoch:  1, Step: 21300, Loss: 2.5116, Average Loss: 2.4765, Learning_Rate: 0.00012855739350509126
+Validation Loss: 2.371822, Time Took: 4.7598
+Time took: 33.8751, Epoch:  1, Step: 21320, Loss: 2.7560, Average Loss: 2.4915, Learning_Rate: 0.00012805254106706545
+Time took: 28.8158, Epoch:  1, Step: 21340, Loss: 2.6998, Average Loss: 2.2950, Learning_Rate: 0.00012754849681116497
+Time took: 28.8033, Epoch:  1, Step: 21360, Loss: 2.6881, Average Loss: 2.1348, Learning_Rate: 0.00012704526303953972
+Time took: 28.8079, Epoch:  1, Step: 21380, Loss: 2.7429, Average Loss: 2.3630, Learning_Rate: 0.0001265428420506378
+Time took: 28.7578, Epoch:  1, Step: 21400, Loss: 2.8249, Average Loss: 2.3509, Learning_Rate: 0.00012604123613919465
+Validation Loss: 2.376767, Time Took: 4.7188
+Time took: 33.5998, Epoch:  1, Step: 21420, Loss: 2.9008, Average Loss: 2.5476, Learning_Rate: 0.0001255404475962236
+Time took: 28.8021, Epoch:  1, Step: 21440, Loss: 2.7446, Average Loss: 2.3612, Learning_Rate: 0.00012504047870900447
+Time took: 28.7982, Epoch:  1, Step: 21460, Loss: 1.9239, Average Loss: 2.3157, Learning_Rate: 0.00012454133176107305
+Time took: 28.7558, Epoch:  1, Step: 21480, Loss: 1.5414, Average Loss: 2.2764, Learning_Rate: 0.00012404300903221186
+Time took: 28.8341, Epoch:  1, Step: 21500, Loss: 2.3493, Average Loss: 2.4319, Learning_Rate: 0.00012354551279843818
+Validation Loss: 2.363728, Time Took: 4.7182
+Time took: 33.5911, Epoch:  1, Step: 21520, Loss: 2.5541, Average Loss: 2.2954, Learning_Rate: 0.00012304884533199462
+Time took: 28.7877, Epoch:  1, Step: 21540, Loss: 2.3717, Average Loss: 2.3086, Learning_Rate: 0.0001225530089013387
+Time took: 28.8057, Epoch:  1, Step: 21560, Loss: 2.8711, Average Loss: 2.5498, Learning_Rate: 0.0001220580057711321
+Time took: 28.8235, Epoch:  1, Step: 21580, Loss: 1.8516, Average Loss: 2.4638, Learning_Rate: 0.00012156383820223058
+Time took: 28.8212, Epoch:  1, Step: 21600, Loss: 2.7131, Average Loss: 2.5264, Learning_Rate: 0.0001210705084516736
+Validation Loss: 2.368464, Time Took: 4.7159
+Time took: 33.6124, Epoch:  1, Step: 21620, Loss: 0.7143, Average Loss: 2.4315, Learning_Rate: 0.00012057801877267402
+Time took: 28.7836, Epoch:  1, Step: 21640, Loss: 2.7340, Average Loss: 2.5244, Learning_Rate: 0.00012008637141460773
+Time took: 28.8221, Epoch:  1, Step: 21660, Loss: 0.9780, Average Loss: 2.3218, Learning_Rate: 0.00011959556862300351
+Time took: 28.7698, Epoch:  1, Step: 21680, Loss: 2.7719, Average Loss: 2.5364, Learning_Rate: 0.00011910561263953268
+Time took: 28.7968, Epoch:  1, Step: 21700, Loss: 2.8664, Average Loss: 2.3928, Learning_Rate: 0.0001186165057019989
+Validation Loss: 2.362988, Time Took: 4.7174
+Time took: 33.5927, Epoch:  1, Step: 21720, Loss: 2.5512, Average Loss: 2.5731, Learning_Rate: 0.00011812825004432797
+Time took: 28.8082, Epoch:  1, Step: 21740, Loss: 2.7648, Average Loss: 2.3368, Learning_Rate: 0.00011764084789655724
+Time took: 28.7947, Epoch:  1, Step: 21760, Loss: 2.3342, Average Loss: 2.1876, Learning_Rate: 0.00011715430148482641
+Time took: 28.7883, Epoch:  1, Step: 21780, Loss: 1.6867, Average Loss: 2.4471, Learning_Rate: 0.00011666861303136637
+Time took: 28.7920, Epoch:  1, Step: 21800, Loss: 1.9019, Average Loss: 2.2913, Learning_Rate: 0.00011618378475448914
+Validation Loss: 2.363251, Time Took: 4.7163
+Time took: 33.5870, Epoch:  1, Step: 21820, Loss: 2.6222, Average Loss: 2.3670, Learning_Rate: 0.0001156998188685787
+Time took: 28.7867, Epoch:  1, Step: 21840, Loss: 2.8834, Average Loss: 2.1624, Learning_Rate: 0.00011521671758407947
+Time took: 28.7913, Epoch:  1, Step: 21860, Loss: 2.5971, Average Loss: 2.3041, Learning_Rate: 0.00011473448310748727
+Time took: 28.7843, Epoch:  1, Step: 21880, Loss: 2.3666, Average Loss: 2.4657, Learning_Rate: 0.00011425311764133913
+Time took: 28.8024, Epoch:  1, Step: 21900, Loss: 2.2171, Average Loss: 2.3424, Learning_Rate: 0.00011377262338420247
+Validation Loss: 2.364192, Time Took: 4.7183
+Time took: 33.6074, Epoch:  1, Step: 21920, Loss: 2.7419, Average Loss: 2.3423, Learning_Rate: 0.0001132930025306659
+Time took: 28.7618, Epoch:  1, Step: 21940, Loss: 2.7934, Average Loss: 2.6445, Learning_Rate: 0.0001128142572713289
+Time took: 28.7561, Epoch:  1, Step: 21960, Loss: 2.8502, Average Loss: 2.3181, Learning_Rate: 0.0001123363897927916
+Time took: 28.7884, Epoch:  1, Step: 21980, Loss: 2.6686, Average Loss: 2.4835, Learning_Rate: 0.00011185940227764541
+Time took: 28.7819, Epoch:  1, Step: 22000, Loss: 2.3602, Average Loss: 2.3573, Learning_Rate: 0.00011138329690446213
+Validation Loss: 2.354842, Time Took: 4.7170
+Time took: 33.5934, Epoch:  1, Step: 22020, Loss: 1.0924, Average Loss: 2.2795, Learning_Rate: 0.0001109080758477848
+Time took: 28.8081, Epoch:  1, Step: 22040, Loss: 2.6612, Average Loss: 2.2582, Learning_Rate: 0.00011043374127811736
+Time took: 28.7853, Epoch:  1, Step: 22060, Loss: 2.6341, Average Loss: 2.5513, Learning_Rate: 0.0001099602953619149
+Time took: 28.7462, Epoch:  1, Step: 22080, Loss: 1.7542, Average Loss: 2.5118, Learning_Rate: 0.00010948774026157372
+Time took: 28.7805, Epoch:  1, Step: 22100, Loss: 1.9942, Average Loss: 2.1997, Learning_Rate: 0.00010901607813542139
+Validation Loss: 2.355631, Time Took: 4.7164
+Time took: 33.5797, Epoch:  1, Step: 22120, Loss: 3.1232, Average Loss: 2.4784, Learning_Rate: 0.00010854531113770705
+Time took: 28.8106, Epoch:  1, Step: 22140, Loss: 2.9403, Average Loss: 2.5455, Learning_Rate: 0.00010807544141859136
+Time took: 28.7634, Epoch:  1, Step: 22160, Loss: 2.7295, Average Loss: 2.5923, Learning_Rate: 0.00010760647112413691
+Time took: 28.8210, Epoch:  1, Step: 22180, Loss: 2.7046, Average Loss: 2.1958, Learning_Rate: 0.00010713840239629795
+Time took: 28.7971, Epoch:  1, Step: 22200, Loss: 2.7585, Average Loss: 2.4409, Learning_Rate: 0.00010667123737291154
+Validation Loss: 2.357555, Time Took: 4.7155
+Time took: 33.5929, Epoch:  1, Step: 22220, Loss: 2.0099, Average Loss: 2.5188, Learning_Rate: 0.00010620497818768679
+Time took: 28.7934, Epoch:  1, Step: 22240, Loss: 2.7927, Average Loss: 2.5030, Learning_Rate: 0.00010573962697019546
+Time took: 28.8208, Epoch:  1, Step: 22260, Loss: 2.6929, Average Loss: 2.2612, Learning_Rate: 0.00010527518584586276
+Time took: 28.7697, Epoch:  1, Step: 22280, Loss: 2.0770, Average Loss: 2.5652, Learning_Rate: 0.00010481165693595658
+Time took: 28.8082, Epoch:  1, Step: 22300, Loss: 2.7716, Average Loss: 2.6735, Learning_Rate: 0.00010434904235757875
+Validation Loss: 2.358535, Time Took: 4.7166
+Time took: 33.6022, Epoch:  1, Step: 22320, Loss: 2.7252, Average Loss: 2.4181, Learning_Rate: 0.00010388734422365517
+Time took: 28.7729, Epoch:  1, Step: 22340, Loss: 2.1861, Average Loss: 2.3946, Learning_Rate: 0.00010342656464292559
+Time took: 28.7703, Epoch:  1, Step: 22360, Loss: 2.6668, Average Loss: 2.1995, Learning_Rate: 0.00010296670571993471
+Time took: 28.8219, Epoch:  1, Step: 22380, Loss: 2.6201, Average Loss: 2.4719, Learning_Rate: 0.00010250776955502216
+Time took: 28.7886, Epoch:  1, Step: 22400, Loss: 2.7228, Average Loss: 2.2315, Learning_Rate: 0.00010204975824431301
+Validation Loss: 2.360590, Time Took: 4.7197
+Time took: 33.6121, Epoch:  1, Step: 22420, Loss: 2.3237, Average Loss: 2.3480, Learning_Rate: 0.00010159267387970818
+Time took: 28.7880, Epoch:  1, Step: 22440, Loss: 2.6630, Average Loss: 2.3079, Learning_Rate: 0.00010113651854887494
+Time took: 28.7958, Epoch:  1, Step: 22460, Loss: 2.7883, Average Loss: 2.4563, Learning_Rate: 0.00010068129433523726
+Time took: 28.7955, Epoch:  1, Step: 22480, Loss: 2.8083, Average Loss: 2.3423, Learning_Rate: 0.00010022700331796643
+Time took: 28.7832, Epoch:  1, Step: 22500, Loss: 2.3027, Average Loss: 2.4399, Learning_Rate: 9.977364757197149e-05
+Validation Loss: 2.354579, Time Took: 4.7173
+Time took: 33.6008, Epoch:  1, Step: 22520, Loss: 2.4812, Average Loss: 2.3657, Learning_Rate: 9.932122916788975e-05
+Time took: 28.7787, Epoch:  1, Step: 22540, Loss: 2.8045, Average Loss: 2.4494, Learning_Rate: 9.886975017207732e-05
+Time took: 28.8301, Epoch:  1, Step: 22560, Loss: 2.7392, Average Loss: 2.3980, Learning_Rate: 9.841921264659987e-05
+Time took: 28.8146, Epoch:  1, Step: 22580, Loss: 2.6575, Average Loss: 2.2863, Learning_Rate: 9.796961864922253e-05
+Time took: 28.7310, Epoch:  1, Step: 22600, Loss: 2.1060, Average Loss: 2.2540, Learning_Rate: 9.752097023340168e-05
+Validation Loss: 2.348078, Time Took: 4.7164
+Time took: 33.5874, Epoch:  1, Step: 22620, Loss: 2.4270, Average Loss: 2.4429, Learning_Rate: 9.707326944827459e-05
+Time took: 28.7821, Epoch:  1, Step: 22640, Loss: 2.2465, Average Loss: 2.3876, Learning_Rate: 9.662651833865008e-05
+Time took: 28.8106, Epoch:  1, Step: 22660, Loss: 2.0082, Average Loss: 2.5647, Learning_Rate: 9.618071894500004e-05
+Time took: 28.7611, Epoch:  1, Step: 22680, Loss: 2.8172, Average Loss: 2.2607, Learning_Rate: 9.573587330344894e-05
+Time took: 28.7897, Epoch:  1, Step: 22700, Loss: 1.1792, Average Loss: 2.1443, Learning_Rate: 9.529198344576572e-05
+Validation Loss: 2.349350, Time Took: 4.7163
+Time took: 33.5883, Epoch:  1, Step: 22720, Loss: 2.8735, Average Loss: 2.4222, Learning_Rate: 9.484905139935332e-05
+Time took: 28.7981, Epoch:  1, Step: 22740, Loss: 2.9023, Average Loss: 2.4808, Learning_Rate: 9.440707918724031e-05
+Time took: 28.8275, Epoch:  1, Step: 22760, Loss: 2.4447, Average Loss: 2.5218, Learning_Rate: 9.396606882807169e-05
+Time took: 28.8347, Epoch:  1, Step: 22780, Loss: 2.6900, Average Loss: 2.4085, Learning_Rate: 9.35260223360986e-05
+Time took: 28.8199, Epoch:  1, Step: 22800, Loss: 2.1265, Average Loss: 2.3701, Learning_Rate: 9.308694172117039e-05
+Validation Loss: 2.351592, Time Took: 4.7202
+Time took: 33.6322, Epoch:  1, Step: 22820, Loss: 2.5059, Average Loss: 2.3492, Learning_Rate: 9.264882898872474e-05
+Time took: 28.7551, Epoch:  1, Step: 22840, Loss: 2.3910, Average Loss: 2.3429, Learning_Rate: 9.221168613977869e-05
+Time took: 28.7998, Epoch:  1, Step: 22860, Loss: 2.4578, Average Loss: 2.5864, Learning_Rate: 9.177551517091952e-05
+Time took: 28.7407, Epoch:  1, Step: 22880, Loss: 2.1455, Average Loss: 2.2295, Learning_Rate: 9.134031807429542e-05
+Time took: 28.8171, Epoch:  1, Step: 22900, Loss: 2.9415, Average Loss: 2.6331, Learning_Rate: 9.090609683760681e-05
+Validation Loss: 2.346192, Time Took: 4.7220
+Time took: 33.6086, Epoch:  1, Step: 22920, Loss: 2.3133, Average Loss: 2.5233, Learning_Rate: 9.047285344409676e-05
+Time took: 28.7923, Epoch:  1, Step: 22940, Loss: 2.9894, Average Loss: 2.2808, Learning_Rate: 9.004058987254236e-05
+Time took: 28.8382, Epoch:  1, Step: 22960, Loss: 1.4375, Average Loss: 2.5622, Learning_Rate: 8.960930809724545e-05
+Time took: 28.7898, Epoch:  1, Step: 22980, Loss: 2.9199, Average Loss: 2.0906, Learning_Rate: 8.917901008802359e-05
+Time took: 28.7923, Epoch:  1, Step: 23000, Loss: 2.3480, Average Loss: 2.3976, Learning_Rate: 8.87496978102013e-05
+Validation Loss: 2.346298, Time Took: 4.7162
+Time took: 33.6040, Epoch:  1, Step: 23020, Loss: 2.5234, Average Loss: 2.5144, Learning_Rate: 8.832137322460054e-05
+Time took: 28.8173, Epoch:  1, Step: 23040, Loss: 1.5459, Average Loss: 2.3713, Learning_Rate: 8.789403828753267e-05
+Time took: 28.7957, Epoch:  1, Step: 23060, Loss: 2.5759, Average Loss: 2.3515, Learning_Rate: 8.746769495078864e-05
+Time took: 28.8012, Epoch:  1, Step: 23080, Loss: 0.9834, Average Loss: 2.2300, Learning_Rate: 8.704234516163029e-05
+Time took: 28.7622, Epoch:  1, Step: 23100, Loss: 2.4434, Average Loss: 2.2635, Learning_Rate: 8.661799086278195e-05
+Validation Loss: 2.343648, Time Took: 4.7191
+Time took: 33.6362, Epoch:  1, Step: 23120, Loss: 2.5447, Average Loss: 2.4498, Learning_Rate: 8.619463399242085e-05
+Time took: 28.7782, Epoch:  1, Step: 23140, Loss: 2.8405, Average Loss: 2.5500, Learning_Rate: 8.577227648416864e-05
+Time took: 28.8416, Epoch:  1, Step: 23160, Loss: 1.5527, Average Loss: 2.4484, Learning_Rate: 8.535092026708296e-05
+Time took: 28.7774, Epoch:  1, Step: 23180, Loss: 2.6076, Average Loss: 2.5055, Learning_Rate: 8.493056726564758e-05
+Time took: 28.7973, Epoch:  1, Step: 23200, Loss: 2.4270, Average Loss: 2.4129, Learning_Rate: 8.451121939976457e-05
+Validation Loss: 2.342742, Time Took: 4.7186
+Time took: 33.6333, Epoch:  1, Step: 23220, Loss: 2.7278, Average Loss: 2.4297, Learning_Rate: 8.40928785847452e-05
+Time took: 28.8104, Epoch:  1, Step: 23240, Loss: 2.4582, Average Loss: 2.1806, Learning_Rate: 8.367554673130103e-05
+Time took: 28.8328, Epoch:  1, Step: 23260, Loss: 2.5263, Average Loss: 2.4157, Learning_Rate: 8.325922574553542e-05
+Time took: 28.7916, Epoch:  1, Step: 23280, Loss: 1.8735, Average Loss: 2.3656, Learning_Rate: 8.28439175289348e-05
+Time took: 28.7714, Epoch:  1, Step: 23300, Loss: 2.4688, Average Loss: 2.4844, Learning_Rate: 8.242962397835975e-05
+Validation Loss: 2.336180, Time Took: 4.7221
+Time took: 33.6403, Epoch:  1, Step: 23320, Loss: 2.6399, Average Loss: 2.2551, Learning_Rate: 8.201634698603666e-05
+Time took: 28.7701, Epoch:  1, Step: 23340, Loss: 2.8390, Average Loss: 2.4847, Learning_Rate: 8.160408843954898e-05
+Time took: 28.8135, Epoch:  1, Step: 23360, Loss: 2.1210, Average Loss: 2.3376, Learning_Rate: 8.11928502218282e-05
+Time took: 28.7868, Epoch:  1, Step: 23380, Loss: 2.5673, Average Loss: 2.4010, Learning_Rate: 8.078263421114608e-05
+Time took: 28.7786, Epoch:  1, Step: 23400, Loss: 1.4728, Average Loss: 2.3761, Learning_Rate: 8.037344228110535e-05
+Validation Loss: 2.333965, Time Took: 4.7196
+Time took: 33.5975, Epoch:  1, Step: 23420, Loss: 2.3879, Average Loss: 2.4509, Learning_Rate: 7.996527630063137e-05
+Time took: 28.8196, Epoch:  1, Step: 23440, Loss: 2.3129, Average Loss: 2.3852, Learning_Rate: 7.95581381339638e-05
+Time took: 28.7919, Epoch:  1, Step: 23460, Loss: 2.5733, Average Loss: 2.2849, Learning_Rate: 7.915202964064754e-05
+Time took: 28.7828, Epoch:  1, Step: 23480, Loss: 1.9964, Average Loss: 2.4582, Learning_Rate: 7.874695267552509e-05
+Time took: 28.7824, Epoch:  1, Step: 23500, Loss: 2.3995, Average Loss: 2.5370, Learning_Rate: 7.834290908872735e-05
+Validation Loss: 2.336400, Time Took: 4.7162
+Time took: 33.5838, Epoch:  1, Step: 23520, Loss: 2.6511, Average Loss: 2.4328, Learning_Rate: 7.79399007256652e-05
+Time took: 28.9135, Epoch:  1, Step: 23540, Loss: 1.8666, Average Loss: 2.4104, Learning_Rate: 7.753792942702181e-05
+Time took: 29.2944, Epoch:  1, Step: 23560, Loss: 2.3607, Average Loss: 2.3149, Learning_Rate: 7.713699702874319e-05
+Time took: 29.1686, Epoch:  1, Step: 23580, Loss: 1.3548, Average Loss: 2.3015, Learning_Rate: 7.673710536203047e-05
+Time took: 29.4478, Epoch:  1, Step: 23600, Loss: 2.7370, Average Loss: 2.4012, Learning_Rate: 7.633825625333176e-05
+Validation Loss: 2.336539, Time Took: 4.8156
+Time took: 34.2305, Epoch:  1, Step: 23620, Loss: 2.8225, Average Loss: 2.6378, Learning_Rate: 7.59404515243328e-05
+Time took: 29.3127, Epoch:  1, Step: 23640, Loss: 2.5144, Average Loss: 2.3863, Learning_Rate: 7.554369299194976e-05
+Time took: 29.2707, Epoch:  1, Step: 23660, Loss: 2.7202, Average Loss: 2.1855, Learning_Rate: 7.514798246832031e-05
+Time took: 29.2793, Epoch:  1, Step: 23680, Loss: 2.7276, Average Loss: 2.1853, Learning_Rate: 7.47533217607954e-05
+Time took: 29.3725, Epoch:  1, Step: 23700, Loss: 2.8221, Average Loss: 2.2676, Learning_Rate: 7.435971267193123e-05
+Validation Loss: 2.335048, Time Took: 4.7679
+Time took: 34.0950, Epoch:  1, Step: 23720, Loss: 2.5320, Average Loss: 2.3706, Learning_Rate: 7.39671569994808e-05
+Time took: 29.2380, Epoch:  1, Step: 23740, Loss: 1.9006, Average Loss: 2.3382, Learning_Rate: 7.357565653638584e-05
+Time took: 29.2558, Epoch:  1, Step: 23760, Loss: 2.4954, Average Loss: 2.3599, Learning_Rate: 7.31852130707685e-05
+Time took: 29.2451, Epoch:  1, Step: 23780, Loss: 2.7988, Average Loss: 2.3171, Learning_Rate: 7.279582838592328e-05
+Time took: 29.2763, Epoch:  1, Step: 23800, Loss: 2.5907, Average Loss: 2.3266, Learning_Rate: 7.24075042603089e-05
+Validation Loss: 2.338680, Time Took: 4.7643
+Time took: 34.0873, Epoch:  1, Step: 23820, Loss: 1.5952, Average Loss: 2.3653, Learning_Rate: 7.202024246754002e-05
+Time took: 29.2903, Epoch:  1, Step: 23840, Loss: 1.5707, Average Loss: 2.2703, Learning_Rate: 7.16340447763794e-05
+Time took: 29.2650, Epoch:  1, Step: 23860, Loss: 2.2673, Average Loss: 2.3548, Learning_Rate: 7.124891295072933e-05
+Time took: 29.2606, Epoch:  1, Step: 23880, Loss: 2.3295, Average Loss: 2.5389, Learning_Rate: 7.086484874962449e-05
+Time took: 29.3605, Epoch:  1, Step: 23900, Loss: 2.7872, Average Loss: 2.1746, Learning_Rate: 7.048185392722272e-05
+Validation Loss: 2.335098, Time Took: 4.7674
+Time took: 34.1188, Epoch:  1, Step: 23920, Loss: 2.6361, Average Loss: 2.3748, Learning_Rate: 7.009993023279797e-05
+Time took: 29.2190, Epoch:  1, Step: 23940, Loss: 2.7824, Average Loss: 2.5986, Learning_Rate: 6.971907941073211e-05
+Time took: 29.2369, Epoch:  1, Step: 23960, Loss: 2.4780, Average Loss: 2.3866, Learning_Rate: 6.933930320050636e-05
+Time took: 29.2508, Epoch:  1, Step: 23980, Loss: 2.3135, Average Loss: 2.4635, Learning_Rate: 6.896060333669417e-05
+Time took: 29.2261, Epoch:  1, Step: 24000, Loss: 2.1280, Average Loss: 2.3456, Learning_Rate: 6.858298154895284e-05
+Validation Loss: 2.328203, Time Took: 4.7668
+Time took: 34.1176, Epoch:  1, Step: 24020, Loss: 2.3338, Average Loss: 2.3473, Learning_Rate: 6.820643956201552e-05
+Time took: 29.2271, Epoch:  1, Step: 24040, Loss: 1.6801, Average Loss: 2.4548, Learning_Rate: 6.783097909568406e-05
+Time took: 29.2217, Epoch:  1, Step: 24060, Loss: 2.6067, Average Loss: 2.6097, Learning_Rate: 6.745660186481993e-05
+Time took: 29.2246, Epoch:  1, Step: 24080, Loss: 2.1158, Average Loss: 2.3282, Learning_Rate: 6.708330957933753e-05
+Time took: 28.9683, Epoch:  1, Step: 24100, Loss: 2.7175, Average Loss: 2.2150, Learning_Rate: 6.671110394419576e-05
+Validation Loss: 2.328687, Time Took: 4.7186
+Time took: 33.6378, Epoch:  1, Step: 24120, Loss: 1.4502, Average Loss: 2.2076, Learning_Rate: 6.633998665939053e-05
+Time took: 28.7937, Epoch:  1, Step: 24140, Loss: 2.3469, Average Loss: 2.4417, Learning_Rate: 6.59699594199467e-05
+Time took: 28.7726, Epoch:  1, Step: 24160, Loss: 2.3363, Average Loss: 2.4188, Learning_Rate: 6.56010239159106e-05
+Time took: 28.7902, Epoch:  1, Step: 24180, Loss: 2.4974, Average Loss: 2.3051, Learning_Rate: 6.52331818323422e-05
+Time took: 28.7546, Epoch:  1, Step: 24200, Loss: 2.7099, Average Loss: 2.2345, Learning_Rate: 6.486643484930747e-05
+Validation Loss: 2.329378, Time Took: 4.7202
+Time took: 33.6211, Epoch:  1, Step: 24220, Loss: 2.7615, Average Loss: 2.4058, Learning_Rate: 6.450078464187056e-05
+Time took: 28.7861, Epoch:  1, Step: 24240, Loss: 2.4084, Average Loss: 2.3690, Learning_Rate: 6.413623288008637e-05
+Time took: 28.7639, Epoch:  1, Step: 24260, Loss: 2.3545, Average Loss: 2.4675, Learning_Rate: 6.377278122899274e-05
+Time took: 28.8256, Epoch:  1, Step: 24280, Loss: 2.0002, Average Loss: 2.3511, Learning_Rate: 6.341043134860301e-05
+Time took: 28.7704, Epoch:  1, Step: 24300, Loss: 2.4883, Average Loss: 2.4849, Learning_Rate: 6.304918489389797e-05
+Validation Loss: 2.327686, Time Took: 4.7217
+Time took: 33.5821, Epoch:  1, Step: 24320, Loss: 2.8252, Average Loss: 2.4964, Learning_Rate: 6.268904351481931e-05
+Time took: 28.7781, Epoch:  1, Step: 24340, Loss: 2.4082, Average Loss: 2.3456, Learning_Rate: 6.2330008856261e-05
+Time took: 28.8021, Epoch:  1, Step: 24360, Loss: 2.9329, Average Loss: 2.6132, Learning_Rate: 6.19720825580621e-05
+Time took: 28.7788, Epoch:  1, Step: 24380, Loss: 2.1925, Average Loss: 2.4138, Learning_Rate: 6.161526625499991e-05
+Time took: 28.7830, Epoch:  1, Step: 24400, Loss: 1.5649, Average Loss: 2.3603, Learning_Rate: 6.125956157678157e-05
+Validation Loss: 2.323436, Time Took: 4.7250
+Time took: 33.6163, Epoch:  1, Step: 24420, Loss: 2.4004, Average Loss: 2.2885, Learning_Rate: 6.090497014803708e-05
+Time took: 28.8145, Epoch:  1, Step: 24440, Loss: 2.5929, Average Loss: 2.3452, Learning_Rate: 6.055149358831195e-05
+Time took: 28.7475, Epoch:  1, Step: 24460, Loss: 2.5177, Average Loss: 2.4071, Learning_Rate: 6.019913351205971e-05
+Time took: 28.8053, Epoch:  1, Step: 24480, Loss: 2.8012, Average Loss: 2.5877, Learning_Rate: 5.984789152863433e-05
+Time took: 28.7719, Epoch:  1, Step: 24500, Loss: 2.7638, Average Loss: 2.2699, Learning_Rate: 5.949776924228324e-05
+Validation Loss: 2.321864, Time Took: 4.7209
+Time took: 33.6362, Epoch:  1, Step: 24520, Loss: 2.4795, Average Loss: 2.4658, Learning_Rate: 5.914876825213973e-05
+Time took: 28.7999, Epoch:  1, Step: 24540, Loss: 1.8650, Average Loss: 2.4093, Learning_Rate: 5.880089015221575e-05
+Time took: 28.8007, Epoch:  1, Step: 24560, Loss: 1.5159, Average Loss: 2.4006, Learning_Rate: 5.845413653139452e-05
+Time took: 28.7931, Epoch:  1, Step: 24580, Loss: 2.1120, Average Loss: 2.2846, Learning_Rate: 5.810850897342352e-05
+Time took: 28.7905, Epoch:  1, Step: 24600, Loss: 2.5099, Average Loss: 2.5060, Learning_Rate: 5.776400905690701e-05
+Validation Loss: 2.320718, Time Took: 4.7198
+Time took: 33.6090, Epoch:  1, Step: 24620, Loss: 2.5933, Average Loss: 2.4992, Learning_Rate: 5.7420638355298955e-05
+Time took: 28.7980, Epoch:  1, Step: 24640, Loss: 2.2254, Average Loss: 2.4886, Learning_Rate: 5.707839843689558e-05
+Time took: 28.7623, Epoch:  1, Step: 24660, Loss: 2.0640, Average Loss: 2.4376, Learning_Rate: 5.6737290864828814e-05
+Time took: 28.8035, Epoch:  1, Step: 24680, Loss: 1.8136, Average Loss: 2.3909, Learning_Rate: 5.6397317197058444e-05
+Time took: 28.7636, Epoch:  1, Step: 24700, Loss: 2.5066, Average Loss: 2.4930, Learning_Rate: 5.605847898636541e-05
+Validation Loss: 2.316463, Time Took: 4.7190
+Time took: 33.6195, Epoch:  1, Step: 24720, Loss: 2.2239, Average Loss: 2.3860, Learning_Rate: 5.5720777780344716e-05
+Time took: 28.7937, Epoch:  1, Step: 24740, Loss: 2.6740, Average Loss: 2.3592, Learning_Rate: 5.538421512139791e-05
+Time took: 28.8159, Epoch:  1, Step: 24760, Loss: 2.3785, Average Loss: 2.4406, Learning_Rate: 5.504879254672686e-05
+Time took: 28.7476, Epoch:  1, Step: 24780, Loss: 2.6436, Average Loss: 2.5504, Learning_Rate: 5.4714511588326076e-05
+Time took: 28.8180, Epoch:  1, Step: 24800, Loss: 2.8229, Average Loss: 2.5850, Learning_Rate: 5.4381373772975597e-05
+Validation Loss: 2.311985, Time Took: 4.7194
+Time took: 33.5630, Epoch:  1, Step: 24820, Loss: 2.9697, Average Loss: 2.6426, Learning_Rate: 5.404938062223486e-05
+Time took: 28.8244, Epoch:  1, Step: 24840, Loss: 2.4361, Average Loss: 2.3954, Learning_Rate: 5.3718533652434786e-05
+Time took: 28.7649, Epoch:  1, Step: 24860, Loss: 2.7375, Average Loss: 2.5159, Learning_Rate: 5.33888343746714e-05
+Time took: 28.8299, Epoch:  1, Step: 24880, Loss: 2.0027, Average Loss: 2.3411, Learning_Rate: 5.3060284294799084e-05
+Time took: 28.7919, Epoch:  1, Step: 24900, Loss: 2.4450, Average Loss: 2.5228, Learning_Rate: 5.27328849134229e-05
+Validation Loss: 2.313390, Time Took: 4.7192
+Time took: 33.5987, Epoch:  1, Step: 24920, Loss: 2.7705, Average Loss: 2.3827, Learning_Rate: 5.2406637725892655e-05
+Time took: 28.7919, Epoch:  1, Step: 24940, Loss: 2.3874, Average Loss: 2.2221, Learning_Rate: 5.208154422229556e-05
+Time took: 28.8033, Epoch:  1, Step: 24960, Loss: 2.8839, Average Loss: 2.3906, Learning_Rate: 5.17576058874495e-05
+Time took: 28.7609, Epoch:  1, Step: 24980, Loss: 2.4025, Average Loss: 2.2816, Learning_Rate: 5.1434824200896384e-05
+Time took: 28.7871, Epoch:  1, Step: 25000, Loss: 2.1430, Average Loss: 2.4172, Learning_Rate: 5.11132006368952e-05
+Validation Loss: 2.312153, Time Took: 4.7184
+Time took: 33.5838, Epoch:  1, Step: 25020, Loss: 2.1344, Average Loss: 2.3254, Learning_Rate: 5.079273666441546e-05
+Time took: 28.7837, Epoch:  1, Step: 25040, Loss: 2.8030, Average Loss: 2.3849, Learning_Rate: 5.047343374713035e-05
+Time took: 28.7623, Epoch:  1, Step: 25060, Loss: 2.7367, Average Loss: 2.1964, Learning_Rate: 5.015529334341016e-05
+Time took: 28.7750, Epoch:  1, Step: 25080, Loss: 2.1221, Average Loss: 2.3178, Learning_Rate: 4.983831690631538e-05
+Time took: 28.7530, Epoch:  1, Step: 25100, Loss: 2.4788, Average Loss: 2.3181, Learning_Rate: 4.952250588359057e-05
+Validation Loss: 2.313205, Time Took: 4.7170
+Time took: 33.5928, Epoch:  1, Step: 25120, Loss: 1.5909, Average Loss: 2.2182, Learning_Rate: 4.92078617176573e-05
+Time took: 28.7519, Epoch:  1, Step: 25140, Loss: 1.5714, Average Loss: 2.0214, Learning_Rate: 4.8894385845607346e-05
+Time took: 28.7765, Epoch:  1, Step: 25160, Loss: 2.8103, Average Loss: 2.6177, Learning_Rate: 4.858207969919713e-05
+Time took: 28.7763, Epoch:  1, Step: 25180, Loss: 1.5194, Average Loss: 2.3965, Learning_Rate: 4.82709447048399e-05
+Time took: 28.7925, Epoch:  1, Step: 25200, Loss: 2.5511, Average Loss: 2.3164, Learning_Rate: 4.796098228360012e-05
+Validation Loss: 2.310465, Time Took: 4.7225
+Time took: 33.6225, Epoch:  1, Step: 25220, Loss: 2.7104, Average Loss: 2.4635, Learning_Rate: 4.765219385118684e-05
+Time took: 28.7665, Epoch:  1, Step: 25240, Loss: 2.7509, Average Loss: 2.4076, Learning_Rate: 4.734458081794675e-05
+Time took: 28.7680, Epoch:  1, Step: 25260, Loss: 2.3090, Average Loss: 2.3902, Learning_Rate: 4.703814458885829e-05
+Time took: 28.7889, Epoch:  1, Step: 25280, Loss: 2.8957, Average Loss: 2.4129, Learning_Rate: 4.673288656352495e-05
+Time took: 28.7508, Epoch:  1, Step: 25300, Loss: 2.0569, Average Loss: 2.4508, Learning_Rate: 4.64288081361689e-05
+Validation Loss: 2.309063, Time Took: 4.7191
+Time took: 33.5849, Epoch:  1, Step: 25320, Loss: 2.1809, Average Loss: 2.5408, Learning_Rate: 4.6125910695624865e-05
+Time took: 28.7354, Epoch:  1, Step: 25340, Loss: 2.2093, Average Loss: 2.5136, Learning_Rate: 4.582419562533333e-05
+Time took: 28.7864, Epoch:  1, Step: 25360, Loss: 2.7540, Average Loss: 2.3487, Learning_Rate: 4.5523664303334554e-05
+Time took: 28.7613, Epoch:  1, Step: 25380, Loss: 2.3995, Average Loss: 2.4459, Learning_Rate: 4.5224318102262284e-05
+Time took: 28.7870, Epoch:  1, Step: 25400, Loss: 3.0182, Average Loss: 2.4557, Learning_Rate: 4.492615838933733e-05
+Validation Loss: 2.309612, Time Took: 4.7207
+Time took: 33.5941, Epoch:  1, Step: 25420, Loss: 2.9851, Average Loss: 2.2318, Learning_Rate: 4.4629186526361396e-05
+Time took: 28.7725, Epoch:  1, Step: 25440, Loss: 1.3783, Average Loss: 2.2994, Learning_Rate: 4.433340386971079e-05
+Time took: 28.7610, Epoch:  1, Step: 25460, Loss: 2.6702, Average Loss: 2.3850, Learning_Rate: 4.40388117703304e-05
+Time took: 28.7748, Epoch:  1, Step: 25480, Loss: 2.0834, Average Loss: 2.2464, Learning_Rate: 4.374541157372737e-05
+Time took: 28.8017, Epoch:  1, Step: 25500, Loss: 2.0800, Average Loss: 2.2312, Learning_Rate: 4.3453204619964966e-05
+Validation Loss: 2.309370, Time Took: 4.7183
+Time took: 33.6064, Epoch:  1, Step: 25520, Loss: 2.4460, Average Loss: 2.4060, Learning_Rate: 4.316219224365654e-05
+Time took: 28.7932, Epoch:  1, Step: 25540, Loss: 2.0833, Average Loss: 2.3389, Learning_Rate: 4.287237577395933e-05
+Time took: 28.7901, Epoch:  1, Step: 25560, Loss: 2.1643, Average Loss: 2.4277, Learning_Rate: 4.258375653456855e-05
+Time took: 28.7720, Epoch:  1, Step: 25580, Loss: 2.4149, Average Loss: 2.4268, Learning_Rate: 4.229633584371097e-05
+Time took: 28.7824, Epoch:  1, Step: 25600, Loss: 2.6308, Average Loss: 2.4243, Learning_Rate: 4.20101150141396e-05
+Validation Loss: 2.309549, Time Took: 4.7253
+Time took: 33.5571, Epoch:  1, Step: 25620, Loss: 2.5353, Average Loss: 2.1450, Learning_Rate: 4.172509535312681e-05
+Time took: 28.7883, Epoch:  1, Step: 25640, Loss: 2.7286, Average Loss: 2.4076, Learning_Rate: 4.144127816245901e-05
+Time took: 28.7672, Epoch:  1, Step: 25660, Loss: 1.4240, Average Loss: 2.4995, Learning_Rate: 4.115866473843068e-05
+Time took: 29.6063, Epoch:  1, Step: 25680, Loss: 1.8315, Average Loss: 2.4530, Learning_Rate: 4.087725637183786e-05
+Time took: 29.1701, Epoch:  1, Step: 25700, Loss: 2.8105, Average Loss: 2.3537, Learning_Rate: 4.059705434797296e-05
+Validation Loss: 2.309181, Time Took: 4.7659
+Time took: 34.0440, Epoch:  1, Step: 25720, Loss: 2.3165, Average Loss: 2.3147, Learning_Rate: 4.03180599466185e-05
+Time took: 29.1465, Epoch:  1, Step: 25740, Loss: 2.6119, Average Loss: 2.5537, Learning_Rate: 4.0040274442041375e-05
+Time took: 29.1868, Epoch:  1, Step: 25760, Loss: 2.2938, Average Loss: 2.4182, Learning_Rate: 3.9763699102987074e-05
+Time took: 29.1789, Epoch:  1, Step: 25780, Loss: 2.5381, Average Loss: 2.4455, Learning_Rate: 3.948833519267368e-05
+Time took: 29.1731, Epoch:  1, Step: 25800, Loss: 2.4695, Average Loss: 2.3725, Learning_Rate: 3.921418396878638e-05
+Validation Loss: 2.306117, Time Took: 4.7652
+Time took: 34.0517, Epoch:  1, Step: 25820, Loss: 2.9010, Average Loss: 2.6201, Learning_Rate: 3.894124668347152e-05
+Time took: 29.1986, Epoch:  1, Step: 25840, Loss: 2.7305, Average Loss: 2.1996, Learning_Rate: 3.8669524583331e-05
+Time took: 29.2284, Epoch:  1, Step: 25860, Loss: 2.0005, Average Loss: 2.1504, Learning_Rate: 3.839901890941654e-05
+Time took: 29.3053, Epoch:  1, Step: 25880, Loss: 2.6780, Average Loss: 2.3668, Learning_Rate: 3.812973089722396e-05
+Time took: 29.1644, Epoch:  1, Step: 25900, Loss: 2.8517, Average Loss: 2.4213, Learning_Rate: 3.786166177668768e-05
+Validation Loss: 2.304052, Time Took: 4.7646
+Time took: 34.0993, Epoch:  1, Step: 25920, Loss: 2.8313, Average Loss: 2.6317, Learning_Rate: 3.7594812772174744e-05
+Time took: 29.4226, Epoch:  1, Step: 25940, Loss: 2.4875, Average Loss: 2.4459, Learning_Rate: 3.7329185102479854e-05
+Time took: 29.7417, Epoch:  1, Step: 25960, Loss: 2.3935, Average Loss: 2.2808, Learning_Rate: 3.7064779980819315e-05
+Time took: 29.6855, Epoch:  1, Step: 25980, Loss: 2.3392, Average Loss: 2.5355, Learning_Rate: 3.6801598614825395e-05
+Time took: 29.7989, Epoch:  1, Step: 26000, Loss: 2.8009, Average Loss: 2.1317, Learning_Rate: 3.653964220654138e-05
+Validation Loss: 2.304423, Time Took: 4.8493
+Time took: 34.6116, Epoch:  1, Step: 26020, Loss: 2.3377, Average Loss: 2.2506, Learning_Rate: 3.627891195241541e-05
+Time took: 29.6908, Epoch:  1, Step: 26040, Loss: 2.2919, Average Loss: 2.3453, Learning_Rate: 3.601940904329569e-05
+Time took: 29.8240, Epoch:  1, Step: 26060, Loss: 2.7339, Average Loss: 2.6024, Learning_Rate: 3.576113466442444e-05
+Time took: 29.8111, Epoch:  1, Step: 26080, Loss: 2.2560, Average Loss: 2.4126, Learning_Rate: 3.550408999543271e-05
+Time took: 30.5466, Epoch:  1, Step: 26100, Loss: 2.3967, Average Loss: 2.3798, Learning_Rate: 3.5248276210335344e-05
+Validation Loss: 2.305766, Time Took: 4.8132
+Time took: 34.7658, Epoch:  1, Step: 26120, Loss: 2.7297, Average Loss: 2.4594, Learning_Rate: 3.499369447752492e-05
+Time took: 30.4276, Epoch:  1, Step: 26140, Loss: 2.2092, Average Loss: 2.5125, Learning_Rate: 3.4740345959767e-05
+Time took: 29.8568, Epoch:  1, Step: 26160, Loss: 2.5630, Average Loss: 2.4203, Learning_Rate: 3.44882318141947e-05
+Time took: 29.5462, Epoch:  1, Step: 26180, Loss: 2.4544, Average Loss: 2.5007, Learning_Rate: 3.423735319230309e-05
+Time took: 29.1846, Epoch:  1, Step: 26200, Loss: 2.0235, Average Loss: 2.3835, Learning_Rate: 3.3987711239944285e-05
+Validation Loss: 2.302706, Time Took: 4.7653
+Time took: 34.0197, Epoch:  1, Step: 26220, Loss: 2.8642, Average Loss: 2.0524, Learning_Rate: 3.3739307097322076e-05
+Time took: 29.1779, Epoch:  1, Step: 26240, Loss: 1.8825, Average Loss: 2.0496, Learning_Rate: 3.349214189898675e-05
+Time took: 29.3575, Epoch:  1, Step: 26260, Loss: 2.6161, Average Loss: 2.5847, Learning_Rate: 3.32462167738299e-05
+Time took: 29.2148, Epoch:  1, Step: 26280, Loss: 1.4640, Average Loss: 2.1367, Learning_Rate: 3.30015328450792e-05
+Time took: 29.2116, Epoch:  1, Step: 26300, Loss: 2.4243, Average Loss: 2.1177, Learning_Rate: 3.2758091230293414e-05
+Validation Loss: 2.304810, Time Took: 4.7689
+Time took: 34.0673, Epoch:  1, Step: 26320, Loss: 2.7012, Average Loss: 2.5507, Learning_Rate: 3.251589304135715e-05
+Time took: 29.2042, Epoch:  1, Step: 26340, Loss: 2.8355, Average Loss: 2.1576, Learning_Rate: 3.227493938447598e-05
+Time took: 29.1885, Epoch:  1, Step: 26360, Loss: 1.3198, Average Loss: 2.1844, Learning_Rate: 3.203523136017097e-05
+Time took: 29.2066, Epoch:  1, Step: 26380, Loss: 1.9232, Average Loss: 2.3622, Learning_Rate: 3.1796770063274254e-05
+Time took: 29.1984, Epoch:  1, Step: 26400, Loss: 2.5108, Average Loss: 2.2471, Learning_Rate: 3.155955658292362e-05
+Validation Loss: 2.303787, Time Took: 4.7777
+Time took: 34.1181, Epoch:  1, Step: 26420, Loss: 2.7591, Average Loss: 2.3307, Learning_Rate: 3.132359200255744e-05
+Time took: 29.2212, Epoch:  1, Step: 26440, Loss: 2.3433, Average Loss: 2.1910, Learning_Rate: 3.108887739991023e-05
+Time took: 29.4369, Epoch:  1, Step: 26460, Loss: 2.1366, Average Loss: 2.4516, Learning_Rate: 3.085541384700718e-05
+Time took: 29.2105, Epoch:  1, Step: 26480, Loss: 2.4677, Average Loss: 2.3545, Learning_Rate: 3.062320241015949e-05
+Time took: 29.2302, Epoch:  1, Step: 26500, Loss: 1.8355, Average Loss: 2.1529, Learning_Rate: 3.0392244149959777e-05
+Validation Loss: 2.301896, Time Took: 4.7785
+Time took: 34.1114, Epoch:  1, Step: 26520, Loss: 1.7810, Average Loss: 2.4443, Learning_Rate: 3.016254012127655e-05
+Time took: 29.2153, Epoch:  1, Step: 26540, Loss: 2.7582, Average Loss: 2.4911, Learning_Rate: 2.993409137325011e-05
+Time took: 29.1922, Epoch:  1, Step: 26560, Loss: 2.2307, Average Loss: 2.3812, Learning_Rate: 2.9706898949287286e-05
+Time took: 29.2017, Epoch:  1, Step: 26580, Loss: 2.4907, Average Loss: 2.2265, Learning_Rate: 2.948096388705688e-05
+Time took: 29.1836, Epoch:  1, Step: 26600, Loss: 2.0750, Average Loss: 2.3010, Learning_Rate: 2.9256287218484845e-05
+Validation Loss: 2.300504, Time Took: 4.7675
+Time took: 34.0671, Epoch:  1, Step: 26620, Loss: 2.8201, Average Loss: 2.0781, Learning_Rate: 2.9032869969749654e-05
+Time took: 29.1957, Epoch:  1, Step: 26640, Loss: 2.4799, Average Loss: 2.1263, Learning_Rate: 2.881071316127752e-05
+Time took: 29.2216, Epoch:  1, Step: 26660, Loss: 2.8291, Average Loss: 2.3795, Learning_Rate: 2.8589817807737793e-05
+Time took: 29.2141, Epoch:  1, Step: 26680, Loss: 2.7237, Average Loss: 2.6669, Learning_Rate: 2.8370184918038274e-05
+Time took: 29.2484, Epoch:  1, Step: 26700, Loss: 2.0854, Average Loss: 2.4274, Learning_Rate: 2.8151815495320668e-05
+Validation Loss: 2.300020, Time Took: 4.7771
+Time took: 34.1466, Epoch:  1, Step: 26720, Loss: 2.5958, Average Loss: 2.4257, Learning_Rate: 2.7934710536956014e-05
+Time took: 29.2544, Epoch:  1, Step: 26740, Loss: 2.1477, Average Loss: 2.3761, Learning_Rate: 2.771887103454003e-05
+Time took: 29.2474, Epoch:  1, Step: 26760, Loss: 2.7795, Average Loss: 2.4895, Learning_Rate: 2.7504297973888666e-05
+Time took: 29.2221, Epoch:  1, Step: 26780, Loss: 2.7575, Average Loss: 2.2894, Learning_Rate: 2.7290992335033587e-05
+Time took: 29.2232, Epoch:  1, Step: 26800, Loss: 2.7979, Average Loss: 2.2840, Learning_Rate: 2.7078955092217646e-05
+Validation Loss: 2.300356, Time Took: 4.7688
+Time took: 34.0941, Epoch:  1, Step: 26820, Loss: 2.3672, Average Loss: 2.1056, Learning_Rate: 2.686818721389057e-05
+Time took: 29.3495, Epoch:  1, Step: 26840, Loss: 2.6929, Average Loss: 2.4045, Learning_Rate: 2.6658689662704452e-05
+Time took: 29.2214, Epoch:  1, Step: 26860, Loss: 2.9067, Average Loss: 2.5758, Learning_Rate: 2.6450463395509132e-05
+Time took: 29.2623, Epoch:  1, Step: 26880, Loss: 2.5873, Average Loss: 2.5370, Learning_Rate: 2.6243509363348405e-05
+Time took: 29.2158, Epoch:  1, Step: 26900, Loss: 2.4462, Average Loss: 2.3878, Learning_Rate: 2.603782851145495e-05
+Validation Loss: 2.300807, Time Took: 4.7654
+Time took: 34.0712, Epoch:  1, Step: 26920, Loss: 2.2309, Average Loss: 2.0901, Learning_Rate: 2.583342177924654e-05
+Time took: 29.1887, Epoch:  1, Step: 26940, Loss: 2.1354, Average Loss: 2.5026, Learning_Rate: 2.5630290100321756e-05
+Time took: 29.1941, Epoch:  1, Step: 26960, Loss: 2.5563, Average Loss: 2.1842, Learning_Rate: 2.542843440245523e-05
+Time took: 29.1773, Epoch:  1, Step: 26980, Loss: 1.5364, Average Loss: 1.9848, Learning_Rate: 2.5227855607593948e-05
+Time took: 29.1675, Epoch:  1, Step: 27000, Loss: 1.9813, Average Loss: 1.8757, Learning_Rate: 2.502855463185275e-05
+Validation Loss: 2.299834, Time Took: 4.7637
+Time took: 34.1254, Epoch:  1, Step: 27020, Loss: 2.6463, Average Loss: 2.3650, Learning_Rate: 2.4830532385510278e-05
+Time took: 29.0955, Epoch:  1, Step: 27040, Loss: 2.7900, Average Loss: 2.2934, Learning_Rate: 2.4633789773004722e-05
+Time took: 28.7954, Epoch:  1, Step: 27060, Loss: 2.6340, Average Loss: 2.5102, Learning_Rate: 2.443832769292971e-05
+Time took: 28.8096, Epoch:  1, Step: 27080, Loss: 2.0348, Average Loss: 2.3132, Learning_Rate: 2.424414703803023e-05
+Time took: 28.7943, Epoch:  1, Step: 27100, Loss: 2.1055, Average Loss: 2.4545, Learning_Rate: 2.4051248695198587e-05
+Validation Loss: 2.299950, Time Took: 4.7246
+Time took: 33.5868, Epoch:  1, Step: 27120, Loss: 2.7078, Average Loss: 2.5542, Learning_Rate: 2.385963354547028e-05
+Time took: 28.7749, Epoch:  1, Step: 27140, Loss: 2.6731, Average Loss: 2.6463, Learning_Rate: 2.3669302464019996e-05
+Time took: 28.7462, Epoch:  1, Step: 27160, Loss: 1.6133, Average Loss: 2.3669, Learning_Rate: 2.3480256320157616e-05
+Time took: 28.8163, Epoch:  1, Step: 27180, Loss: 2.5711, Average Loss: 2.4444, Learning_Rate: 2.3292495977324352e-05
+Time took: 28.7476, Epoch:  1, Step: 27200, Loss: 1.3924, Average Loss: 2.3542, Learning_Rate: 2.3106022293088466e-05
+Validation Loss: 2.299642, Time Took: 4.7186
+Time took: 33.5960, Epoch:  1, Step: 27220, Loss: 2.8687, Average Loss: 2.3942, Learning_Rate: 2.292083611914191e-05
+Time took: 28.7745, Epoch:  1, Step: 27240, Loss: 2.6738, Average Loss: 2.2898, Learning_Rate: 2.2736938301295928e-05
+Time took: 28.7714, Epoch:  1, Step: 27260, Loss: 2.5283, Average Loss: 2.1935, Learning_Rate: 2.25543296794773e-05
+Time took: 28.7884, Epoch:  1, Step: 27280, Loss: 2.4491, Average Loss: 2.4040, Learning_Rate: 2.2373011087724872e-05
+Time took: 28.7966, Epoch:  1, Step: 27300, Loss: 2.7637, Average Loss: 2.2078, Learning_Rate: 2.219298335418513e-05
+Validation Loss: 2.299369, Time Took: 4.7224
+Time took: 33.8275, Epoch:  1, Step: 27320, Loss: 2.7845, Average Loss: 2.4301, Learning_Rate: 2.2014247301108963e-05
+Time took: 29.2216, Epoch:  1, Step: 27340, Loss: 1.9247, Average Loss: 2.3067, Learning_Rate: 2.183680374484776e-05
+Time took: 29.1791, Epoch:  1, Step: 27360, Loss: 1.2913, Average Loss: 2.3608, Learning_Rate: 2.166065349584931e-05
+Time took: 29.2133, Epoch:  1, Step: 27380, Loss: 1.0644, Average Loss: 2.1512, Learning_Rate: 2.1485797358654775e-05
+Time took: 29.2123, Epoch:  1, Step: 27400, Loss: 2.6350, Average Loss: 2.5765, Learning_Rate: 2.1312236131894317e-05
+Validation Loss: 2.298870, Time Took: 4.7754
+Time took: 34.0647, Epoch:  1, Step: 27420, Loss: 2.6913, Average Loss: 2.4814, Learning_Rate: 2.1139970608284025e-05
+Time took: 29.2123, Epoch:  1, Step: 27440, Loss: 2.2913, Average Loss: 2.2726, Learning_Rate: 2.096900157462192e-05
+Time took: 29.2060, Epoch:  1, Step: 27460, Loss: 2.3566, Average Loss: 2.4330, Learning_Rate: 2.0799329811784523e-05
+Time took: 29.2089, Epoch:  1, Step: 27480, Loss: 2.0591, Average Loss: 2.3386, Learning_Rate: 2.063095609472329e-05
+Time took: 29.2971, Epoch:  1, Step: 27500, Loss: 2.2688, Average Loss: 2.3116, Learning_Rate: 2.0463881192460997e-05
+Validation Loss: 2.299231, Time Took: 4.7797
+Time took: 34.1743, Epoch:  1, Step: 27520, Loss: 2.6360, Average Loss: 2.4927, Learning_Rate: 2.0298105868088277e-05
+Time took: 29.3381, Epoch:  1, Step: 27540, Loss: 2.8823, Average Loss: 2.3132, Learning_Rate: 2.0133630878760134e-05
+Time took: 29.2417, Epoch:  1, Step: 27560, Loss: 2.1807, Average Loss: 2.3538, Learning_Rate: 1.9970456975692496e-05
+Time took: 29.2113, Epoch:  1, Step: 27580, Loss: 2.8670, Average Loss: 2.5019, Learning_Rate: 1.980858490415876e-05
+Time took: 29.2117, Epoch:  1, Step: 27600, Loss: 2.5240, Average Loss: 2.4384, Learning_Rate: 1.9648015403486313e-05
+Validation Loss: 2.298399, Time Took: 4.7696
+Time took: 34.0890, Epoch:  1, Step: 27620, Loss: 2.4233, Average Loss: 2.3617, Learning_Rate: 1.948874920705341e-05
+Time took: 29.2145, Epoch:  1, Step: 27640, Loss: 2.8142, Average Loss: 2.3786, Learning_Rate: 1.933078704228542e-05
+Time took: 29.2026, Epoch:  1, Step: 27660, Loss: 2.6959, Average Loss: 2.2505, Learning_Rate: 1.9174129630651994e-05
+Time took: 29.1925, Epoch:  1, Step: 27680, Loss: 2.8647, Average Loss: 2.3545, Learning_Rate: 1.9018777687663314e-05
+Time took: 29.1977, Epoch:  1, Step: 27700, Loss: 2.6465, Average Loss: 2.3256, Learning_Rate: 1.886473192286702e-05
+Validation Loss: 2.295699, Time Took: 4.7673
+Time took: 34.0914, Epoch:  1, Step: 27720, Loss: 1.8072, Average Loss: 2.4194, Learning_Rate: 1.871199303984518e-05
+Time took: 29.2342, Epoch:  1, Step: 27740, Loss: 2.1164, Average Loss: 2.5561, Learning_Rate: 1.856056173621062e-05
+Time took: 29.1855, Epoch:  1, Step: 27760, Loss: 2.2025, Average Loss: 2.1360, Learning_Rate: 1.8410438703604086e-05
+Time took: 29.2254, Epoch:  1, Step: 27780, Loss: 2.3489, Average Loss: 2.3749, Learning_Rate: 1.826162462769109e-05
+Time took: 29.2066, Epoch:  1, Step: 27800, Loss: 2.3982, Average Loss: 2.3279, Learning_Rate: 1.8114120188158437e-05
+Validation Loss: 2.295691, Time Took: 4.7681
+Time took: 34.0874, Epoch:  1, Step: 27820, Loss: 2.3089, Average Loss: 2.2710, Learning_Rate: 1.7967926058711552e-05
+Time took: 29.2072, Epoch:  1, Step: 27840, Loss: 2.8745, Average Loss: 2.3693, Learning_Rate: 1.782304290707113e-05
+Time took: 29.2314, Epoch:  1, Step: 27860, Loss: 2.5737, Average Loss: 2.3791, Learning_Rate: 1.7679471394970152e-05
+Time took: 30.9509, Epoch:  1, Step: 27880, Loss: 1.4450, Average Loss: 2.2282, Learning_Rate: 1.7537212178150946e-05
+Time took: 32.3017, Epoch:  1, Step: 27900, Loss: 2.7816, Average Loss: 2.5333, Learning_Rate: 1.7396265906362034e-05
+Validation Loss: 2.292730, Time Took: 5.7966
+Time took: 41.2602, Epoch:  1, Step: 27920, Loss: 2.5802, Average Loss: 2.3332, Learning_Rate: 1.725663322335529e-05
+Time took: 35.3497, Epoch:  1, Step: 27940, Loss: 2.3610, Average Loss: 2.4089, Learning_Rate: 1.7118314766883e-05
+Time took: 35.3813, Epoch:  1, Step: 27960, Loss: 2.3281, Average Loss: 2.3794, Learning_Rate: 1.698131116869479e-05
+Time took: 35.3801, Epoch:  1, Step: 27980, Loss: 2.6205, Average Loss: 2.3759, Learning_Rate: 1.6845623054534966e-05
+Time took: 35.3054, Epoch:  1, Step: 28000, Loss: 2.6048, Average Loss: 2.3017, Learning_Rate: 1.671125104413952e-05
+Validation Loss: 2.292675, Time Took: 5.7466
+Time took: 41.2239, Epoch:  1, Step: 28020, Loss: 2.8243, Average Loss: 2.2758, Learning_Rate: 1.657819575123335e-05
+Time took: 35.3362, Epoch:  1, Step: 28040, Loss: 2.5906, Average Loss: 2.4337, Learning_Rate: 1.644645778352732e-05
+Time took: 35.5078, Epoch:  1, Step: 28060, Loss: 2.6959, Average Loss: 2.3383, Learning_Rate: 1.6316037742715855e-05
+Time took: 35.5664, Epoch:  1, Step: 28080, Loss: 2.7408, Average Loss: 2.5171, Learning_Rate: 1.61869362244736e-05
+Time took: 35.3611, Epoch:  1, Step: 28100, Loss: 2.8004, Average Loss: 2.3195, Learning_Rate: 1.605915381845332e-05
+Validation Loss: 2.293048, Time Took: 5.7572
+Time took: 41.2413, Epoch:  1, Step: 28120, Loss: 2.7339, Average Loss: 2.4579, Learning_Rate: 1.5932691108282804e-05
+Time took: 35.3373, Epoch:  1, Step: 28140, Loss: 2.4932, Average Loss: 2.4091, Learning_Rate: 1.580754867156226e-05
+Time took: 35.6168, Epoch:  1, Step: 28160, Loss: 2.6894, Average Loss: 2.4834, Learning_Rate: 1.5683727079861936e-05
+Time took: 35.4938, Epoch:  1, Step: 28180, Loss: 2.6420, Average Loss: 2.3980, Learning_Rate: 1.5561226898719098e-05
+Time took: 35.3695, Epoch:  1, Step: 28200, Loss: 2.5642, Average Loss: 2.5187, Learning_Rate: 1.5440048687635695e-05
+Validation Loss: 2.292438, Time Took: 5.7604
+Time took: 41.2763, Epoch:  1, Step: 28220, Loss: 1.3681, Average Loss: 2.3494, Learning_Rate: 1.5320193000075976e-05
+Time took: 35.5595, Epoch:  1, Step: 28240, Loss: 2.2726, Average Loss: 2.0390, Learning_Rate: 1.5201660383463426e-05
+Time took: 35.3725, Epoch:  1, Step: 28260, Loss: 2.4756, Average Loss: 2.2382, Learning_Rate: 1.508445137917887e-05
+Time took: 35.3858, Epoch:  1, Step: 28280, Loss: 2.6710, Average Loss: 2.4270, Learning_Rate: 1.4968566522557545e-05
+Time took: 35.3737, Epoch:  1, Step: 28300, Loss: 2.8472, Average Loss: 2.3299, Learning_Rate: 1.485400634288695e-05
+Validation Loss: 2.292405, Time Took: 5.7534
+Time took: 41.2745, Epoch:  1, Step: 28320, Loss: 2.3032, Average Loss: 2.3670, Learning_Rate: 1.474077136340425e-05
+Time took: 35.4165, Epoch:  1, Step: 28340, Loss: 2.6254, Average Loss: 2.3376, Learning_Rate: 1.4628862101293986e-05
+Time took: 35.3750, Epoch:  1, Step: 28360, Loss: 2.2031, Average Loss: 2.3539, Learning_Rate: 1.4518279067685594e-05
+Time took: 35.4700, Epoch:  1, Step: 28380, Loss: 2.7803, Average Loss: 2.4613, Learning_Rate: 1.4409022767651261e-05
+Time took: 35.3511, Epoch:  1, Step: 28400, Loss: 1.4465, Average Loss: 2.3390, Learning_Rate: 1.4301093700203452e-05
+Validation Loss: 2.292099, Time Took: 5.7874
+Time took: 41.3039, Epoch:  1, Step: 28420, Loss: 2.5986, Average Loss: 2.4077, Learning_Rate: 1.4194492358292667e-05
+Time took: 35.3579, Epoch:  1, Step: 28440, Loss: 1.5994, Average Loss: 2.2783, Learning_Rate: 1.4089219228805292e-05
+Time took: 35.4243, Epoch:  1, Step: 28460, Loss: 2.7609, Average Loss: 2.3356, Learning_Rate: 1.3985274792561204e-05
+Time took: 35.3966, Epoch:  1, Step: 28480, Loss: 2.5267, Average Loss: 2.4883, Learning_Rate: 1.3882659524311639e-05
+Time took: 35.3960, Epoch:  2, Step: 28500, Loss: 2.7921, Average Loss: 2.1477, Learning_Rate: 1.37813738927372e-05
+Validation Loss: 2.292900, Time Took: 5.7678
+Time took: 41.2800, Epoch:  2, Step: 28520, Loss: 2.8378, Average Loss: 2.1996, Learning_Rate: 1.3681418360445489e-05
+Time took: 35.5894, Epoch:  2, Step: 28540, Loss: 2.7772, Average Loss: 2.4164, Learning_Rate: 1.3582793383968926e-05
+Time took: 35.4339, Epoch:  2, Step: 28560, Loss: 2.5936, Average Loss: 2.4714, Learning_Rate: 1.3485499413763073e-05
+Time took: 35.5859, Epoch:  2, Step: 28580, Loss: 2.4777, Average Loss: 2.3258, Learning_Rate: 1.3389536894204107e-05
+Time took: 35.5166, Epoch:  2, Step: 28600, Loss: 2.5508, Average Loss: 2.4217, Learning_Rate: 1.3294906263587085e-05
+Validation Loss: 2.292677, Time Took: 5.7585
+Time took: 41.2737, Epoch:  2, Step: 28620, Loss: 1.9509, Average Loss: 2.1935, Learning_Rate: 1.320160795412383e-05
+Time took: 35.4236, Epoch:  2, Step: 28640, Loss: 1.4074, Average Loss: 2.3262, Learning_Rate: 1.3109642391940971e-05
+Time took: 35.4925, Epoch:  2, Step: 28660, Loss: 1.5159, Average Loss: 2.0780, Learning_Rate: 1.3019009997078046e-05
+Time took: 35.3860, Epoch:  2, Step: 28680, Loss: 2.3795, Average Loss: 2.4546, Learning_Rate: 1.2929711183485466e-05
+Time took: 35.3094, Epoch:  2, Step: 28700, Loss: 2.1297, Average Loss: 2.2249, Learning_Rate: 1.2841746359022775e-05
+Validation Loss: 2.292593, Time Took: 5.7672
+Time took: 41.3629, Epoch:  2, Step: 28720, Loss: 1.5034, Average Loss: 2.2513, Learning_Rate: 1.2755115925456679e-05
+Time took: 35.5539, Epoch:  2, Step: 28740, Loss: 2.5302, Average Loss: 2.5347, Learning_Rate: 1.2669820278459266e-05
+Time took: 35.4645, Epoch:  2, Step: 28760, Loss: 2.0806, Average Loss: 2.4285, Learning_Rate: 1.2585859807606112e-05
+Time took: 35.4364, Epoch:  2, Step: 28780, Loss: 2.6811, Average Loss: 2.1942, Learning_Rate: 1.250323489637469e-05
+Time took: 35.4789, Epoch:  2, Step: 28800, Loss: 2.1774, Average Loss: 2.4848, Learning_Rate: 1.2421945922142415e-05
+Validation Loss: 2.292411, Time Took: 5.7635
+Time took: 41.4722, Epoch:  2, Step: 28820, Loss: 2.5762, Average Loss: 2.3361, Learning_Rate: 1.2341993256184956e-05
+Time took: 35.4441, Epoch:  2, Step: 28840, Loss: 2.5577, Average Loss: 2.3396, Learning_Rate: 1.226337726367466e-05
+Time took: 35.4424, Epoch:  2, Step: 28860, Loss: 2.6789, Average Loss: 2.2454, Learning_Rate: 1.2186098303678816e-05
+Time took: 35.4475, Epoch:  2, Step: 28880, Loss: 1.7149, Average Loss: 2.3763, Learning_Rate: 1.211015672915798e-05
+Time took: 35.5008, Epoch:  2, Step: 28900, Loss: 2.4540, Average Loss: 1.6539, Learning_Rate: 1.2035552886964417e-05
+Validation Loss: 2.292394, Time Took: 5.7655
+Time took: 41.3348, Epoch:  2, Step: 28920, Loss: 1.7814, Average Loss: 1.9408, Learning_Rate: 1.1962287117840376e-05
+Time took: 35.5248, Epoch:  2, Step: 28940, Loss: 2.7698, Average Loss: 2.4132, Learning_Rate: 1.1890359756416868e-05
+Time took: 35.4830, Epoch:  2, Step: 28960, Loss: 2.8406, Average Loss: 2.1150, Learning_Rate: 1.1819771131211718e-05
+Time took: 35.4698, Epoch:  2, Step: 28980, Loss: 2.4143, Average Loss: 2.4741, Learning_Rate: 1.1750521564628298e-05
+Time took: 35.4631, Epoch:  2, Step: 29000, Loss: 2.7362, Average Loss: 2.5248, Learning_Rate: 1.1682611372954208e-05
+Validation Loss: 2.291472, Time Took: 5.7651
+Time took: 41.3675, Epoch:  2, Step: 29020, Loss: 2.8209, Average Loss: 2.6733, Learning_Rate: 1.1616040866359381e-05
+Time took: 35.6550, Epoch:  2, Step: 29040, Loss: 2.1225, Average Loss: 2.1180, Learning_Rate: 1.1550810348895067e-05
+Time took: 35.4683, Epoch:  2, Step: 29060, Loss: 2.5959, Average Loss: 2.3020, Learning_Rate: 1.148692011849236e-05
+Time took: 35.7391, Epoch:  2, Step: 29080, Loss: 2.0281, Average Loss: 2.3617, Learning_Rate: 1.1424370466960661e-05
+Time took: 35.6314, Epoch:  2, Step: 29100, Loss: 2.2437, Average Loss: 2.1785, Learning_Rate: 1.1363161679986524e-05
+Validation Loss: 2.291018, Time Took: 5.7677
+Time took: 41.4402, Epoch:  2, Step: 29120, Loss: 1.6064, Average Loss: 2.3319, Learning_Rate: 1.1303294037132352e-05
+Time took: 35.7069, Epoch:  2, Step: 29140, Loss: 2.5662, Average Loss: 2.3219, Learning_Rate: 1.1244767811834957e-05
+Time took: 35.6043, Epoch:  2, Step: 29160, Loss: 2.2634, Average Loss: 2.3201, Learning_Rate: 1.1187583271404475e-05
+Time took: 35.5245, Epoch:  2, Step: 29180, Loss: 1.8660, Average Loss: 2.4403, Learning_Rate: 1.1131740677023158e-05
+Time took: 35.5508, Epoch:  2, Step: 29200, Loss: 1.7490, Average Loss: 2.3794, Learning_Rate: 1.1077240283743958e-05
+Validation Loss: 2.291002, Time Took: 5.7662
+Time took: 41.4294, Epoch:  2, Step: 29220, Loss: 2.4523, Average Loss: 2.0872, Learning_Rate: 1.1024082340489622e-05
+Time took: 35.7652, Epoch:  2, Step: 29240, Loss: 2.6034, Average Loss: 2.4632, Learning_Rate: 1.0972267090051472e-05
+Time took: 35.5845, Epoch:  2, Step: 29260, Loss: 1.7701, Average Loss: 2.4103, Learning_Rate: 1.092179476908816e-05
+Time took: 35.4343, Epoch:  2, Step: 29280, Loss: 1.5014, Average Loss: 2.2637, Learning_Rate: 1.0872665608124856e-05
+Time took: 35.6518, Epoch:  2, Step: 29300, Loss: 2.9480, Average Loss: 2.3698, Learning_Rate: 1.0824879831551863e-05
+Validation Loss: 2.290404, Time Took: 5.8183
+Time took: 41.7031, Epoch:  2, Step: 29320, Loss: 2.8452, Average Loss: 2.4049, Learning_Rate: 1.0778437657623905e-05
+Time took: 35.7941, Epoch:  2, Step: 29340, Loss: 2.5551, Average Loss: 2.1404, Learning_Rate: 1.073333929845894e-05
+Time took: 35.5963, Epoch:  2, Step: 29360, Loss: 2.6021, Average Loss: 2.3226, Learning_Rate: 1.068958496003722e-05
+Time took: 35.6155, Epoch:  2, Step: 29380, Loss: 2.7104, Average Loss: 2.4579, Learning_Rate: 1.0647174842200464e-05
+Time took: 35.6826, Epoch:  2, Step: 29400, Loss: 2.4128, Average Loss: 2.4020, Learning_Rate: 1.0606109138650782e-05
+Validation Loss: 2.290044, Time Took: 5.8228
+Time took: 41.5954, Epoch:  2, Step: 29420, Loss: 2.5984, Average Loss: 2.1867, Learning_Rate: 1.0566388036949849e-05
+Time took: 35.7766, Epoch:  2, Step: 29440, Loss: 1.8700, Average Loss: 2.2704, Learning_Rate: 1.0528011718518132e-05
+Time took: 35.8901, Epoch:  2, Step: 29460, Loss: 2.4393, Average Loss: 2.0851, Learning_Rate: 1.0490980358633953e-05
+Time took: 35.8133, Epoch:  2, Step: 29480, Loss: 1.7519, Average Loss: 2.3286, Learning_Rate: 1.0455294126432698e-05
+Time took: 35.5866, Epoch:  2, Step: 29500, Loss: 1.4339, Average Loss: 2.3726, Learning_Rate: 1.0420953184906134e-05
+Validation Loss: 2.290232, Time Took: 5.7933
+Time took: 41.5862, Epoch:  2, Step: 29520, Loss: 2.6766, Average Loss: 2.4382, Learning_Rate: 1.0387957690901607e-05
+Time took: 35.8932, Epoch:  2, Step: 29540, Loss: 1.8075, Average Loss: 2.3478, Learning_Rate: 1.0356307795121287e-05
+Time took: 35.8593, Epoch:  2, Step: 29560, Loss: 1.1129, Average Loss: 2.0794, Learning_Rate: 1.0326003642121534e-05
+Time took: 35.6106, Epoch:  2, Step: 29580, Loss: 2.6957, Average Loss: 2.2243, Learning_Rate: 1.0297045370312198e-05
+Time took: 35.6426, Epoch:  2, Step: 29600, Loss: 2.0311, Average Loss: 2.0613, Learning_Rate: 1.0269433111956008e-05
+Validation Loss: 2.289854, Time Took: 5.8530
+Time took: 41.9152, Epoch:  2, Step: 29620, Loss: 2.7769, Average Loss: 2.5036, Learning_Rate: 1.0243166993168063e-05
+Time took: 35.7261, Epoch:  2, Step: 29640, Loss: 2.2117, Average Loss: 2.0905, Learning_Rate: 1.021824713391504e-05
+Time took: 35.6310, Epoch:  2, Step: 29660, Loss: 2.3702, Average Loss: 2.3254, Learning_Rate: 1.0194673648014833e-05
+Time took: 35.6732, Epoch:  2, Step: 29680, Loss: 2.0488, Average Loss: 2.3738, Learning_Rate: 1.0172446643135968e-05
+Time took: 35.6473, Epoch:  2, Step: 29700, Loss: 2.3872, Average Loss: 2.2932, Learning_Rate: 1.0151566220797071e-05
+Validation Loss: 2.289780, Time Took: 5.7855
+Time took: 41.7120, Epoch:  2, Step: 29720, Loss: 2.2428, Average Loss: 2.0357, Learning_Rate: 1.0132032476366522e-05
+Time took: 35.9201, Epoch:  2, Step: 29740, Loss: 2.4752, Average Loss: 2.3317, Learning_Rate: 1.0113845499061842e-05
+Time took: 35.5672, Epoch:  2, Step: 29760, Loss: 1.9762, Average Loss: 2.3008, Learning_Rate: 1.0097005371949457e-05
+Time took: 35.6781, Epoch:  2, Step: 29780, Loss: 1.4399, Average Loss: 2.4497, Learning_Rate: 1.0081512171944225e-05
+Time took: 35.6792, Epoch:  2, Step: 29800, Loss: 2.3355, Average Loss: 2.3687, Learning_Rate: 1.0067365969809172e-05
+Validation Loss: 2.289881, Time Took: 5.8344
+Time took: 41.8487, Epoch:  2, Step: 29820, Loss: 2.5503, Average Loss: 2.2543, Learning_Rate: 1.0054566830154947e-05
+Time took: 35.8106, Epoch:  2, Step: 29840, Loss: 2.6845, Average Loss: 2.3789, Learning_Rate: 1.0043114811439874e-05
+Time took: 35.6454, Epoch:  2, Step: 29860, Loss: 2.0758, Average Loss: 2.1137, Learning_Rate: 1.0033009965969338e-05
+Time took: 35.5428, Epoch:  2, Step: 29880, Loss: 2.1976, Average Loss: 2.2626, Learning_Rate: 1.0024252339895818e-05
+Time took: 35.5424, Epoch:  2, Step: 29900, Loss: 1.8935, Average Loss: 2.4096, Learning_Rate: 1.0016841973218489e-05
