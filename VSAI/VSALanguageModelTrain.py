@@ -12,7 +12,7 @@ if __name__ == "__main__":
         os.rename(os.path.join(path_train, title), os.path.join(path_val, title))
     print("finished")
 
-from VSAI import *
+from VSAIModel import *
 import msvcrt
 import random
 

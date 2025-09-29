@@ -1,8 +1,7 @@
 import wikipediaapi
 import os
 import sys
-sys.path.append('tokenization')
-import tokenizer
+from tokenization import tokenizer
 import re
 
 tk = tokenizer.Tokenizer()

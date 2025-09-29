@@ -1,7 +1,6 @@
 from dataclasses import dataclass
 import sys
-sys.path.append('tokenization')
-import tokenizer
+from tokenization import tokenizer
 tk = tokenizer.Tokenizer("wiki20k")
 
 # 2,008,117,486 tokens
@@ -32,10 +31,10 @@ class GPTConfig:
     reset_steps = 1000 if False else total_steps - warmup_steps     # Cosine Annealing Warm Restarts or Cosine Annealing
     dropout = 0.1                                                 # 0.2
     weight_decay = 0.01
-    device = "cuda"
+    device = "cpu"
     log_period = 20
     log_val_period = 100
     log_file = True
     # Generation Parameters
-    n_new_tokens = 3000
+    n_new_tokens = 500         # 3000
     n_max_convo = 500

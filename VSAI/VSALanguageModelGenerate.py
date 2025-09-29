@@ -2,7 +2,7 @@ if __name__ == "__main__":
     print("Wrong File")
     exit()
 
-from VSAI import *
+from VSAIModel import *
 
 class VSAIGenerate:
 
@@ -13,7 +13,7 @@ class VSAIGenerate:
         self.model.to(self.config.device)
         print(sum(p.numel() for p in self.model.parameters()), 'parameters')
 
-        self.checkpoint = torch.load("checkpoint.pth")
+        self.checkpoint = torch.load("VSAI/checkpoint.pth", map_location=self.config.device)
 
         self.epoch = self.checkpoint["epoch"]
         self.steps = self.checkpoint["steps"]
